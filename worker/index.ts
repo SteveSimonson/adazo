@@ -14,9 +14,14 @@
  *   cutoff when it renders. A deploy at least every 12h refreshes checkedAt.
  * - Real 404 status for unknown routes (SPA shell + noindex)
  * - Cache-Control: immutable for Vite-hashed /assets/*, 7d for unhashed media
- * - HSTS on every response
- * - CRM: GoHighLevel contact upsert (secrets GHL_PIT, GHL_LOCATION_ID)
- * - Email: Cloudflare Email Sending binding (`EMAIL`) from hello@adazo.com
+ * - HSTS and baseline security headers on every response
+ * - Quiz intake: origin allowlist (not *), 32KB JSON cap, `website` honeypot,
+ *   8/minute in-memory rate limit per IP (optional RATE_LIMITER binding)
+ * - CRM: GoHighLevel contact upsert (secrets GHL_PIT, GHL_LOCATION_ID).
+ *   GHL_LOCATION_ID stays a secret, not a committed var. Missing credentials
+ *   fail closed — no false success and no internal error text to the client.
+ * - Email: Cloudflare Email Sending binding (`EMAIL`) from hello@adazo.com.
+ *   Welcome mail appends a signed /api/unsubscribe link (HMAC key is GHL_PIT).
  *   Domain onboarded: `npx wrangler email sending enable adazo.com`
  * - R2 (`MEDIA` → adazo-media): public GET /media/*, HMAC PUT for Imagine ZDR
  *   (POST /api/media/upload-url → upload_url for image_to_video)
@@ -26,10 +31,24 @@ import { buildWelcomeEmail } from './welcomeEmail'
 import routeMetaJson from './generated/routeMeta.json'
 import { renderShell, type RouteMeta } from './renderShell'
 import {
+  corsHeaders,
+  jsonResponse,
+  originAllowed,
+  rateLimited,
+  readJsonBody,
+  secureResponse,
+} from './requestSecurity'
+import type { RateLimiterBinding } from './requestSecurity'
+import {
   handleMediaPut,
   handleUploadUrl,
   serveMedia,
 } from './media'
+import {
+  addUnsubscribeFooter,
+  createUnsubscribeLink,
+  handleUnsubscribe,
+} from './unsubscribe'
 
 export type { RouteMeta }
 export { renderShell }
@@ -39,6 +58,8 @@ type WorkerEnv = Env & {
   GHL_PIT?: string
   GHL_LOCATION_ID?: string
   MEDIA_UPLOAD_SECRET?: string
+  /** Optional. In-memory limit is used when this binding is absent. */
+  RATE_LIMITER?: RateLimiterBinding
 }
 
 type RouteMetaFile = {
@@ -52,8 +73,6 @@ const routeMeta = routeMetaJson as unknown as RouteMetaFile
 
 const SITE = 'https://adazo.com'
 const CANONICAL_HOST = 'adazo.com'
-const HSTS = 'max-age=31536000'
-const CSP = "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; upgrade-insecure-requests"
 
 type QuizPayload = {
   email?: string
@@ -64,19 +83,12 @@ type QuizPayload = {
   interests?: string[]
   answers?: Record<string, string>
   marketingOptIn?: boolean
+  /** Honeypot. Humans never send it; non-empty values are dropped quietly. */
+  website?: string
 }
 
-const CORS = {
-  'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Methods': 'POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type',
-}
-
-function json(data: unknown, status = 200) {
-  return new Response(JSON.stringify(data), {
-    status,
-    headers: { 'Content-Type': 'application/json', ...CORS },
-  })
+function json(data: unknown, status = 200, request?: Request) {
+  return jsonResponse(SITE, request ?? new Request(SITE), data, status)
 }
 
 function isEmail(s: string) {
@@ -169,13 +181,15 @@ async function sendWelcomeEmailCf(
   env: WorkerEnv,
   toEmail: string,
   body: QuizPayload,
+  unsubscribeUrl: string | null,
 ) {
-  const parts = buildWelcomeEmail({
+  const built = buildWelcomeEmail({
     firstName: body.firstName,
     personaId: body.personaId,
     personaLabel: body.personaLabel,
     interests: body.interests,
   })
+  const parts = unsubscribeUrl ? addUnsubscribeFooter(built, unsubscribeUrl) : built
 
   if (!env.EMAIL) {
     throw new Error('Cloudflare Email Sending is not bound (EMAIL).')
@@ -193,8 +207,10 @@ async function sendWelcomeEmailCf(
     html: parts.html,
     text: parts.text,
     headers: {
-      // One-click unsub landing (preference / contact) — keep first-party
-      'List-Unsubscribe': '<https://adazo.com/quiz>',
+      // Signed one-click link when minting succeeded; otherwise the existing quiz landing.
+      'List-Unsubscribe': unsubscribeUrl
+        ? `<${unsubscribeUrl}>`
+        : '<https://adazo.com/quiz>',
       'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click',
     },
   })
@@ -215,17 +231,19 @@ async function sendWelcomeEmailGhl(
   env: WorkerEnv,
   contactId: string,
   body: QuizPayload,
+  unsubscribeUrl: string | null,
 ) {
   if (!env.GHL_PIT) {
     return { ok: false, provider: 'ghl' as const, status: 0, personaId: body.personaId }
   }
 
-  const parts = buildWelcomeEmail({
+  const built = buildWelcomeEmail({
     firstName: body.firstName,
     personaId: body.personaId,
     personaLabel: body.personaLabel,
     interests: body.interests,
   })
+  const parts = unsubscribeUrl ? addUnsubscribeFooter(built, unsubscribeUrl) : built
 
   const res = await fetch(
     'https://services.leadconnectorhq.com/conversations/messages',
@@ -257,37 +275,71 @@ async function sendWelcomeEmailGhl(
 }
 
 async function handleQuiz(request: Request, env: WorkerEnv) {
-  let body: QuizPayload
-  try {
-    body = (await request.json()) as QuizPayload
-  } catch {
-    return json({ ok: false, error: 'Invalid JSON body' }, 400)
+  if (await rateLimited(SITE, request, env.RATE_LIMITER)) {
+    return json(
+      { ok: false, error: 'Too many submissions. Please try again later.' },
+      429,
+      request,
+    )
+  }
+
+  const parsed = await readJsonBody<unknown>(request)
+  if (!parsed.ok) {
+    return json(
+      {
+        ok: false,
+        error: parsed.reason === 'too-large' ? 'Request too large.' : 'Invalid JSON body',
+      },
+      parsed.reason === 'too-large' ? 413 : 400,
+      request,
+    )
+  }
+  if (!parsed.value || typeof parsed.value !== 'object' || Array.isArray(parsed.value)) {
+    return json({ ok: false, error: 'Invalid request body.' }, 400, request)
+  }
+
+  const body = parsed.value as QuizPayload
+  if (typeof body.website === 'string' && body.website.trim()) {
+    return json({ ok: true, stored: false }, 200, request)
   }
 
   const recipient = String(body.email || '')
     .trim()
     .toLowerCase()
   if (!isEmail(recipient)) {
-    return json({ ok: false, error: 'Valid email required' }, 400)
+    return json({ ok: false, error: 'Valid email required' }, 400, request)
+  }
+
+  // Both secrets are required to store a contact. Do not report success without them.
+  if (!env.GHL_PIT || !env.GHL_LOCATION_ID) {
+    console.error('quiz: missing GHL_PIT or GHL_LOCATION_ID')
+    return json({ ok: false, error: 'Submission could not be completed.' }, 503, request)
   }
 
   try {
-    // CRM still lives in GHL when secrets are present
-    let contactId: string | null = null
-    let isNew = false
-    if (env.GHL_PIT && env.GHL_LOCATION_ID) {
-      const upsert = await ghlUpsertContact(env, body)
-      contactId = upsert.contactId
-      isNew = upsert.isNew
-    }
+    const upsert = await ghlUpsertContact(env, body)
+    const contactId = upsert.contactId
 
     let emailSent = false
     let emailProvider: string | null = null
     let vibeId = body.personaId || null
+    let unsubscribeUrl: string | null = null
+    if (contactId && env.GHL_PIT) {
+      try {
+        unsubscribeUrl = await createUnsubscribeLink(SITE, contactId, env.GHL_PIT)
+      } catch (tokenError) {
+        console.error(
+          'unsubscribe token creation failed',
+          tokenError instanceof Error ? tokenError.message : 'unknown error',
+        )
+      }
+    }
 
+    // Opt-in defaults on in the quiz. Keep sending when the field is omitted,
+    // and still send if the signed link could not be minted (footer is skipped).
     if (body.marketingOptIn !== false) {
       try {
-        const cf = await sendWelcomeEmailCf(env, recipient, body)
+        const cf = await sendWelcomeEmailCf(env, recipient, body, unsubscribeUrl)
         emailSent = true
         emailProvider = 'cloudflare'
         vibeId = cf.personaId
@@ -295,7 +347,7 @@ async function handleQuiz(request: Request, env: WorkerEnv) {
         // Fall back to GHL outbound if CF binding/send fails
         if (contactId) {
           try {
-            const ghl = await sendWelcomeEmailGhl(env, contactId, body)
+            const ghl = await sendWelcomeEmailGhl(env, contactId, body, unsubscribeUrl)
             emailSent = ghl.ok
             emailProvider = ghl.ok ? 'ghl' : null
             vibeId = ghl.personaId || vibeId
@@ -311,17 +363,14 @@ async function handleQuiz(request: Request, env: WorkerEnv) {
       }
     }
 
-    return json({
-      ok: true,
-      contactId,
-      isNew,
-      emailSent,
-      emailProvider,
-      vibeId,
-    })
+    return json(
+      { ok: true, stored: Boolean(contactId), emailSent, emailProvider, vibeId },
+      200,
+      request,
+    )
   } catch (e) {
-    const msg = e instanceof Error ? e.message : 'Submit failed'
-    return json({ ok: false, error: msg }, 400)
+    console.error('quiz submission failed', e instanceof Error ? e.message : 'unknown error')
+    return json({ ok: false, error: 'Submission could not be completed.' }, 400, request)
   }
 }
 
@@ -448,13 +497,20 @@ async function handleRequest(
   }
 
   if (url.pathname === '/api/quiz') {
+    if (!originAllowed(SITE, request)) {
+      return json({ ok: false, error: 'Forbidden' }, 403, request)
+    }
     if (request.method === 'OPTIONS') {
-      return new Response(null, { status: 204, headers: CORS })
+      return new Response(null, { status: 204, headers: corsHeaders(SITE, request) })
     }
     if (request.method === 'POST') {
       return handleQuiz(request, env)
     }
-    return json({ ok: false, error: 'Method not allowed' }, 405)
+    return json({ ok: false, error: 'Method not allowed' }, 405, request)
+  }
+
+  if (url.pathname === '/api/unsubscribe') {
+    return handleUnsubscribe(request, env, SITE)
   }
 
   // Imagine ZDR: mint a short-lived PUT URL that lands in R2
@@ -475,7 +531,7 @@ async function handleRequest(
 
   // API misses are JSON 404s, never the HTML shell
   if (url.pathname.startsWith('/api/')) {
-    return json({ ok: false, error: 'Not found' }, 404)
+    return json({ ok: false, error: 'Not found' }, 404, request)
   }
 
   if (request.method === 'GET' || request.method === 'HEAD') {
@@ -503,11 +559,6 @@ async function handleRequest(
 export default {
   async fetch(request: Request, env: WorkerEnv): Promise<Response> {
     const res = await handleRequest(request, env)
-    const out = new Response(res.body, res)
-    out.headers.set('Strict-Transport-Security', HSTS)
-    out.headers.set('Content-Security-Policy', CSP)
-    out.headers.set('X-Frame-Options', 'DENY')
-    out.headers.set('X-Content-Type-Options', 'nosniff')
-    return out
+    return secureResponse(res)
   },
 }
