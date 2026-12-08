@@ -142,7 +142,17 @@ test('renderShell injects crawler article before #root for a product', () => {
     .find((data) => data['@type'] === 'Product')
   assert.ok(productLd)
   assert.equal(productLd.offers, undefined)
-  assert.equal(outside.includes('iu0e3-20'), false)
+  const buyHref = `https://www.amazon.com/dp/${p.asin}?tag=iu0e3-20`
+  assert.ok(
+    html.includes(
+      `<div id="root"><p id="aeo-buy"><a href="${buyHref}" rel="noopener noreferrer nofollow sponsored">See it on Amazon</a></p>`,
+    ),
+  )
+  assert.equal(
+    outside.split('iu0e3-20').length - 1,
+    1,
+    'Stale offers keep a single tagged buy link in the first HTML',
+  )
 
   const offered = structuredClone(meta)
   const offeredProduct = offered.jsonLd.find((data) => data['@type'] === 'Product')
@@ -167,10 +177,11 @@ test('renderShell injects crawler article before #root for a product', () => {
     offeredOutside,
     new RegExp(`https://www\\.amazon\\.com/dp/${p.asin}\\?tag=iu0e3-20`),
   )
+  assert.match(offeredOutside, /id="aeo-buy"/)
   assert.equal(
     offeredOutside.split('iu0e3-20').length - 1,
-    1,
-    'Associate tag belongs only on the schema.org Offer URL',
+    2,
+    'Associate tag belongs on the schema.org Offer URL and the static buy link',
   )
 })
 

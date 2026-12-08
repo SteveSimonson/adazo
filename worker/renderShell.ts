@@ -76,8 +76,11 @@ function jsonLdScript(data: unknown): string {
   return `<script type="application/ld+json">${json}</script>`
 }
 
-/** DESIGN.md Riviera tokens for no-JS readers; visually hidden when html.js. */
-const CRAWLER_HEAD = `<style>#aeo-main{font-family:"DM Sans",ui-sans-serif,system-ui,sans-serif;color:#1a1418;background:#faf7f8;max-width:42rem;margin:0 auto;padding:24px 16px 40px;line-height:1.6}#aeo-main h1,#aeo-main h2,#aeo-main h3{font-family:"Cormorant Garamond",ui-serif,Georgia,serif;font-weight:600;color:#1a1418}#aeo-main p,#aeo-main dd{color:#4a3f45}html.js #aeo-main{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style><script>document.documentElement.classList.add('js')</script>`
+/** Associates tag baked into the first HTML. Matches the Offer URL in seo.ts. */
+const ASSOCIATE_TAG = 'iu0e3-20'
+
+/** DESIGN.md Riviera tokens for no-JS readers; the article is clipped when html.js. */
+const CRAWLER_HEAD = `<style>#aeo-main{font-family:"DM Sans",ui-sans-serif,system-ui,sans-serif;color:#1a1418;background:#faf7f8;max-width:42rem;margin:0 auto;padding:24px 16px 40px;line-height:1.6}#aeo-main h1,#aeo-main h2,#aeo-main h3{font-family:"Cormorant Garamond",ui-serif,Georgia,serif;font-weight:600;color:#1a1418}#aeo-main p,#aeo-main dd{color:#4a3f45}#aeo-buy{max-width:42rem;margin:0 auto;padding:8px 16px 28px;font-family:"DM Sans",ui-sans-serif,system-ui,sans-serif}#aeo-buy a{display:inline-block;background:#1a1418;color:#faf7f8;text-decoration:none;padding:12px 18px;border-radius:999px}html.js #aeo-main{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style><script>document.documentElement.classList.add('js')</script>`
 
 function renderLinkList(links: CrawlerLink[] | undefined): string {
   if (!links?.length) return ''
@@ -146,6 +149,38 @@ export function renderCrawlerArticle(crawler: CrawlerBody): string {
   return `<article id="aeo-main"><h1>${escapeHtmlText(crawler.h1)}</h1>${image}${paras}${crawler.html ?? ''}${renderSections(crawler.sections)}${faq}${houseNav()}<p>${escapeHtmlText(crawler.disclosure)}</p></article>`
 }
 
+/** Tagged product URL from schema sku. Offers may be omitted when the check is stale. */
+export function productBuyHref(meta: RouteMeta | null): string | null {
+  for (const block of meta?.jsonLd ?? []) {
+    if (block['@type'] !== 'Product') continue
+    const sku = block.sku
+    if (typeof sku === 'string' && /^[A-Z0-9]{10}$/.test(sku)) {
+      return `https://www.amazon.com/dp/${sku}?tag=${ASSOCIATE_TAG}`
+    }
+  }
+  return null
+}
+
+function renderBuyControl(href: string): string {
+  return `<p id="aeo-buy"><a href="${escapeHtmlAttr(href)}" rel="noopener noreferrer nofollow sponsored">See it on Amazon</a></p>`
+}
+
+/**
+ * Buy control sits inside #root, outside #aeo-main.
+ * createRoot replaces #root, so JS shoppers get the app button and no duplicate.
+ * No-JS readers and the first HTML response still have a tagged href.
+ */
+function injectBuyControl(html: string, href: string): string {
+  const buy = renderBuyControl(href)
+  if (html.includes('<div id="root"></div>')) {
+    return html.replace('<div id="root"></div>', `<div id="root">${buy}</div>`)
+  }
+  if (html.includes('<div id="root">')) {
+    return html.replace('<div id="root">', `<div id="root">${buy}`)
+  }
+  return html.replace('</body>', `${buy}</body>`)
+}
+
 function injectCrawler(html: string, crawler: CrawlerBody): string {
   let out = html.includes('</head>')
     ? html.replace('</head>', `${CRAWLER_HEAD}</head>`)
@@ -198,6 +233,8 @@ export function renderShell(
     '</head>',
     `${preload}${schemas.map(jsonLdScript).join('')}</head>`,
   )
+  const buyHref = productBuyHref(meta)
+  if (buyHref) out = injectBuyControl(out, buyHref)
   if (meta?.crawler) {
     out = injectCrawler(out, meta.crawler)
   }
