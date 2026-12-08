@@ -9521,21 +9521,22 @@ export const productEnrichments: ProductEnrichment[] = [
         "Fragrance-free and oil-free do not mean matte"
       ],
       "bestFor": [
-        "Someone who wants a fragrance-free, oil-free SPF 46 and does not need matte",
+        "Someone who wants a tinted, fragrance-free, oil-free SPF 46 and does not need matte",
         "Shoppers who look for zinc oxide on a face sunscreen"
       ],
       "skipIf": [
         "You want a matte finish",
+        "You want the untinted UV Clear",
         "You need a large family bottle or a heavily scented spray"
       ]
     },
     "blog": {
       "title": "SPF 46 in 1.7 oz",
-      "dek": "About $46. 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+      "dek": "About $46. Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
       "sections": [
         {
           "heading": "SPF 46 in 1.7 oz",
-          "body": "EltaMD UV Clear is 1.7 oz, SPF 46, with zinc oxide in the name. The formula is oil-free and fragrance-free. Those four facts are the sunscreen. It is a face product at that small fill. SPF 46 is the labeled number, not a personal sun story and not a medical treatment."
+          "body": "EltaMD UV Clear Tinted is 1.7 oz, SPF 46, with zinc oxide in the name. The formula is tinted, oil-free, and fragrance-free. It is a face product at that small fill. SPF 46 is the labeled number, not a personal sun story and not a medical treatment. The untinted UV Clear is a different listing."
         },
         {
           "heading": "Matte is the wrong hope",
@@ -9543,14 +9544,14 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Forty-six dollars, a snapshot",
-          "body": "The price hint is $46. About $46 is a recent look at EltaMD UV Clear Face Sunscreen with Zinc Oxide, and the cart can show another number. The SPF stays 46 and the finish warning stays in place."
+          "body": "The price hint is $46. About $46 is a recent look at EltaMD UV Clear Tinted, and the cart can show another number. The SPF stays 46 and the finish warning stays in place."
         }
       ]
     },
     "faq": [
       {
-        "q": "What SPF and size is EltaMD UV Clear?",
-        "a": "SPF 46, 1.7 oz."
+        "q": "What SPF and size is EltaMD UV Clear Tinted?",
+        "a": "SPF 46, 1.7 oz, tinted."
       },
       {
         "q": "Is it fragrance-free?",
@@ -9562,12 +9563,12 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "Is $46 guaranteed?",
-        "a": "No. About $46 is a recent look at EltaMD UV Clear Face Sunscreen with Zinc Oxide, and the cart can show another number."
+        "a": "No. About $46 is a recent look at EltaMD UV Clear Tinted, and the cart can show another number."
       }
     ],
     "setupTips": [
       "You want a matte finish",
-      "Check the live page still matches this limit: 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+      "Check the live page still matches this limit: Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
       "About $46 can move before you check out."
     ],
     "researchNotes": [

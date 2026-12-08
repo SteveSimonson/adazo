@@ -5292,7 +5292,7 @@ export const products: Product[] = [
 {
   "id": "ad-163",
   "slug": "eltamd-eltamd-uv-clear-face-sunscreen-zinc-oxide",
-  "name": "EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide,",
+  "name": "EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide",
   "tagline": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
   "description": "EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide. Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
   "category": "sun-spf",
@@ -5321,7 +5321,7 @@ export const products: Product[] = [
   ],
   "priceHint": 46,
   "asin": "B00ZPWR0N8",
-  "searchKeywords": "EltaMD EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide,",
+  "searchKeywords": "EltaMD EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide",
   "badge": "New",
   "images": [
     "https://m.media-amazon.com/images/I/71bM5lg60zL._AC_SL1500_.jpg",
