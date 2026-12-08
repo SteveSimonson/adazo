@@ -4801,7 +4801,14 @@ export const products: Product[] = [
   "asin": "B004Y9GTOO",
   "searchKeywords": "Maybelline Maybelline Instant Age Rewind Eraser Dark Circles Multi-Use",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61Rvwym7itL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31A3MZjwE+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Q2c359YUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ky001l4cL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51yCZDFIL+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51CnQzEUCML._AC_SL1500_.jpg"
+  ],
   "hue": 96,
   "source": "curated",
 },
