@@ -2570,7 +2570,14 @@ export const products: Product[] = [
   "asin": "B0DTKCN3Z4",
   "searchKeywords": "medicube medicube Capsule Cream with Salmon DNA PDRN",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/51yJ5VGB3qL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31dsZPChNAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41IHOOfSdEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41dADRqfQiL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41JAuDlqXyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Ukz6wITML._AC_SL1500_.jpg"
+  ],
   "hue": 40,
   "source": "curated",
 },
@@ -2608,7 +2615,14 @@ export const products: Product[] = [
   "asin": "B001P2JZBC",
   "searchKeywords": "Revlon Revlon ColorStay Overtime Lipcolor, 350 Bare Maximum",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71wkxNs+csL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41bD7R2jKqL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61845mO2MmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/614RzV2g9CL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71135x4290L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61T8y2+k+XL._AC_SL1500_.jpg"
+  ],
   "hue": 336,
   "source": "curated",
 },
@@ -2646,7 +2660,14 @@ export const products: Product[] = [
   "asin": "B08BW46XXK",
   "searchKeywords": "Vanicream Vanicream Daily Facial Moisturizer, Lightweight, Non-Greasy, 3 Fl",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61i5bO31JRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Y8s0TfNQL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/713H5x493vL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71rM2dG6-JL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71q8s90l5IL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71p6i2555CL._AC_SL1500_.jpg"
+  ],
   "hue": 128,
   "source": "curated",
 },
@@ -2729,7 +2750,14 @@ export const products: Product[] = [
   "asin": "B0FPQ3Z16S",
   "searchKeywords": "medicube medicube Jelly Cream with Hyaluronic Acid for Long-lasting",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/41xGxXY6AFL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41423dljgfL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41m2YRcG9VL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41vEmsi3f-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41xVxfFBAjL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41bZPICiCiL._AC_SL1500_.jpg"
+  ],
   "hue": 100,
   "source": "curated",
 },
@@ -2812,7 +2840,14 @@ export const products: Product[] = [
   "asin": "B000H3I2JG",
   "searchKeywords": "Revlon Revlon ColorStay Pencil Waterproof Eyeliner, 202 Black Brown",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/41VGuNER8FL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51vIE7ISF+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/516joFpPtPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/513BscBm6cL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51Ux0u1aeXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41L8eAjUKfL._AC_SL1500_.jpg"
+  ],
   "hue": 196,
   "source": "curated",
 },
@@ -2850,7 +2885,14 @@ export const products: Product[] = [
   "asin": "B008EKY8VK",
   "searchKeywords": "L'Oreal Paris L'Oreal Paris Revitalift Triple Power Anti-Aging Face Moisturizer, Pro",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71FNxwqISJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/417CElRN9WL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41fSnYvDxOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51c00RFiauL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51Dt8WyfRWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41MBUS16vlL._AC_SL1500_.jpg"
+  ],
   "hue": 56,
   "source": "curated",
 },
@@ -2888,7 +2930,14 @@ export const products: Product[] = [
   "asin": "B09C1LW874",
   "searchKeywords": "PURITO PURITO Oat Calming Gel Cream for Sensitive Skin,",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/41PcJuLnUsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31fgexFLWmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51sU1kPOZ0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41KzykP-LrL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ikv8iawbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41jb0kXNJkL._AC_SL1500_.jpg"
+  ],
   "hue": 40,
   "source": "curated",
 },
@@ -2926,7 +2975,14 @@ export const products: Product[] = [
   "asin": "B0FFW9SQRW",
   "searchKeywords": "Terra Lotus Terra Lotus Organic Grass-Fed Beef Tallow Balm with Raw",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61G4Ut9ZxmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41V35lzIdaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51dJDsY1LPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41-p3tGH3zL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51lg+zcGqoL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ktQoS2f3L._AC_SL1500_.jpg"
+  ],
   "hue": 140,
   "source": "curated",
 },
@@ -2964,7 +3020,14 @@ export const products: Product[] = [
   "asin": "B002LFNOVY",
   "searchKeywords": "Maybelline Maybelline Color Sensational Lipstick, Lip Makeup, Cream Finish,",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71e+4ATg9fL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31uLH6dzeuL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41+wX24Cq4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51+Tgi+1kEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41SAcWuqRgL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/610-KZ26ZbL._AC_SL1500_.jpg"
+  ],
   "hue": 286,
   "source": "curated",
 },
@@ -3002,7 +3065,14 @@ export const products: Product[] = [
   "asin": "B08Q1L93C3",
   "searchKeywords": "COVERGIRL COVERGIRL Outlast All-Day Lip Color with Moisturizing Topcoat,",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/31T3HTk4sbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41VT-j96zSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31NPgOE5ipL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Ufn5fEV8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41aH9nI2kxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41gFHK-6BtL._AC_SL1500_.jpg"
+  ],
   "hue": 219,
   "source": "curated",
 },
@@ -3130,7 +3200,14 @@ export const products: Product[] = [
   "asin": "B07CKFQXNZ",
   "searchKeywords": "The Lip Bar The Lip Bar Nonstop Liquid Matte Lipstick, Bawse Lady",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/41RChju3kSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51nAAUS3f8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51gcQg8JDhL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51aRI3UFh6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51iU6WzGDRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41tJ0DP46DL._AC_SL1500_.jpg"
+  ],
   "hue": 287,
   "source": "curated",
 },
@@ -3213,7 +3290,14 @@ export const products: Product[] = [
   "asin": "B00T0C9XRK",
   "searchKeywords": "essence essence Lash Princess False Lash Effect Mascara",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71JKC7rsK2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/615WoYgkXlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71s8+011n+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71-331-m+NL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/715+7t+0+NL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61H8Gy0K13L._AC_SL1500_.jpg"
+  ],
   "hue": 56,
   "source": "curated",
 },
@@ -3251,7 +3335,14 @@ export const products: Product[] = [
   "asin": "B0BBBSMV94",
   "searchKeywords": "Native Native Coconut & Vanilla Shampoo and Conditioner",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71r9Zwpw9lL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41P2y3wsrJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41xk9FMwt6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41TNkdVw3lL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51IDaOk3yPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51i+HcHymxL._AC_SL1500_.jpg"
+  ],
   "hue": 328,
   "source": "curated",
 },
@@ -3334,7 +3425,14 @@ export const products: Product[] = [
   "asin": "B0DXQFGJBJ",
   "searchKeywords": "TRESemmé TRESemmé Rich Moisture Shampoo & Conditioner Set",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61Ljn+yI7rL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41jnDzWe3aL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41fUoySZDEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41famlOC2mL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41KJn3fGk1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51+rHG4OHxL._AC_SL1500_.jpg"
+  ],
   "hue": 343,
   "source": "curated",
 },
@@ -3372,7 +3470,14 @@ export const products: Product[] = [
   "asin": "B0GPDP1NQ1",
   "searchKeywords": "Pantene Pantene Shampoo & Conditioner Set, Daily Moisture Renewal",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/41xHMjCq+VL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41CWuo70MbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/416trCC9kRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51RL71tYVVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51WHBL8dyLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/410t0Xm2eAL._AC_SL1500_.jpg"
+  ],
   "hue": 1,
   "source": "curated",
 },
@@ -3410,7 +3515,14 @@ export const products: Product[] = [
   "asin": "B07PBQZ3KF",
   "searchKeywords": "e.l.f. e.l.f. Instant Lift Brow Pencil",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/51q4yBqcL0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21gS93bwlaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41svnMgbFuL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41e6eUbPGdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51gcPpWsPkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41mxl-DgdiL._AC_SL1500_.jpg"
+  ],
   "hue": 303,
   "source": "curated",
 },
@@ -3493,7 +3605,14 @@ export const products: Product[] = [
   "asin": "B004BIZ0PM",
   "searchKeywords": "L'Oréal Paris L'Oréal Paris Voluminous Original Mascara",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61vuiK6d7RL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31-ICBRxi9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41mKiTE2CCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51QbebbD3EL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51S5ycthWNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/510AYIaKo0L._AC_SL1500_.jpg"
+  ],
   "hue": 346,
   "source": "curated",
 },
@@ -3531,7 +3650,14 @@ export const products: Product[] = [
   "asin": "B07QC43BXB",
   "searchKeywords": "L'Oreal Paris L'Oreal Paris EverPure Moisture Shampoo and Conditioner Set",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/816UeZMogrL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41MUzj8r4RL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51G7xUxYSNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41dEpS1kxKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51J9x0Eb1HL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51DzXaqtrkL._AC_SL1500_.jpg"
+  ],
   "hue": 263,
   "source": "curated",
 },
@@ -3569,7 +3695,14 @@ export const products: Product[] = [
   "asin": "B084ZWKJ8S",
   "searchKeywords": "OUAI OUAI Fine Hair Shampoo and Conditioner Set",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/51JfDGJYNvL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31zllzE+acL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/418MYa7oXnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41lu01OgfyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41XQfcpxiuL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41tnukO+GQL._AC_SL1500_.jpg"
+  ],
   "hue": 100,
   "source": "curated",
 },
@@ -3607,7 +3740,10 @@ export const products: Product[] = [
   "asin": "B082WZTJV5",
   "searchKeywords": "Grande Cosmetics Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71Whd2okyBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41y2Yw6zsML._AC_SL1500_.jpg"
+  ],
   "hue": 257,
   "source": "curated",
 },
@@ -3645,7 +3781,14 @@ export const products: Product[] = [
   "asin": "B082YPRCMM",
   "searchKeywords": "wet n wild wet n wild Mega Last Breakup Proof Waterproof Retractable Gel",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71+f2s7pQ8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81f8eP1jNmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61P5wB+7D9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61XFm3V9p9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61c5iQfE-xL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61JLhiKMnJL._AC_SL1500_.jpg"
+  ],
   "hue": 238,
   "source": "curated",
 },
@@ -3818,7 +3961,14 @@ export const products: Product[] = [
   "asin": "B075LMF5NF",
   "searchKeywords": "BaBylissPRO BaBylissPRO Nano Titanium Mini Flat Iron Hair Straightener",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61iXmf+r-XL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31sTcYd64sL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41laaeYHisL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41l8anklWbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41DDSXFfbbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41pGozavTuL._AC_SL1500_.jpg"
+  ],
   "hue": 339,
   "source": "curated",
 },
@@ -3856,7 +4006,14 @@ export const products: Product[] = [
   "asin": "B0FM2CCBS1",
   "searchKeywords": "eos eos Cashmere Body Mist- Vanilla",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61a3jzoKtmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31EcShcZyVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31uscCI1Q4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41WFgTIxIJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51qzuQqUF2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41NE0LmU00L._AC_SL1500_.jpg"
+  ],
   "hue": 289,
   "source": "curated",
 },
@@ -3939,7 +4096,14 @@ export const products: Product[] = [
   "asin": "B09X5BQ969",
   "searchKeywords": "Bella Vita Luxury Bella Vita Luxury Bellavita Luxury Honey Oud Eau de Parfum",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61XgBmBmp3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31e79e6dvCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41xgUHfM5fL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51u552tCElL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51VKMUkjD2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/4162dV1SlaL._AC_SL1500_.jpg"
+  ],
   "hue": 9,
   "source": "curated",
 },
@@ -3977,7 +4141,14 @@ export const products: Product[] = [
   "asin": "B0D23654ZR",
   "searchKeywords": "Bodycology Bodycology Long-Lasting Fragrance Body Mist, Cherry Blossom, 8",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/31TL-nMxyCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Z2Brdx9IL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51wMPJjPTwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41yCUJW3OZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41DLPNwkr0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/411FdEQnwPL._AC_SL1500_.jpg"
+  ],
   "hue": 351,
   "source": "curated",
 },
@@ -4015,7 +4186,12 @@ export const products: Product[] = [
   "asin": "B0BZD3PQVZ",
   "searchKeywords": "Dossier Dossier Ambery Saffron - Inspired by Baccarat Rouge",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/31+vpMYq2pL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41sI6Cq1jOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/311X-Tpe30L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31PA2xv-0ZL._AC_SL1500_.jpg"
+  ],
   "hue": 215,
   "source": "curated",
 },
@@ -4053,7 +4229,12 @@ export const products: Product[] = [
   "asin": "B0HGHFP1JC",
   "searchKeywords": "Victoria's Secret Victoria's Secret Body Fragrance Mist, Pure Seduction",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/614fdJMoZ+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31+3V7VOS0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31r8YkuyQDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41INfk2bInL._AC_SL1500_.jpg"
+  ],
   "hue": 48,
   "source": "curated",
 },
@@ -4091,7 +4272,10 @@ export const products: Product[] = [
   "asin": "B0C2PRWWRJ",
   "searchKeywords": "Victoria's Secret Victoria's Secret Bombshell Summer Scented Fragrance Mist",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/31kcS3IMx6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71D84gWR2JL._AC_SL1500_.jpg"
+  ],
   "hue": 127,
   "source": "curated",
 },
@@ -4174,7 +4358,14 @@ export const products: Product[] = [
   "asin": "B0BZDZJDTG",
   "searchKeywords": "Dossier Dossier Ambery Vanilla - Women EDP",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61636Y+k6XL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31jkvDaRYfL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41NZTBrBCEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/411WSvFQAmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Dj3XMVGOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31UQtt3VWhL._AC_SL1500_.jpg"
+  ],
   "hue": 52,
   "source": "curated",
 },
@@ -4257,7 +4448,10 @@ export const products: Product[] = [
   "asin": "B0961ZS96M",
   "searchKeywords": "K18 K18 Leave-In Molecular Repair Hair Mask",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/710BX5Vlu9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41dsFtkmj6L._AC_SL1500_.jpg"
+  ],
   "hue": 22,
   "source": "curated",
 },
@@ -4295,7 +4489,14 @@ export const products: Product[] = [
   "asin": "B0DV42H38H",
   "searchKeywords": "CeraVe CeraVe Gentle Hydrating Shampoo with Hyaluronic Acid for",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71U5J4gT4qL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71n5oH45RjL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Q-fF7W7nL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/711Lq5Yg2YL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71o-c9QjL8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71uWcI0-uDL._AC_SL1500_.jpg"
+  ],
   "hue": 161,
   "source": "curated",
 },
@@ -4333,7 +4534,14 @@ export const products: Product[] = [
   "asin": "B086S4Q7JH",
   "searchKeywords": "Herbal Essences Herbal Essences Shampoo & Conditioner Set, Rose Hips -",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71rA9Nq-rFL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81jre+Jf-uL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Oblef7B0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71NrQaP16dL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51i3YLQncNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/614kxeB-6uL._AC_SL1500_.jpg"
+  ],
   "hue": 341,
   "source": "curated",
 },
@@ -4371,7 +4579,14 @@ export const products: Product[] = [
   "asin": "B08B4G79VN",
   "searchKeywords": "Conair Conair Curling Iron Brush for Short Hair, Nylon",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/51WCMimiTPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21zuMnbw6bL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41qMIRG66aL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Y40PfxoIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41qxOvbfyoL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41G92dhf7JL._AC_SL1500_.jpg"
+  ],
   "hue": 275,
   "source": "curated",
 },
@@ -4409,7 +4624,14 @@ export const products: Product[] = [
   "asin": "B0H2G28G12",
   "searchKeywords": "Salt & Stone Salt & Stone Hair & Body Mist for Women &",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/31sCIJCO0lL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Za-tGpZhL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41pxwF5ZpDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41wuzlThwnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41rO8S8AX8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41pxjCtBNtL._AC_SL1500_.jpg"
+  ],
   "hue": 110,
   "source": "curated",
 },
@@ -4447,7 +4669,14 @@ export const products: Product[] = [
   "asin": "B0DF85K4N5",
   "searchKeywords": "Lattafa Lattafa Angham Eau de Parfum",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/31PxAcuHWSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41xAYX4ZoEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41eu0rCzFkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41-p1-8RpTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/511nNxMOiQL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41z9BYbWYIL._AC_SL1500_.jpg"
+  ],
   "hue": 329,
   "source": "curated",
 },
@@ -4530,7 +4759,11 @@ export const products: Product[] = [
   "asin": "B0FHBRTBFK",
   "searchKeywords": "Lattafa Lattafa Angham – Citrus, Spicy, Gourmand, Musky –",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61MP+H2Y0BL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21TpjQbEK7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51pjgpEgPPL._AC_SL1500_.jpg"
+  ],
   "hue": 56,
   "source": "curated",
 },
@@ -4606,7 +4839,14 @@ export const products: Product[] = [
   "asin": "B00PFCSO1U",
   "searchKeywords": "Maybelline Maybelline Fit Me Matte + Poreless Pressed Face",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/81aT8hlgjeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41u5XWvHJtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51YZkmfTr0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/517d76vXFEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51S-R+qwXML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51HCGz29R0L._AC_SL1500_.jpg"
+  ],
   "hue": 66,
   "source": "curated",
 },
@@ -4644,7 +4884,14 @@ export const products: Product[] = [
   "asin": "B09XMYFTB7",
   "searchKeywords": "e.l.f. e.l.f. Power Grip Primer",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61FfGNgMGsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31t+Ua+JWSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31wZaj4NUNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51+wliydZcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41cwT-WGSKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51pGrAglYGL._AC_SL1500_.jpg"
+  ],
   "hue": 331,
   "source": "curated",
 },
@@ -4727,7 +4974,14 @@ export const products: Product[] = [
   "asin": "B0DCW1WQYH",
   "searchKeywords": "T3 T3 CurlWrap Automatic Rotating Curling Iron with Longer",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/31xlwNlfy9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21miZYIXF1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41fBKEVOcOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51+kpeqqSnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/313aly0O-aL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/412DCFjmiIL._AC_SL1500_.jpg"
+  ],
   "hue": 233,
   "source": "curated",
 },
@@ -4765,7 +5019,11 @@ export const products: Product[] = [
   "asin": "B0CW7M1Y96",
   "searchKeywords": "Hot Tools Hot Tools Professional 1.25\" Extended Barrel Curling Iron",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/51vE5fNqaeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/3141k-v2SkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51HxPmPqnXL._AC_SL1500_.jpg"
+  ],
   "hue": 114,
   "source": "curated",
 },
@@ -4803,7 +5061,10 @@ export const products: Product[] = [
   "asin": "B0CW6MK8Z5",
   "searchKeywords": "Hot Tools Hot Tools 24K Gold Professional 1/2\" Extended Barrel Curling",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/51key6ynhmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31HobPrgE4L._AC_SL1500_.jpg"
+  ],
   "hue": 41,
   "source": "curated",
 },
@@ -4841,7 +5102,10 @@ export const products: Product[] = [
   "asin": "B0CW7J7F4M",
   "searchKeywords": "Hot Tools Hot Tools Professional 3/4\" Extended Barrel Curling Iron",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/51dhR0XwK9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21bL0gUgjoL._AC_SL1500_.jpg"
+  ],
   "hue": 94,
   "source": "curated",
 },
@@ -4879,7 +5143,14 @@ export const products: Product[] = [
   "asin": "B07F7Q4PTN",
   "searchKeywords": "ghd ghd Platinum+ Styler 1\" Flat Iron Hair Straightener,",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/31Cye9MlGyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41jtQezZ4ZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51-hvE5NV6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51zssouSF5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41QdTw5OQdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51vnj9+vjyL._AC_SL1500_.jpg"
+  ],
   "hue": 347,
   "source": "curated",
 },
@@ -4917,7 +5188,14 @@ export const products: Product[] = [
   "asin": "B0GTRNWPHK",
   "searchKeywords": "Bio Ionic Bio Ionic Twist 3-in-1 Interchangeable Curling Iron & Wand",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61YgP7FANcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31mTFARy0BL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/517DJQ6KzhL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51TzRp7n2VL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51oXsVEbFzL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51GqHWktVxL._AC_SL1500_.jpg"
+  ],
   "hue": 200,
   "source": "curated",
 },
@@ -4955,7 +5233,14 @@ export const products: Product[] = [
   "asin": "B071ZGFB7Y",
   "searchKeywords": "iMissiu iMissiu Tourmaline 3 in 1 Curling Wand Set",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/51+1c8YZPxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41HeSNil4gL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31u7KesitZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/518zJV1niKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31vZY6GKl6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51mfHPYKfVL._AC_SL1500_.jpg"
+  ],
   "hue": 142,
   "source": "curated",
 },
@@ -5007,15 +5292,15 @@ export const products: Product[] = [
 {
   "id": "ad-163",
   "slug": "eltamd-eltamd-uv-clear-face-sunscreen-zinc-oxide",
-  "name": "EltaMD UV Clear Face Sunscreen with Zinc Oxide,",
-  "tagline": "1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
-  "description": "EltaMD UV Clear Face Sunscreen with Zinc Oxide,. 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+  "name": "EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide",
+  "tagline": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+  "description": "EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide. Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
   "category": "sun-spf",
   "collection": "Sun Spf",
   "brand": "EltaMD",
   "material": "Formula",
   "features": [
-    "1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+    "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
     "Listed around $46 on the product page",
     "EltaMD sun spf",
     "Confirm the live Amazon page before you buy"
@@ -5023,7 +5308,7 @@ export const products: Product[] = [
   "specs": [
     {
       "label": "Limit",
-      "value": "1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte fi"
+      "value": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for a matte finish"
     },
     {
       "label": "Price seen",
@@ -5036,9 +5321,16 @@ export const products: Product[] = [
   ],
   "priceHint": 46,
   "asin": "B00ZPWR0N8",
-  "searchKeywords": "EltaMD EltaMD UV Clear Face Sunscreen with Zinc Oxide,",
+  "searchKeywords": "EltaMD EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71bM5lg60zL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41c-xTOdk-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/414Vxn0RhlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41vwi0E9gzL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51IjdIHsD6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41KqaP3rtrL._AC_SL1500_.jpg"
+  ],
   "hue": 116,
   "source": "curated",
 },
@@ -5161,7 +5453,14 @@ export const products: Product[] = [
   "asin": "B0048F5ATO",
   "searchKeywords": "OGX OGX Renewing + Argan Oil of Morocco Shampoo",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71IZaT3F7OL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41S6hO6dhWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/414QXzjNIjL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41zuDzd3hhL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/415ntqt9rxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51YcSyDgGdL._AC_SL1500_.jpg"
+  ],
   "hue": 276,
   "source": "curated",
 },
@@ -5244,7 +5543,14 @@ export const products: Product[] = [
   "asin": "B0CGTW78F9",
   "searchKeywords": "Luseta Luseta Rosemary Mint Shampoo and Conditioner Set for",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/41mr1Ka+xrL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41QbUfQk8UL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41QRayd3J7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41-UsNl7flL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41H8tXCCB3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41FNaoMREML._AC_SL1500_.jpg"
+  ],
   "hue": 189,
   "source": "curated",
 },
@@ -5282,7 +5588,14 @@ export const products: Product[] = [
   "asin": "B00IDD0A92",
   "searchKeywords": "HASK HASK Monoi Coconut Oil Nourishing Shampoo",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61D8P0nrb8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71yoFEBpxxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71wqBVK5A4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/515LToEbxeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31LjAoWPFEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31rw6+HPKwL._AC_SL1500_.jpg"
+  ],
   "hue": 326,
   "source": "curated",
 },
@@ -5320,7 +5633,14 @@ export const products: Product[] = [
   "asin": "B0GP9GNJVB",
   "searchKeywords": "Kitsch Kitsch Rice Water Solid Shampoo and Conditioner Set",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/81zieqMUqML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/518DJ6kV9kL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51ETxoNjWtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Yk36yd+6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ToD9buELL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41WtdZPT54L._AC_SL1500_.jpg"
+  ],
   "hue": 191,
   "source": "curated",
 },
@@ -5328,14 +5648,14 @@ export const products: Product[] = [
   "id": "ad-171",
   "slug": "grande-cosmetics-grande-cosmetics-grandelash-md-lash-enhanci-2",
   "name": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum",
-  "tagline": "1 ml, 6-week supply, wrong for those who want a larger multi-month size",
-  "description": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum. 1 ml, 6-week supply, wrong for those who want a larger multi-month size",
+  "tagline": "2 ml tube on this listing, not the 1 ml starter",
+  "description": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum. 2 ml tube on this listing, not the 1 ml starter",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Grande Cosmetics",
   "material": "Formula",
   "features": [
-    "1 ml, 6-week supply, wrong for those who want a larger multi-month size",
+    "2 ml tube on this listing, not the 1 ml starter",
     "Listed around $36 on the product page",
     "Grande Cosmetics makeup",
     "Confirm the live Amazon page before you buy"
@@ -5343,7 +5663,7 @@ export const products: Product[] = [
   "specs": [
     {
       "label": "Limit",
-      "value": "1 ml, 6-week supply, wrong for those who want a larger multi-month size"
+      "value": "2 ml tube on this listing, not the 1 ml starter"
     },
     {
       "label": "Price seen",
@@ -5358,7 +5678,10 @@ export const products: Product[] = [
   "asin": "B00325D0WK",
   "searchKeywords": "Grande Cosmetics Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/71Tfs0iyo5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Rx7r18xFL._AC_SL1500_.jpg"
+  ],
   "hue": 236,
   "source": "curated",
 },
@@ -5396,7 +5719,14 @@ export const products: Product[] = [
   "asin": "B01LW1983J",
   "searchKeywords": "Julep Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/51CrFgP0i7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/519Xj3LKT-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41WDpmv20UL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41kWybkBDHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41fTfkoNH0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41WQ0kZzWzL._AC_SL1500_.jpg"
+  ],
   "hue": 55,
   "source": "curated",
 },
@@ -5434,7 +5764,14 @@ export const products: Product[] = [
   "asin": "B0F566TFJN",
   "searchKeywords": "Thrive Causemetics Thrive Causemetics Liquid Lash Extensions Mascara",
   "badge": "New",
-  "images": [],
+  "images": [
+    "https://m.media-amazon.com/images/I/61XEyq3FZ3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41U7AQTnUGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51lLek-RgrL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41qAInlnhTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41MJC3L-qUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51vqDo4BgzL._AC_SL1500_.jpg"
+  ],
   "hue": 59,
   "source": "curated",
 }

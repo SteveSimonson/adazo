@@ -9511,7 +9511,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "eltamd-eltamd-uv-clear-face-sunscreen-zinc-oxide",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "EltaMD UV Clear Face Sunscreen with Zinc Oxide is a 1.7 oz, SPF 46, oil-free and fragrance-free lotion, and it is wrong if you want a matte finish. Forty-six dollars is a snapshot Amazon can change, not a promise of a medical outcome.",
+      "verdict": "EltaMD UV Clear Tinted is a 1.7 oz, SPF 46, oil-free and fragrance-free tinted lotion, and it is wrong if you want a matte finish. Forty-six dollars is a snapshot Amazon can change, not a promise of a medical outcome.",
       "love": [
         "SPF 46, zinc oxide, oil-free, and fragrance-free are all on a 1.7 oz face sunscreen",
         "The matte mismatch is printed"
@@ -9521,21 +9521,22 @@ export const productEnrichments: ProductEnrichment[] = [
         "Fragrance-free and oil-free do not mean matte"
       ],
       "bestFor": [
-        "Someone who wants a fragrance-free, oil-free SPF 46 and does not need matte",
+        "Someone who wants a tinted, fragrance-free, oil-free SPF 46 and does not need matte",
         "Shoppers who look for zinc oxide on a face sunscreen"
       ],
       "skipIf": [
         "You want a matte finish",
+        "You want the untinted UV Clear",
         "You need a large family bottle or a heavily scented spray"
       ]
     },
     "blog": {
       "title": "SPF 46 in 1.7 oz",
-      "dek": "About $46. 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+      "dek": "About $46. Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
       "sections": [
         {
           "heading": "SPF 46 in 1.7 oz",
-          "body": "EltaMD UV Clear is 1.7 oz, SPF 46, with zinc oxide in the name. The formula is oil-free and fragrance-free. Those four facts are the sunscreen. It is a face product at that small fill. SPF 46 is the labeled number, not a personal sun story and not a medical treatment."
+          "body": "EltaMD UV Clear Tinted is 1.7 oz, SPF 46, with zinc oxide in the name. The formula is tinted, oil-free, and fragrance-free. It is a face product at that small fill. SPF 46 is the labeled number, not a personal sun story and not a medical treatment. The untinted UV Clear is a different listing."
         },
         {
           "heading": "Matte is the wrong hope",
@@ -9543,14 +9544,14 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Forty-six dollars, a snapshot",
-          "body": "The price hint is $46. About $46 is a recent look at EltaMD UV Clear Face Sunscreen with Zinc Oxide, and the cart can show another number. The SPF stays 46 and the finish warning stays in place."
+          "body": "The price hint is $46. About $46 is a recent look at EltaMD UV Clear Tinted, and the cart can show another number. The SPF stays 46 and the finish warning stays in place."
         }
       ]
     },
     "faq": [
       {
-        "q": "What SPF and size is EltaMD UV Clear?",
-        "a": "SPF 46, 1.7 oz."
+        "q": "What SPF and size is EltaMD UV Clear Tinted?",
+        "a": "SPF 46, 1.7 oz, tinted."
       },
       {
         "q": "Is it fragrance-free?",
@@ -9562,12 +9563,12 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "Is $46 guaranteed?",
-        "a": "No. About $46 is a recent look at EltaMD UV Clear Face Sunscreen with Zinc Oxide, and the cart can show another number."
+        "a": "No. About $46 is a recent look at EltaMD UV Clear Tinted, and the cart can show another number."
       }
     ],
     "setupTips": [
       "You want a matte finish",
-      "Check the live page still matches this limit: 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+      "Check the live page still matches this limit: Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
       "About $46 can move before you check out."
     ],
     "researchNotes": [
@@ -10055,54 +10056,54 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "grande-cosmetics-grande-cosmetics-grandelash-md-lash-enhanci-2",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "This Grande Cosmetics GrandeLASH-MD listing is a 1 ml serum sold as a 6-week supply, and it is the wrong pick if you want a larger multi-month size. Thirty-six dollars is a snapshot Amazon can change, not a promise of a lash change.",
+      "verdict": "This Grande Cosmetics GrandeLASH-MD listing is the 2 ml tube. The 1 ml starter is a different listing. Thirty-six dollars is a snapshot Amazon can change, not a promise of a lash change.",
       "love": [
-        "Six weeks and 1 ml are paired, so the short supply is obvious",
-        "The alternative named is a larger multi-month size, not a specific three-month bottle"
+        "The live listing names a 2 ml tube",
+        "The 1 ml starter stays on its own page, so the two sizes are not mixed"
       ],
       "caveats": [
         "Enhancing is still only the product name",
-        "A $36 snapshot on 1 ml is a steep hint for a six-week window"
+        "The listing names 2 ml and does not print a week count for this tube"
       ],
       "bestFor": [
-        "Someone testing GrandeLASH-MD for six weeks at 1 ml",
-        "A shopper who does not want to own the larger multi-month size yet"
+        "Someone who wants the 2 ml GrandeLASH-MD tube",
+        "A shopper who already knows the 1 ml starter is the other listing"
       ],
       "skipIf": [
-        "You want a larger multi-month size",
+        "You want the 1 ml starter",
         "You are here for a proven lash result the listing does not show"
       ]
     },
     "blog": {
-      "title": "One milliliter equals six weeks here",
-      "dek": "About $36. 1 ml, 6-week supply, wrong for those who want a larger multi-month size",
+      "title": "This listing is the 2 ml tube",
+      "dek": "About $36. 2 ml on this listing, and the 1 ml starter is a different page",
       "sections": [
         {
-          "heading": "One milliliter equals six weeks here",
-          "body": "This GrandeLASH-MD Lash Enhancing Serum is 1 ml, called a 6-week supply. The listing says it is wrong for people who want a larger multi-month size. It does not name that larger size in months. The limit is the one you can read: six weeks, one milliliter, versus something bigger that lasts more than a month."
+          "heading": "This listing is the 2 ml tube",
+          "body": "This GrandeLASH-MD Lash Enhancing Serum page is the 2 ml tube. The 1 ml starter is a different listing, and that shorter tube is the one sold as a 6-week supply. Read the milliliters before you add it. A 2 ml tube is not the starter."
         },
         {
           "heading": "Do not promote the name into a result",
-          "body": "Lash enhancing is what the serum is called. Nothing here is a clinical measurement or a cure. A 6-week supply tells you how the brand frames the 1 ml, not how your lashes will look on day forty. If you already want the larger multi-month size, this listing is the short one."
+          "body": "Lash enhancing is what the serum is called. Nothing here is a clinical measurement or a cure. The 2 ml fill tells you which tube this page sells. It does not tell you how your lashes will look. If you wanted the 1 ml starter, this is the wrong listing."
         },
         {
-          "heading": "Thirty-six dollars on the short supply",
-          "body": "The price hint is $36. About $36 is a recent look at Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum, and the cart can show another number. That hint sits on 1 ml and six weeks, which is the entire offer."
+          "heading": "Thirty-six dollars on the 2 ml tube",
+          "body": "The price hint is $36. About $36 is a recent look at Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum, and the cart can show another number. That hint sits on the 2 ml tube, which is the entire offer on this page."
         }
       ]
     },
     "faq": [
       {
         "q": "How long is this GrandeLASH-MD listing supposed to last?",
-        "a": "It is sold as a 6-week supply."
+        "a": "This listing does not print a week count. It is the 2 ml tube. The 6-week claim belongs to the 1 ml starter, which is a different listing."
       },
       {
         "q": "How much is in the tube?",
-        "a": "1 ml."
+        "a": "2 ml."
       },
       {
         "q": "What size is it wrong for?",
-        "a": "A larger multi-month size. The listing does not name a specific month count."
+        "a": "The 1 ml starter. That shorter tube is a different listing."
       },
       {
         "q": "Does $36 buy a lash change?",
@@ -10110,8 +10111,8 @@ export const productEnrichments: ProductEnrichment[] = [
       }
     ],
     "setupTips": [
-      "You want a larger multi-month size",
-      "Check the live page still matches this limit: 1 ml, 6-week supply, wrong for those who want a larger multi-month size",
+      "You want the 1 ml starter",
+      "Check the live page still matches this limit: 2 ml tube on this listing, not the 1 ml starter",
       "About $36 can move before you check out."
     ],
     "researchNotes": [
