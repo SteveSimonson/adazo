@@ -106,3 +106,23 @@ test('home keeps the lookbook LCP image and its alt', () => {
     /<img src="\/brand\/promo\/lookbook-handbags\.webp" alt="High fashion designer handbag editorial still life">/,
   )
 })
+
+test('hub pages link every product, guide, and gift route and metadata meets length bands', () => {
+  const shopHtml = served('/shop')
+  const guidesHtml = served('/guides')
+  const giftsHtml = served('/gifts')
+  for (const [route, meta] of Object.entries(routeMeta.routes)) {
+    assert.ok(meta.title.length >= 30 && meta.title.length <= 60, `${route} title out of range (${meta.title.length}): ${meta.title}`)
+    assert.ok(meta.description.length >= 110 && meta.description.length <= 155, `${route} desc out of range (${meta.description.length}): ${meta.description}`)
+    if (route.startsWith('/product/')) {
+      assert.ok(shopHtml.includes(`href="${route}"`), `/shop must link ${route}`)
+    } else if (route.startsWith('/guides/')) {
+      assert.ok(guidesHtml.includes(`href="${route}"`), `/guides must link ${route}`)
+    } else if (route.startsWith('/gifts/')) {
+      assert.ok(giftsHtml.includes(`href="${route}"`), `/gifts must link ${route}`)
+    }
+  }
+  const article = served('/').match(/<article id="aeo-main">([\s\S]*?)<\/article>/)?.[1] || ''
+  const homeWords = article.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).length
+  assert.ok(homeWords >= 300, `expected >= 300 words on home crawler article, got ${homeWords}`)
+})

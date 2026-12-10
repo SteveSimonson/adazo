@@ -11,7 +11,8 @@
     // redirects, real 404s, and Cache-Control all happen in worker/index.ts.
     "run_worker_first": true
   },
-  "workers_dev": true,
+  "workers_dev": false,
+  "preview_urls": false,
   // Zone routes (not custom_domain) so apex can keep existing A records.
   // www is also attached as a Workers custom domain via API.
   // Apex custom_domain fails while externally managed A records remain.

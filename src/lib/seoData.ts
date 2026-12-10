@@ -148,6 +148,9 @@ function guideCrawler(g: BuyerGuide): CrawlerBody {
  const pair = g.pairWith?.length
   ? `Pair it with, not ranked as the answer: ${namedPicks(g.pairWith)}`
   : ''
+ const guideProducts = g.productEntries
+  .map((e) => getProduct(e.productSlug))
+  .filter(Boolean) as Product[]
  return {
   h1: g.title,
   paragraphs: takeCrawlerParagraphs(
@@ -164,6 +167,18 @@ function guideCrawler(g: BuyerGuide): CrawlerBody {
   ),
   faq: g.faq.map(({ q, a }) => ({ q, a })),
   disclosure: AFFILIATE_DISCLOSURE,
+  sections:
+   guideProducts.length > 0
+    ? [
+       {
+        h2: 'Featured picks',
+        links: guideProducts.map((p) => ({
+         href: `/product/${p.slug}`,
+         label: p.name,
+        })),
+       },
+      ]
+    : undefined,
  }
 }
 
@@ -189,6 +204,15 @@ function guidesHubCrawler(): CrawlerBody {
   paragraphs: takeCrawlerParagraphs([description, intro, roster, footnote]),
   faq,
   disclosure: AFFILIATE_DISCLOSURE,
+  sections: [
+   {
+    h2: 'All buyer guides',
+    links: buyerGuides.map((g) => ({
+     href: `/guides/${g.slug}`,
+     label: g.title,
+    })),
+   },
+  ],
  }
 }
 
@@ -205,10 +229,22 @@ function giftsHubCrawler(): CrawlerBody {
   paragraphs: takeCrawlerParagraphs([description, roster, footnote]),
   faq: giftGuides[0]?.faq.slice(0, 2) ?? [],
   disclosure: AFFILIATE_DISCLOSURE,
+  sections: [
+   {
+    h2: 'All gift guides',
+    links: giftGuides.map((g) => ({
+     href: `/gifts/${g.slug}`,
+     label: g.title,
+    })),
+   },
+  ],
  }
 }
 
 function giftCrawler(g: GiftGuide): CrawlerBody {
+ const giftProducts = g.productEntries
+  .map((e) => getProduct(e.productSlug))
+  .filter(Boolean) as Product[]
  return {
   h1: g.title,
   paragraphs: takeCrawlerParagraphs(
@@ -224,6 +260,18 @@ function giftCrawler(g: GiftGuide): CrawlerBody {
   ),
   faq: g.faq.map(({ q, a }) => ({ q, a })),
   disclosure: AFFILIATE_DISCLOSURE,
+  sections:
+   giftProducts.length > 0
+    ? [
+       {
+        h2: 'Featured gift picks',
+        links: giftProducts.map((p) => ({
+         href: `/product/${p.slug}`,
+         label: p.name,
+        })),
+       },
+      ]
+    : undefined,
  }
 }
 
@@ -231,7 +279,13 @@ function homeCrawler(): CrawlerBody {
  const lead = LOOKBOOK_SLIDES[0]
  return shellCrawler({
   h1: BRAND.mottoEn,
-  paragraphs: [DEFAULT_DESCRIPTION, BRAND.footerBlurb, BRAND.promise],
+  paragraphs: [
+   DEFAULT_DESCRIPTION,
+   BRAND.footerBlurb,
+   BRAND.promise,
+   'Across skincare, complexion, lips, hair oil, body rituals, fine fragrance, gold jewelry, watches, and structured handbags, Adazo edits every shelf down to proven formulas and timeless hardware worth passing down.',
+   'Browse curated gift edits under /gifts, high-intent buyer guides under /guides, or match your style persona through our quick style quiz before checking out directly through verified Amazon storefronts.',
+  ],
   image: lead
    ? {
       src: '/brand/promo/lookbook-handbags.webp',
@@ -243,6 +297,7 @@ function homeCrawler(): CrawlerBody {
     h2: 'For you — or for her',
     paragraphs: [
      'The bag that finishes the exit. Gold at the collarbone. Fragrance that arrives before you do.',
+     'Explore prestige moisturizers, mineral sunscreens built for daily wear under makeup, fine timepiece staples, and holiday beauty sets selected without sponsored fluff.',
     ],
     links: LOOKBOOK_SLIDES.map((slide) => ({
      href: slide.to,
@@ -254,7 +309,20 @@ function homeCrawler(): CrawlerBody {
     paragraphs: [
      'For her, mom, wife, self-care, and under $50. Listicles from the Adazo shelf only.',
     ],
-    links: [{ href: '/gifts', label: 'All gift guides' }],
+    links: giftGuides.map((g) => ({
+     href: `/gifts/${g.slug}`,
+     label: g.title,
+    })),
+   },
+   {
+    h2: 'Buyer guides from the shelf',
+    paragraphs: [
+     'Ingredient checklists and texture comparisons across retinol, cleansers, hair oils, SPF under makeup, and peptide lip care.',
+    ],
+    links: buyerGuides.slice(0, 6).map((g) => ({
+     href: `/guides/${g.slug}`,
+     label: g.title,
+    })),
    },
    shelfLinks(),
    {
@@ -292,7 +360,10 @@ export function shopSeo(opts: {
  const limited = opts.limited === true && limitedTimeCopy().active
  const q = opts.q || ''
  const categoryHero = getCategoryHero(cat || null)
- const count = filterProducts({ cat, q, limited }).length
+ const matchedProducts = filterProducts({ cat, q, limited }).filter(
+  (p) => !p.slug.startsWith('fill-'),
+ )
+ const count = matchedProducts.length
 
  const path = cat
   ? `/shop?cat=${cat}${limited ? '&limited=1' : ''}`
@@ -303,19 +374,19 @@ export function shopSeo(opts: {
     : '/shop'
 
  const title = cat
-  ? `${CATEGORY_LABELS[cat]}`
+  ? `${CATEGORY_LABELS[cat]} Collection — Luxury Edit`
   : limited
-   ? 'This week’s selection'
-   : 'The collection'
+   ? 'Weekly Limited Edit — Luxury Beauty & Style'
+   : 'The Collection — Luxury Beauty, Fragrance & Fashion'
 
  const description =
   cat && categoryHero
    ? clipMeta(
-     `${categoryHero.blurb} ${count} pieces on Adazo — for you, or for her. Complete your purchase on Amazon.`,
+     `${categoryHero.blurb} Browse ${count} curated pieces on Adazo — for you, or for her, with seamless Amazon checkout.`,
     )
    : limited
-    ? 'A short house selection this week. Discover the selection on Adazo.'
-    : 'Luxury beauty, fragrance, gold, and fashion finish. Discover Adazo.'
+    ? 'Explore this week’s short luxury beauty, fine fragrance, gold jewelry, and fashion edit selected on Adazo for direct checkout on Amazon.'
+    : 'Explore the full Adazo collection of luxury beauty, prestige skincare, fine fragrance, solid gold jewelry, watches, and handbags. Buy on Amazon.'
 
  const crumbs = [
   { name: 'Home', path: '/' },
@@ -336,6 +407,13 @@ export function shopSeo(opts: {
    'Every room of the house — for treating yourself, or for the woman you love. Discover the collection here.',
   )
  }
+ const productSection = {
+  h2: cat ? `${CATEGORY_LABELS[cat]} picks` : 'Full collection catalog',
+  links: matchedProducts.map((p) => ({
+   href: `/product/${p.slug}`,
+   label: p.name,
+  })),
+ }
  return {
   title,
   description,
@@ -346,7 +424,7 @@ export function shopSeo(opts: {
   crawler: shellCrawler({
    h1: categoryHero?.title || title,
    paragraphs: shopParagraphs,
-   sections: [shelfLinks()],
+   sections: [shelfLinks(), productSection],
   }),
  }
 }
@@ -542,9 +620,9 @@ export function buyerGuideSeo(g: BuyerGuide): PageSeo {
  }
 
  return {
-  title: g.title,
+  title: g.title.length < 30 ? `${g.title} — Guide` : g.title,
   description: clipMeta(
-   `${g.dek} ${g.productEntries.length} picks on Adazo. Updated ${g.updatedAt.slice(0, 4)}.`,
+   `${g.dek} ${g.productEntries.length} curated picks compared on Adazo with verified textures, routines, and direct links. Updated ${g.updatedAt.slice(0, 4)}.`,
   ),
   path,
   type: 'article',
@@ -556,9 +634,9 @@ export function buyerGuideSeo(g: BuyerGuide): PageSeo {
 
 export function quizSeo(): PageSeo {
  const description =
-  'A few quiet questions. Discover which house persona you wear today — then shop the selection made for her.'
+  'A few quiet questions to reveal which Adazo house persona you wear today — skincare rituals, signature scent, gold, or handbags tailored for her.'
  return {
-  title: 'Find your Adazo persona',
+  title: 'Find your Adazo beauty & style persona quiz',
   description,
   path: '/quiz',
   crawler: shellCrawler({
@@ -582,9 +660,9 @@ export function quizSeo(): PageSeo {
 
 export function reelsSeo(): PageSeo {
  const description =
-  'Short fashion films from every room of the house — beauty, fragrance, gold, and the bag that finishes the exit.'
+  'Short fashion films from every room of the house — beauty, fragrance, gold, and the bag that finishes the exit. Watch the seasonal Adazo edit.'
  return {
-  title: 'Moving pictures',
+  title: 'Moving pictures — Adazo Fashion Films',
   description,
   path: '/reels',
   image: '/brand/promo/lookbook-handbags.jpg',
@@ -621,9 +699,9 @@ export function reelsSeo(): PageSeo {
 
 export function watchSeo(): PageSeo {
  const description =
-  'Muted short films from Adazo: the atelier, the carpet, the café. Scroll to watch. Sound off by design.'
+  'Muted short films from Adazo spanning the atelier, the carpet, and the café. Scroll to watch luxury beauty and accessory vignettes in silence.'
  return {
-  title: 'Watch — the house on film',
+  title: 'Watch — The House on Film & Video Lookbooks',
   description,
   path: '/watch',
   image: '/brand/promo/lookbook-handbags.jpg',
@@ -644,7 +722,7 @@ export function watchSeo(): PageSeo {
 
 export function giftsHubSeo(): PageSeo {
  return {
-  title: 'Beauty gift guides',
+  title: 'Curated Beauty & Luxury Gift Guides',
   description: clipMeta(
    `Christmas beauty gifts, plus edits for her, mom, wife, self-care, and under $50 — ${giftGuides.length} Adazo guides. Chosen here; buy on Amazon.`,
   ),
@@ -698,9 +776,9 @@ export function giftGuideSeo(g: GiftGuide): PageSeo {
  }
 
  return {
-  title: g.title,
+  title: g.title.length < 30 ? `${g.title} — Curated Edit` : g.title,
   description: clipMeta(
-   `${g.dek} ${g.productEntries.length} beauty picks on Adazo. Updated ${g.updatedAt.slice(0, 4)}.`,
+   `${g.dek} ${g.productEntries.length} curated beauty gifts on Adazo for easy holiday or birthday gifting. Updated ${g.updatedAt.slice(0, 4)}.`,
   ),
   path,
   type: 'article',

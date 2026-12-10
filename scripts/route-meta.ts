@@ -61,9 +61,9 @@ export function buildRouteMeta(): RouteMetaFile {
   routes['/watch'] = finalizeRouteMeta(watchSeo())
   routes['/why'] = finalizeRouteMeta(whySeo())
   routes['/about'] = finalizeRouteMeta({
-    title: 'About Adazo',
+    title: 'About Adazo — Luxury Beauty & Fashion Edit',
     description:
-      'Adazo is a curated Amazon Associates storefront for women’s health and beauty. Discover on Adazo; buy on Amazon.',
+      'Adazo is a curated Amazon Associates storefront for women’s luxury health, beauty, fine fragrance, gold jewelry, and bags. Discover on Adazo.',
     path: '/about',
     crawler: {
       h1: 'About Adazo',
@@ -74,8 +74,9 @@ export function buildRouteMeta(): RouteMetaFile {
     },
   })
   routes['/privacy'] = finalizeRouteMeta({
-    title: 'Privacy Policy',
-    description: 'Privacy Policy for Adazo.',
+    title: 'Privacy Policy — How Adazo Protects Data',
+    description:
+      'Read the Privacy Policy for Adazo, covering anonymous telemetry, email preferences, and third-party checkout terms handled by Amazon.',
     path: '/privacy',
     crawler: {
       h1: 'Privacy Policy',
@@ -86,8 +87,9 @@ export function buildRouteMeta(): RouteMetaFile {
     },
   })
   routes['/terms'] = finalizeRouteMeta({
-    title: 'Terms of Use',
-    description: 'Terms of Use for Adazo.',
+    title: 'Terms of Use — Adazo Storefront & Content',
+    description:
+      'Review the Terms of Use for Adazo covering editorial beauty curation, pricing snapshots, and Amazon Associates referral disclosures.',
     path: '/terms',
     crawler: {
       h1: 'Terms of Use',
