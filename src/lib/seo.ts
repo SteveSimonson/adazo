@@ -2,7 +2,7 @@
 
 export const SITE_URL = 'https://adazo.com'
 export const SITE_NAME = 'Adazo'
-export const DEFAULT_TITLE = 'Adazo — Beauty is passed down'
+export const DEFAULT_TITLE = 'Adazo — Luxury Beauty, Fragrance & Fashion Finish'
 export const DEFAULT_DESCRIPTION =
   'A founding legend, 1726. Luxury beauty, fragrance, and fashion finish for treating yourself — or the woman you love. Discover Adazo.'
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/brand/social.png`
@@ -62,16 +62,20 @@ export function absoluteUrl(pathOrUrl: string): string {
 export function pageTitle(title: string): string {
   const t = title.trim()
   if (!t) return DEFAULT_TITLE
-  if (/adazo/i.test(t)) return t
-  // Keep titles under ~60 chars when possible
-  const combined = `${t} | ${SITE_NAME}`
-  return combined.length > 65 ? t.slice(0, 60) : combined
+  if (/adazo/i.test(t)) return t.length > 60 ? `${t.slice(0, 59).trimEnd()}…` : t
+  const suffix = ` | ${SITE_NAME}`
+  const maxBody = 60 - suffix.length
+  if (t.length <= maxBody) return `${t}${suffix}`
+  return `${t.slice(0, maxBody - 1).trimEnd()}…${suffix}`
 }
 
-export function clipMeta(text: string, max = 160): string {
+export function clipMeta(text: string, max = 155): string {
   const s = text.replace(/\s+/g, ' ').trim()
   if (s.length <= max) return s
-  return `${s.slice(0, max - 1).trim()}…`
+  const sliced = s.slice(0, max - 1)
+  const wb = sliced.lastIndexOf(' ')
+  const cut = wb > max * 0.65 ? sliced.slice(0, wb) : sliced
+  return `${cut.replace(/[\s,.;:—–-]+$/u, '')}…`
 }
 
 export function organizationJsonLd() {

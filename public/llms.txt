@@ -1,0 +1,15 @@
+# Adazo (https://adazo.com)
+
+> Luxury beauty, prestige skincare, signature fragrance, solid gold jewelry, watches, and handbags—curated on Adazo, fulfilled on Amazon.
+
+## Core Destinations
+- [Home](https://adazo.com/): Editorial luxury beauty, handbag, jewelry, and gift showcase.
+- [Shop Collection](https://adazo.com/shop): Category-filtered beauty, fragrance, gold, and accessories catalog.
+- [Buyer Guides](https://adazo.com/guides): Ingredient and finish comparisons across skincare, SPF, hair oils, and heat tools.
+- [Gift Guides](https://adazo.com/gifts): Curated beauty and luxury gifts for her, mom, wife, and holiday gifting.
+- [Style Persona Quiz](https://adazo.com/quiz): Quick house persona matcher linking tailored edits.
+- [Watch & Films](https://adazo.com/watch): Seasonal fashion lookbook films.
+
+## Discovery
+- Sitemap: https://adazo.com/sitemap.xml
+- Robots Policy: https://adazo.com/robots.txt
