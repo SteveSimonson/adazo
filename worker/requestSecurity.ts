@@ -20,6 +20,7 @@ const CONTENT_SECURITY_POLICY = [
   'upgrade-insecure-requests',
 ].join('; ')
 
+let nextSweep = 0
 const fallbackBuckets = new Map<string, { count: number; resetAt: number }>()
 
 function allowedOrigins(site: string): Set<string> {
@@ -128,7 +129,15 @@ export async function rateLimited(
   }
 
   const now = Date.now()
+  // Sweep on traffic instead of keeping a timer alive in the isolate.
+  if (now >= nextSweep) {
+    for (const [visitor, bucket] of fallbackBuckets) {
+      if (bucket.resetAt <= now) fallbackBuckets.delete(visitor)
+    }
+    nextSweep = now + 30_000
+  }
   const current = fallbackBuckets.get(key)
+  if (!current && fallbackBuckets.size >= 10_000) return true
   if (!current || current.resetAt <= now) {
     fallbackBuckets.set(key, { count: 1, resetAt: now + windowMs })
     return false

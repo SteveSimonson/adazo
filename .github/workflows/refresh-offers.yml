@@ -60,7 +60,7 @@ jobs:
             fi
           done
           if [ "${#missing[@]}" -gt 0 ]; then
-            echo "Skipping offer refresh, library sync, and deploy. Missing secrets: ${missing[*]}"
+            echo "::warning::Skipping offer refresh, library sync, and deploy. Missing secrets: ${missing[*]}"
             echo "skip=true" >> "${GITHUB_OUTPUT:-/dev/null}"
           else
             echo "Offer refresh secrets are present."

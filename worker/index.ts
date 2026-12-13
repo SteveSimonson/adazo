@@ -28,6 +28,7 @@
  */
 
 import { buildWelcomeEmail } from './welcomeEmail'
+import { measure, type Events } from './measurement'
 import routeMetaJson from './generated/routeMeta.json'
 import { renderShell, type RouteMeta } from './renderShell'
 import {
@@ -55,6 +56,7 @@ export { renderShell }
 
 /** Secrets not always present in generated Env until re-run wrangler types after secret put */
 type WorkerEnv = Env & {
+  EVENTS?: Events
   GHL_PIT?: string
   GHL_LOCATION_ID?: string
   MEDIA_UPLOAD_SECRET?: string
@@ -494,6 +496,13 @@ async function handleRequest(
         Location: `${SITE}${url.pathname}${url.search}`,
       },
     })
+  }
+
+  if (url.pathname === '/api/measure') {
+    if (await rateLimited('adazo-events', request, undefined, 90)) {
+      return new Response(null, { status: 429 })
+    }
+    return measure(request, routeMeta.routes, env.EVENTS)
   }
 
   if (url.pathname === '/api/quiz') {

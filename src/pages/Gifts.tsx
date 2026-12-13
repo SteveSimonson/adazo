@@ -1,3 +1,4 @@
+import { Finders } from '../components/Finders'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Gift } from 'lucide-react'
 import {
@@ -59,9 +60,10 @@ export function GiftsHubPage() {
       </section>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 py-14">
+        <Finders />
         <div className="flex items-end justify-between gap-4 mb-8">
           <div>
-            <p className="label-micro mb-1">Wave one</p>
+            <p className="label-micro mb-1">Gift guides</p>
             <h2 className="font-display text-2xl sm:text-3xl font-semibold">
               {friday
                 ? 'Start with Black Friday, then the person'

@@ -1,40 +1,23 @@
-/** Google Analytics 4 measurement ID */
-export const GA_MEASUREMENT_ID = 'G-QX1HKSKTYL'
+import { products } from '../data/catalog'
 
-declare global {
-  interface Window {
-    dataLayer?: unknown[]
-    gtag?: (...args: unknown[]) => void
-  }
+const slugs = new Map(products.map(p => [p.id, p.slug]))
+const allowed = new Set(['page_view', 'view_item', 'amazon_click', 'quiz_start', 'quiz_complete'])
+
+export function trackPageView() {
+  trackEvent('page_view')
 }
 
-type EventParams = Record<
-  string,
-  string | number | boolean | undefined | null
->
-
-export function trackPageView(path: string, title?: string) {
-  if (typeof window === 'undefined' || typeof window.gtag !== 'function') return
-  window.gtag('event', 'page_view', {
-    page_path: path,
-    page_title: title ?? document.title,
-    page_location: window.location.href,
-    send_to: GA_MEASUREMENT_ID,
-  })
-}
-
-export function trackEvent(name: string, params?: EventParams) {
-  if (typeof window === 'undefined' || typeof window.gtag !== 'function') return
-  // Drop null/undefined so gtag payloads stay clean
-  const cleaned: Record<string, string | number | boolean> = {
-    send_to: GA_MEASUREMENT_ID,
-  }
-  if (params) {
-    for (const [k, v] of Object.entries(params)) {
-      if (v !== undefined && v !== null) cleaned[k] = v
-    }
-  }
-  window.gtag('event', name, cleaned)
+export function trackEvent(event: string, params?: Record<string, unknown>) {
+  if (typeof window === 'undefined' || !allowed.has(event) || navigator.doNotTrack === '1') return
+  const product = typeof params?.item_id === 'string' ? slugs.get(params.item_id) ?? '' : ''
+  void fetch('/api/measure', {
+    method: 'POST',
+    credentials: 'omit',
+    referrerPolicy: 'no-referrer',
+    keepalive: true,
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ event, path: window.location.pathname, product }),
+  }).catch(() => { /* Measurement must never interrupt shopping. */ })
 }
 
 // ─── Quiz & registration ───────────────────────────────────────────
@@ -71,7 +54,7 @@ export function trackQuizComplete(opts: {
   })
 }
 
-/** Email capture submitted to CRM (private edit). No PII in GA. */
+/** Email capture submitted to CRM (private edit). Excluded from shopping metrics. */
 export function trackRegistration(opts: {
   personaId: string
   personaLabel: string
@@ -79,7 +62,6 @@ export function trackRegistration(opts: {
   hasFirstName: boolean
   success: boolean
 }) {
-  // GA4 recommended event for lead forms
   trackEvent('generate_lead', {
     lead_source: 'vibe_check',
     persona_id: opts.personaId,
@@ -168,7 +150,6 @@ export function trackAmazonClick(opts: {
     click_location: opts.location,
     outbound: true,
   })
-  // Also fire GA ecommerce-style select for funnels that expect it
   trackEvent('select_content', {
     content_type: 'amazon_product',
     item_id: opts.id,

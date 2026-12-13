@@ -237,17 +237,17 @@ export const buyerGuides: BuyerGuide[] = [
   },
   {
     slug: 'travel-skincare-311',
-    title: 'Travel Skincare Under 3-1-1',
-    dek: 'Decant rules, multi-taskers, and the bottles that never earn a quart bag slot.',
+    title: 'Carry-On Skincare Packing List for the TSA 3-1-1 Rule',
+    dek: 'What to pack in a quart bag, what to leave at home and how to check each container before a U.S. flight.',
     primaryQuery: 'travel skincare liquids bag',
     category: 'skincare',
     publishedAt: P,
-    updatedAt: '2026-11-12',
+    updatedAt: '2026-12-13',
     readMinutes: 6,
     heroImage:
       'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1600&q=80',
     intro:
-      'Travel routines fail as suitcase maximalism. The job is a short stack that survives TSA, hotel hard water, and three-day skin mood swings — not a full vanity in miniature.',
+      'Start with the label on each bottle. For standard U.S. carry-on toiletries, pack liquids, creams and gels in containers of 3.4 fl oz (100 mL) or less, together in one clear quart-size bag per traveler. A half-empty 5 oz tube is still too large. For a weekend, lay out cleanser, moisturizer, sunscreen and lip care first. Add toothpaste and any liquid makeup before deciding whether there is room for a mist.',
     hardNo:
       'Hard no: seven serums “just in case,” and full-size glass jars that punish your carry-on weight.',
     productEntries: [
@@ -469,17 +469,17 @@ export const buyerGuides: BuyerGuide[] = [
   },
   {
     slug: 'lip-treatment-not-sticky',
-    title: 'Lip Treatment That Isn’t Sticky Theater',
-    dek: 'Mask vs balm vs color — overnight repair vibes without candy-gloss glue.',
+    title: 'Which Lip Treatments Have a Non-Sticky Finish?',
+    dek: 'Summer Fridays Lip Butter Balm vs. Laneige Lip Sleeping Mask for daytime shine, bedtime comfort and windblown hair.',
     primaryQuery: 'best lip sleeping mask not sticky',
     category: 'lips',
     publishedAt: P,
-    updatedAt: '2026-11-12',
+    updatedAt: '2026-12-13',
     readMinutes: 5,
     heroImage:
       'https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=1600&q=80',
     intro:
-      'Lip products fail when sticky equals “working.” The job is comfort you forget, color when you want it, and a night treatment that does not glue your hair to your mouth.',
+      'For the lighter daytime finish, try a thin layer of Summer Fridays Lip Butter Balm in Pink Sugar. Laneige Berry leaves a thicker layer that suits bedtime. Both leave some slip. If even a little gloss catches your hair, try a plain wax stick instead. To compare two balms you own, wear one on each half of your lips for ten minutes. Press your lips together, then check which side pulls as they part.',
     hardNo:
       'Hard no: peeling flakes with your teeth, and stacking five minty plumping glosses that sting as a personality.',
     productEntries: [

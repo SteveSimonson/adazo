@@ -106,7 +106,7 @@ export function ProductEnrichmentSections({
             <div>
               <div className="flex items-center gap-2 mb-3">
                 <ThumbsUp className="size-4 text-bamboo" />
-                <h3 className="text-sm font-bold text-ink">What people love</h3>
+                <h3 className="text-sm font-bold text-ink">What we like</h3>
               </div>
               <ChipList items={r.love} tone="love" />
             </div>

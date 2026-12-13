@@ -27,9 +27,9 @@ export function BuyerGuidesHubPage() {
             Concerns first, then the shelf
           </h1>
           <p className="mt-4 text-lg text-ink-soft max-w-xl font-light leading-relaxed">
-            High-intent beauty guides — retinol starts, SPF under makeup,
+            Beauty guides — retinol starts, SPF under makeup,
             sensitive cleansers, travel stacks, hair oil, winter body, lips,
-            scalp habits, prestige creams, heat tools. Catalog-backed. Bought on
+            scalp habits, prestige creams, heat tools. Check the latest price on
             Amazon.
           </p>
           <div className="mt-8 flex flex-wrap gap-2">
@@ -48,7 +48,7 @@ export function BuyerGuidesHubPage() {
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 py-14">
         <div className="mb-8">
-          <p className="label-micro mb-1">Money keywords</p>
+          <p className="label-micro mb-1">Browse by routine</p>
           <h2 className="font-display text-2xl sm:text-3xl font-semibold">
             {buyerGuides.length} field guides
           </h2>

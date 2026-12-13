@@ -84,6 +84,8 @@ const urls = [
   { loc: '/shop', changefreq: 'daily', priority: '0.95' },
   { loc: '/gifts', changefreq: 'weekly', priority: '0.9' },
   { loc: '/guides', changefreq: 'weekly', priority: '0.9' },
+  { loc: '/compare', changefreq: 'weekly', priority: '0.9' },
+  { loc: '/answers', changefreq: 'weekly', priority: '0.9' },
   { loc: '/quiz', changefreq: 'weekly', priority: '0.85' },
   { loc: '/reels', changefreq: 'weekly', priority: '0.8' },
   { loc: '/watch', changefreq: 'weekly', priority: '0.75' },

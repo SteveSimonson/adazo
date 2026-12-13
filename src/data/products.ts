@@ -2554,7 +2554,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1.94 oz (55 g); all skin types"
     },
     {
@@ -2599,7 +2599,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "0.07 fl oz (2 ml); available in 30 shades"
     },
     {
@@ -2644,7 +2644,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "3 fl oz; fragrance-free formula for sensitive skin"
     },
     {
@@ -2689,7 +2689,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1.7 oz, fragrance-free"
     },
     {
@@ -2734,7 +2734,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1.69 fl.oz (50 ml)"
     },
     {
@@ -2779,7 +2779,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "80 mL / 2.70 fl oz"
     },
     {
@@ -2824,7 +2824,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shad"
     },
     {
@@ -2869,7 +2869,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1.7 oz / 50 ml jar; scented (fragrance) formula"
     },
     {
@@ -2914,7 +2914,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "100 ml / 3.38 fl.oz"
     },
     {
@@ -2959,7 +2959,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "2 Oz (56 g), Unscented"
     },
     {
@@ -3004,7 +3004,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "0.15 oz; 22-shade range (Pink Wink is a cool-toned medium pink)"
     },
     {
@@ -3049,7 +3049,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "New Neutrals Shade Collection (7 shades); shade Good Mauve 140"
     },
     {
@@ -3094,7 +3094,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "0.12 oz; 16 shades total (8 matte, 8 satin)"
     },
     {
@@ -3139,7 +3139,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "3 x 0.21 fl oz (0.63 fl oz total)"
     },
     {
@@ -3184,7 +3184,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "0.24 fl oz liquid matte lipstick; full-coverage, cool deep-red shade"
     },
     {
@@ -3229,7 +3229,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "8.4 fl oz / 250 ml bottle; sulfate-free leave-in spray for dry, damaged hair"
     },
     {
@@ -3260,22 +3260,22 @@ export const products: Product[] = [
   "id": "ad-117",
   "slug": "essence-essence-lash-princess-false-lash-effect-mascara",
   "name": "essence Lash Princess False Lash Effect Mascara",
-  "tagline": "0.4 fl oz, shade Black, wrong for those who want a waterproof mascara",
-  "description": "essence Lash Princess False Lash Effect Mascara. 0.4 fl oz, shade Black, wrong for those who want a waterproof mascara",
+  "tagline": "0.4 fl oz, shade Black",
+  "description": "essence Lash Princess False Lash Effect Mascara. 0.4 fl oz, shade Black",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "essence",
   "material": "Formula",
   "features": [
-    "0.4 fl oz, shade Black, wrong for those who want a waterproof mascara",
+    "0.4 fl oz, shade Black",
     "Listed around $5 on the product page",
     "essence makeup",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "0.4 fl oz, shade Black, wrong for those who want a waterproof mascara"
+      "label": "Details",
+      "value": "0.4 fl oz, shade Black"
     },
     {
       "label": "Price seen",
@@ -3305,22 +3305,22 @@ export const products: Product[] = [
   "id": "ad-118",
   "slug": "native-native-coconut-vanilla-shampoo-conditioner",
   "name": "Native Coconut & Vanilla Shampoo and Conditioner",
-  "tagline": "16.5 fl oz each (2-pack), scent Coconut & Vanilla, wrong for those who dislike sweet cocon",
-  "description": "Native Coconut & Vanilla Shampoo and Conditioner. 16.5 fl oz each (2-pack), scent Coconut & Vanilla, wrong for those who dislike sweet coconut-vanilla scents",
+  "tagline": "16.5 fl oz each (2-pack), scent Coconut & Vanilla",
+  "description": "Native Coconut & Vanilla Shampoo and Conditioner. 16.5 fl oz each (2-pack), scent Coconut & Vanilla",
   "category": "hair",
   "collection": "Hair",
   "brand": "Native",
   "material": "Formula",
   "features": [
-    "16.5 fl oz each (2-pack), scent Coconut & Vanilla, wrong for those who dislike sweet coc",
+    "16.5 fl oz each (2-pack), scent Coconut & Vanilla",
     "Listed around $22 on the product page",
     "Native hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "16.5 fl oz each (2-pack), scent Coconut & Vanilla, wrong for those who dislike s"
+      "label": "Details",
+      "value": "16.5 fl oz each (2-pack), scent Coconut & Vanilla"
     },
     {
       "label": "Price seen",
@@ -3364,7 +3364,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1.5 inch barrel, 5 heat settings (300-420°F), dry hair only"
     },
     {
@@ -3395,22 +3395,22 @@ export const products: Product[] = [
   "id": "ad-120",
   "slug": "tresemm-tresemm-rich-moisture-shampoo-conditioner-set",
   "name": "TRESemmé Rich Moisture Shampoo & Conditioner Set",
-  "tagline": "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented — wrong for those who w",
-  "description": "TRESemmé Rich Moisture Shampoo & Conditioner Set. 16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented — wrong for those who want a fragrance-free formula",
+  "tagline": "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
+  "description": "TRESemmé Rich Moisture Shampoo & Conditioner Set. 16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
   "category": "hair",
   "collection": "Hair",
   "brand": "TRESemmé",
   "material": "Formula",
   "features": [
-    "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented — wrong for those who",
+    "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
     "Listed around $11 on the product page",
     "TRESemmé hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented — wrong for t"
+      "label": "Details",
+      "value": "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented"
     },
     {
       "label": "Price seen",
@@ -3454,7 +3454,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "52.8 fl oz total, for dry, color-treated, straight-to-curly hair"
     },
     {
@@ -3485,22 +3485,22 @@ export const products: Product[] = [
   "id": "ad-122",
   "slug": "e-l-f-e-l-f-instant-lift",
   "name": "e.l.f. Instant Lift Brow Pencil",
-  "tagline": "0.01 oz, shade Blonde, wrong for dark brown or black hair",
-  "description": "e.l.f. Instant Lift Brow Pencil. 0.01 oz, shade Blonde, wrong for dark brown or black hair",
+  "tagline": "0.01 oz, shade Blonde",
+  "description": "e.l.f. Instant Lift Brow Pencil. 0.01 oz, shade Blonde",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "e.l.f.",
   "material": "Formula",
   "features": [
-    "0.01 oz, shade Blonde, wrong for dark brown or black hair",
+    "0.01 oz, shade Blonde",
     "Listed around $4 on the product page",
     "e.l.f. makeup",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "0.01 oz, shade Blonde, wrong for dark brown or black hair"
+      "label": "Details",
+      "value": "0.01 oz, shade Blonde"
     },
     {
       "label": "Price seen",
@@ -3530,22 +3530,22 @@ export const products: Product[] = [
   "id": "ad-123",
   "slug": "l-oreal-paris-l-oreal-paris-elvive-hyaluron",
   "name": "L'Oreal Paris Elvive Hyaluron Plump Shampoo and Conditioner Set",
-  "tagline": "53 Fl Oz, for dry/dehydrated hair, wrong for those who dislike a lightweight non-greasy fi",
-  "description": "L'Oreal Paris Elvive Hyaluron Plump Shampoo and Conditioner Set. 53 Fl Oz, for dry/dehydrated hair, wrong for those who dislike a lightweight non-greasy finish",
+  "tagline": "53 Fl Oz, for dry/dehydrated hair",
+  "description": "L'Oreal Paris Elvive Hyaluron Plump Shampoo and Conditioner Set. 53 Fl Oz, for dry/dehydrated hair",
   "category": "hair",
   "collection": "Hair",
   "brand": "L'Oreal Paris",
   "material": "Formula",
   "features": [
-    "53 Fl Oz, for dry/dehydrated hair, wrong for those who dislike a lightweight non-greasy ",
+    "53 Fl Oz, for dry/dehydrated hair",
     "Listed around $17 on the product page",
     "L'Oreal Paris hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "53 Fl Oz, for dry/dehydrated hair, wrong for those who dislike a lightweight non"
+      "label": "Details",
+      "value": "53 Fl Oz, for dry/dehydrated hair"
     },
     {
       "label": "Price seen",
@@ -3589,7 +3589,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "0.28 fl. oz., Blackest Black shade"
     },
     {
@@ -3634,7 +3634,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "17 fl oz set, rosemary botanicals scent"
     },
     {
@@ -3665,22 +3665,22 @@ export const products: Product[] = [
   "id": "ad-126",
   "slug": "ouai-ouai-fine-hair-shampoo-conditioner-set",
   "name": "OUAI Fine Hair Shampoo and Conditioner Set",
-  "tagline": "10 oz, Fine Hair (volumizing) formula, sulfate-free, wrong for thick/coily hair types",
-  "description": "OUAI Fine Hair Shampoo and Conditioner Set. 10 oz, Fine Hair (volumizing) formula, sulfate-free, wrong for thick/coily hair types",
+  "tagline": "10 oz, Fine Hair (volumizing) formula, sulfate-free",
+  "description": "OUAI Fine Hair Shampoo and Conditioner Set. 10 oz, Fine Hair (volumizing) formula, sulfate-free",
   "category": "hair",
   "collection": "Hair",
   "brand": "OUAI",
   "material": "Formula",
   "features": [
-    "10 oz, Fine Hair (volumizing) formula, sulfate-free, wrong for thick/coily hair types",
+    "10 oz, Fine Hair (volumizing) formula, sulfate-free",
     "Listed around $64 on the product page",
     "OUAI hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "10 oz, Fine Hair (volumizing) formula, sulfate-free, wrong for thick/coily hair "
+      "label": "Details",
+      "value": "10 oz, Fine Hair (volumizing) formula, sulfate-free"
     },
     {
       "label": "Price seen",
@@ -3710,22 +3710,22 @@ export const products: Product[] = [
   "id": "ad-127",
   "slug": "grande-cosmetics-grande-cosmetics-grandelash-md-lash-enhancing",
   "name": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum",
-  "tagline": "1 mL, 6-week starter supply, wrong for those wanting the full-size 3-month supply",
-  "description": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum. 1 mL, 6-week starter supply, wrong for those wanting the full-size 3-month supply",
+  "tagline": "1 mL, 6-week starter supply",
+  "description": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum. 1 mL, 6-week starter supply",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Grande Cosmetics",
   "material": "Formula",
   "features": [
-    "1 mL, 6-week starter supply, wrong for those wanting the full-size 3-month supply",
+    "1 mL, 6-week starter supply",
     "Listed around $36 on the product page",
     "Grande Cosmetics makeup",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "1 mL, 6-week starter supply, wrong for those wanting the full-size 3-month suppl"
+      "label": "Details",
+      "value": "1 mL, 6-week starter supply"
     },
     {
       "label": "Price seen",
@@ -3751,22 +3751,22 @@ export const products: Product[] = [
   "id": "ad-128",
   "slug": "wet-n-wild-wet-n-wild-mega-last",
   "name": "wet n wild Mega Last Breakup Proof Waterproof Retractable Gel",
-  "tagline": "Blackest Black shade, 16-hour wear, waterproof satin gel finish, wrong for those wanting a",
-  "description": "wet n wild Mega Last Breakup Proof Waterproof Retractable Gel. Blackest Black shade, 16-hour wear, waterproof satin gel finish, wrong for those wanting a fine liquid brush tip",
+  "tagline": "Blackest Black shade, 16-hour wear, waterproof satin gel finish",
+  "description": "wet n wild Mega Last Breakup Proof Waterproof Retractable Gel. Blackest Black shade, 16-hour wear, waterproof satin gel finish",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "wet n wild",
   "material": "Formula",
   "features": [
-    "Blackest Black shade, 16-hour wear, waterproof satin gel finish, wrong for those wanting",
+    "Blackest Black shade, 16-hour wear, waterproof satin gel finish",
     "Listed around $2 on the product page",
     "wet n wild makeup",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "Blackest Black shade, 16-hour wear, waterproof satin gel finish, wrong for those"
+      "label": "Details",
+      "value": "Blackest Black shade, 16-hour wear, waterproof satin gel finish"
     },
     {
       "label": "Price seen",
@@ -3797,7 +3797,7 @@ export const products: Product[] = [
   "slug": "dyson-dyson-supersonic-origin-hair-dryer",
   "name": "Dyson Supersonic Origin Hair Dryer",
   "tagline": "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wron",
-  "description": "Dyson Supersonic Origin Hair Dryer. 1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wrong for those who want a diffuser",
+  "description": "Dyson Supersonic Origin Hair Dryer. 1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment",
   "category": "tools",
   "collection": "Tools",
   "brand": "Dyson",
@@ -3810,7 +3810,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attach"
     },
     {
@@ -3841,22 +3841,22 @@ export const products: Product[] = [
   "id": "ad-130",
   "slug": "mielle-organics-mielle-organics-rosemary-mint-hair-oil",
   "name": "Mielle Organics Rosemary Mint Hair Oil with Biotin",
-  "tagline": "2 oz, rosemary mint scent, wrong for those who dislike herbal mint fragrance",
-  "description": "Mielle Organics Rosemary Mint Hair Oil with Biotin. 2 oz, rosemary mint scent, wrong for those who dislike herbal mint fragrance",
+  "tagline": "2 oz, rosemary mint scent",
+  "description": "Mielle Organics Rosemary Mint Hair Oil with Biotin. 2 oz, rosemary mint scent",
   "category": "hair",
   "collection": "Hair",
   "brand": "Mielle Organics",
   "material": "Formula",
   "features": [
-    "2 oz, rosemary mint scent, wrong for those who dislike herbal mint fragrance",
+    "2 oz, rosemary mint scent",
     "Listed around $9 on the product page",
     "Mielle Organics hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "2 oz, rosemary mint scent, wrong for those who dislike herbal mint fragrance"
+      "label": "Details",
+      "value": "2 oz, rosemary mint scent"
     },
     {
       "label": "Price seen",
@@ -3886,21 +3886,21 @@ export const products: Product[] = [
   "id": "ad-131",
   "slug": "chi-chi-original-1-ceramic-hair-straightener-flat",
   "name": "CHI Original 1\" Ceramic Hair Straightener Flat Iron",
-  "tagline": "1 inch ceramic floating plates, fixed heat setting with analog on/off switch, wrong for th",
-  "description": "CHI Original 1\" Ceramic Hair Straightener Flat Iron. 1 inch ceramic floating plates, fixed heat setting with analog on/off switch, wrong for those who need adjustable temperature",
+  "tagline": "1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
+  "description": "CHI Original 1\" Ceramic Hair Straightener Flat Iron. 1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
   "category": "tools",
   "collection": "Tools",
   "brand": "CHI",
   "material": "Formula",
   "features": [
-    "1 inch ceramic floating plates, fixed heat setting with analog on/off switch, wrong for ",
+    "1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
     "Listed around $44 on the product page",
     "CHI tools",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1 inch ceramic floating plates, fixed heat setting with analog on/off switch, wr"
     },
     {
@@ -3931,22 +3931,22 @@ export const products: Product[] = [
   "id": "ad-132",
   "slug": "babylisspro-babylisspro-nano-titanium-mini-flat-iron-hair",
   "name": "BaBylissPRO Nano Titanium Mini Flat Iron Hair Straightener",
-  "tagline": "0.5-inch plates, single 430°F heat setting, wrong for long thick hair",
-  "description": "BaBylissPRO Nano Titanium Mini Flat Iron Hair Straightener. 0.5-inch plates, single 430°F heat setting, wrong for long thick hair",
+  "tagline": "0.5-inch plates, single 430°F heat setting",
+  "description": "BaBylissPRO Nano Titanium Mini Flat Iron Hair Straightener. 0.5-inch plates, single 430°F heat setting",
   "category": "tools",
   "collection": "Tools",
   "brand": "BaBylissPRO",
   "material": "Formula",
   "features": [
-    "0.5-inch plates, single 430°F heat setting, wrong for long thick hair",
+    "0.5-inch plates, single 430°F heat setting",
     "Listed around $45 on the product page",
     "BaBylissPRO tools",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "0.5-inch plates, single 430°F heat setting, wrong for long thick hair"
+      "label": "Details",
+      "value": "0.5-inch plates, single 430°F heat setting"
     },
     {
       "label": "Price seen",
@@ -3976,22 +3976,22 @@ export const products: Product[] = [
   "id": "ad-133",
   "slug": "eos-eos-cashmere-body-mist-vanilla",
   "name": "eos Cashmere Body Mist- Vanilla",
-  "tagline": "6 fl oz, Vanilla Cashmere scent, wrong for those who dislike sweet gourmand vanilla",
-  "description": "eos Cashmere Body Mist- Vanilla. 6 fl oz, Vanilla Cashmere scent, wrong for those who dislike sweet gourmand vanilla",
+  "tagline": "6 fl oz, Vanilla Cashmere scent",
+  "description": "eos Cashmere Body Mist- Vanilla. 6 fl oz, Vanilla Cashmere scent",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "eos",
   "material": "Formula",
   "features": [
-    "6 fl oz, Vanilla Cashmere scent, wrong for those who dislike sweet gourmand vanilla",
+    "6 fl oz, Vanilla Cashmere scent",
     "Listed around $13 on the product page",
     "eos fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "6 fl oz, Vanilla Cashmere scent, wrong for those who dislike sweet gourmand vani"
+      "label": "Details",
+      "value": "6 fl oz, Vanilla Cashmere scent"
     },
     {
       "label": "Price seen",
@@ -4021,22 +4021,22 @@ export const products: Product[] = [
   "id": "ad-134",
   "slug": "sol-de-janeiro-sol-de-janeiro-cheirosa-40",
   "name": "Sol de Janeiro Cheirosa 40 Hair & Body Fragrance Mist",
-  "tagline": "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla), wrong for those who d",
-  "description": "Sol de Janeiro Cheirosa 40 Hair & Body Fragrance Mist. 240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla), wrong for those who dislike warm floral gourmand scents",
+  "tagline": "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
+  "description": "Sol de Janeiro Cheirosa 40 Hair & Body Fragrance Mist. 240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Sol de Janeiro",
   "material": "Formula",
   "features": [
-    "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla), wrong for those who",
+    "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
     "Listed around $39 on the product page",
     "Sol de Janeiro fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla), wrong for t"
+      "label": "Details",
+      "value": "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)"
     },
     {
       "label": "Price seen",
@@ -4066,22 +4066,22 @@ export const products: Product[] = [
   "id": "ad-135",
   "slug": "bella-vita-luxury-bellavita-luxury-honey-oud-eau",
   "name": "Bella Vita Luxury Bellavita Luxury Honey Oud Eau de Parfum",
-  "tagline": "100 ml (3.4 fl oz), scent Honey Oud, wrong for those who dislike sweet gourmand oud scents",
-  "description": "Bella Vita Luxury Bellavita Luxury Honey Oud Eau de Parfum. 100 ml (3.4 fl oz), scent Honey Oud, wrong for those who dislike sweet gourmand oud scents",
+  "tagline": "100 ml (3.4 fl oz), scent Honey Oud",
+  "description": "Bella Vita Luxury Bellavita Luxury Honey Oud Eau de Parfum. 100 ml (3.4 fl oz), scent Honey Oud",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Bella Vita Luxury",
   "material": "Formula",
   "features": [
-    "100 ml (3.4 fl oz), scent Honey Oud, wrong for those who dislike sweet gourmand oud scen",
+    "100 ml (3.4 fl oz), scent Honey Oud",
     "Listed around $21 on the product page",
     "Bella Vita Luxury fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "100 ml (3.4 fl oz), scent Honey Oud, wrong for those who dislike sweet gourmand "
+      "label": "Details",
+      "value": "100 ml (3.4 fl oz), scent Honey Oud"
     },
     {
       "label": "Price seen",
@@ -4111,22 +4111,22 @@ export const products: Product[] = [
   "id": "ad-136",
   "slug": "bodycology-bodycology-long-lasting-fragrance-body-mist-cherry",
   "name": "Bodycology Long-Lasting Fragrance Body Mist, Cherry Blossom, 8",
-  "tagline": "8 fl oz, Cherry Blossom floral scent, wrong for those who dislike sweet floral fragrances",
-  "description": "Bodycology Long-Lasting Fragrance Body Mist, Cherry Blossom, 8. 8 fl oz, Cherry Blossom floral scent, wrong for those who dislike sweet floral fragrances",
+  "tagline": "8 fl oz, Cherry Blossom floral scent",
+  "description": "Bodycology Long-Lasting Fragrance Body Mist, Cherry Blossom, 8. 8 fl oz, Cherry Blossom floral scent",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Bodycology",
   "material": "Formula",
   "features": [
-    "8 fl oz, Cherry Blossom floral scent, wrong for those who dislike sweet floral fragrance",
+    "8 fl oz, Cherry Blossom floral scent",
     "Listed around $5 on the product page",
     "Bodycology fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "8 fl oz, Cherry Blossom floral scent, wrong for those who dislike sweet floral f"
+      "label": "Details",
+      "value": "8 fl oz, Cherry Blossom floral scent"
     },
     {
       "label": "Price seen",
@@ -4157,7 +4157,7 @@ export const products: Product[] = [
   "slug": "dossier-dossier-ambery-saffron-inspired-by-baccarat-rouge",
   "name": "Dossier Ambery Saffron - Inspired by Baccarat Rouge",
   "tagline": "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather,",
-  "description": "Dossier Ambery Saffron - Inspired by Baccarat Rouge. 1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather, warm vanilla) — wrong for those who ",
+  "description": "Dossier Ambery Saffron - Inspired by Baccarat Rouge. 1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather, warm vanilla)",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Dossier",
@@ -4170,7 +4170,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood"
     },
     {
@@ -4213,7 +4213,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia,"
     },
     {
@@ -4242,22 +4242,22 @@ export const products: Product[] = [
   "id": "ad-139",
   "slug": "victoria-s-secret-victoria-s-secret-bombshell-summer",
   "name": "Victoria's Secret Bombshell Summer Scented Fragrance Mist",
-  "tagline": "8.4 fl oz, scent Bombshell Summer, wrong for those who dislike fruity floral body mists",
-  "description": "Victoria's Secret Bombshell Summer Scented Fragrance Mist. 8.4 fl oz, scent Bombshell Summer, wrong for those who dislike fruity floral body mists",
+  "tagline": "8.4 fl oz, scent Bombshell Summer",
+  "description": "Victoria's Secret Bombshell Summer Scented Fragrance Mist. 8.4 fl oz, scent Bombshell Summer",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Victoria's Secret",
   "material": "Formula",
   "features": [
-    "8.4 fl oz, scent Bombshell Summer, wrong for those who dislike fruity floral body mists",
+    "8.4 fl oz, scent Bombshell Summer",
     "Listed around $68 on the product page",
     "Victoria's Secret fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "8.4 fl oz, scent Bombshell Summer, wrong for those who dislike fruity floral bod"
+      "label": "Details",
+      "value": "8.4 fl oz, scent Bombshell Summer"
     },
     {
       "label": "Price seen",
@@ -4297,7 +4297,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1.7 oz / 50 ml, Eau de Toilette (EDT), hypoallergenic"
     },
     {
@@ -4328,22 +4328,22 @@ export const products: Product[] = [
   "id": "ad-141",
   "slug": "dossier-dossier-ambery-vanilla-women-edp",
   "name": "Dossier Ambery Vanilla - Women EDP",
-  "tagline": "1.7 fl oz (50 ml), scent Ambery Vanilla, wrong for those who dislike sweet gourmand vanill",
-  "description": "Dossier Ambery Vanilla - Women EDP. 1.7 fl oz (50 ml), scent Ambery Vanilla, wrong for those who dislike sweet gourmand vanilla-coffee scents",
+  "tagline": "1.7 fl oz (50 ml), scent Ambery Vanilla",
+  "description": "Dossier Ambery Vanilla - Women EDP. 1.7 fl oz (50 ml), scent Ambery Vanilla",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Dossier",
   "material": "Formula",
   "features": [
-    "1.7 fl oz (50 ml), scent Ambery Vanilla, wrong for those who dislike sweet gourmand vani",
+    "1.7 fl oz (50 ml), scent Ambery Vanilla",
     "Listed around $23 on the product page",
     "Dossier fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "1.7 fl oz (50 ml), scent Ambery Vanilla, wrong for those who dislike sweet gourm"
+      "label": "Details",
+      "value": "1.7 fl oz (50 ml), scent Ambery Vanilla"
     },
     {
       "label": "Price seen",
@@ -4373,22 +4373,22 @@ export const products: Product[] = [
   "id": "ad-142",
   "slug": "phlur-phlur-body-mist-discovery-set-of-5",
   "name": "PHLUR Body Mist Discovery Set of 5",
-  "tagline": "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nect",
+  "tagline": "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
   "description": "PHLUR Body Mist Discovery Set of 5. 1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "PHLUR",
   "material": "Formula",
   "features": [
-    "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Ne",
+    "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
     "Listed around $42 on the product page",
     "PHLUR fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Par"
+      "label": "Details",
+      "value": "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar"
     },
     {
       "label": "Price seen",
@@ -4419,7 +4419,7 @@ export const products: Product[] = [
   "slug": "k18-k18-leave-in-molecular-repair-hair-mask",
   "name": "K18 Leave-In Molecular Repair Hair Mask",
   "tagline": "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemica",
-  "description": "K18 Leave-In Molecular Repair Hair Mask. 1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemical and heat damage, wrong for those expecting inst",
+  "description": "K18 Leave-In Molecular Repair Hair Mask. 1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemical and heat damage",
   "category": "hair",
   "collection": "Hair",
   "brand": "K18",
@@ -4432,7 +4432,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, colo"
     },
     {
@@ -4459,22 +4459,22 @@ export const products: Product[] = [
   "id": "ad-144",
   "slug": "cerave-cerave-gentle-hydrating-shampoo-hyaluronic-acid-hair",
   "name": "CeraVe Gentle Hydrating Shampoo with Hyaluronic Acid for",
-  "tagline": "12 fl oz, fragrance-free/unscented formula, wrong for those who want a scented shampoo",
-  "description": "CeraVe Gentle Hydrating Shampoo with Hyaluronic Acid for. 12 fl oz, fragrance-free/unscented formula, wrong for those who want a scented shampoo",
+  "tagline": "12 fl oz, fragrance-free/unscented formula",
+  "description": "CeraVe Gentle Hydrating Shampoo with Hyaluronic Acid for. 12 fl oz, fragrance-free/unscented formula",
   "category": "hair",
   "collection": "Hair",
   "brand": "CeraVe",
   "material": "Formula",
   "features": [
-    "12 fl oz, fragrance-free/unscented formula, wrong for those who want a scented shampoo",
+    "12 fl oz, fragrance-free/unscented formula",
     "Listed around $9 on the product page",
     "CeraVe hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "12 fl oz, fragrance-free/unscented formula, wrong for those who want a scented s"
+      "label": "Details",
+      "value": "12 fl oz, fragrance-free/unscented formula"
     },
     {
       "label": "Price seen",
@@ -4504,22 +4504,22 @@ export const products: Product[] = [
   "id": "ad-145",
   "slug": "herbal-essences-herbal-essences-shampoo-conditioner-set-rose",
   "name": "Herbal Essences Shampoo & Conditioner Set, Rose Hips -",
-  "tagline": "29.2 fl oz each (2-pack), rose hips scent, wrong for those who dislike floral rose fragran",
-  "description": "Herbal Essences Shampoo & Conditioner Set, Rose Hips -. 29.2 fl oz each (2-pack), rose hips scent, wrong for those who dislike floral rose fragrances",
+  "tagline": "29.2 fl oz each (2-pack), rose hips scent",
+  "description": "Herbal Essences Shampoo & Conditioner Set, Rose Hips -. 29.2 fl oz each (2-pack), rose hips scent",
   "category": "hair",
   "collection": "Hair",
   "brand": "Herbal Essences",
   "material": "Formula",
   "features": [
-    "29.2 fl oz each (2-pack), rose hips scent, wrong for those who dislike floral rose fragr",
+    "29.2 fl oz each (2-pack), rose hips scent",
     "Listed around $21 on the product page",
     "Herbal Essences hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "29.2 fl oz each (2-pack), rose hips scent, wrong for those who dislike floral ro"
+      "label": "Details",
+      "value": "29.2 fl oz each (2-pack), rose hips scent"
     },
     {
       "label": "Price seen",
@@ -4549,22 +4549,22 @@ export const products: Product[] = [
   "id": "ad-146",
   "slug": "conair-conair-curling-iron-brush-short-hair-nylon",
   "name": "Conair Curling Iron Brush for Short Hair, Nylon",
-  "tagline": "¾-in barrel, 25 heat settings, wrong for those wanting a 1.25-in barrel for long hair",
-  "description": "Conair Curling Iron Brush for Short Hair, Nylon. ¾-in barrel, 25 heat settings, wrong for those wanting a 1.25-in barrel for long hair",
+  "tagline": "¾-in barrel, 25 heat settings",
+  "description": "Conair Curling Iron Brush for Short Hair, Nylon. ¾-in barrel, 25 heat settings",
   "category": "tools",
   "collection": "Tools",
   "brand": "Conair",
   "material": "Formula",
   "features": [
-    "¾-in barrel, 25 heat settings, wrong for those wanting a 1.25-in barrel for long hair",
+    "¾-in barrel, 25 heat settings",
     "Listed around $16 on the product page",
     "Conair tools",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "¾-in barrel, 25 heat settings, wrong for those wanting a 1.25-in barrel for long"
+      "label": "Details",
+      "value": "¾-in barrel, 25 heat settings"
     },
     {
       "label": "Price seen",
@@ -4594,22 +4594,22 @@ export const products: Product[] = [
   "id": "ad-147",
   "slug": "salt-stone-salt-stone-hair-body-mist-women",
   "name": "Salt & Stone Hair & Body Mist for Women &",
-  "tagline": "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody — wrong for those who dislik",
-  "description": "Salt & Stone Hair & Body Mist for Women &. 3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody — wrong for those who dislike warm woody/gourmand scents",
+  "tagline": "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
+  "description": "Salt & Stone Hair & Body Mist for Women &. 3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Salt & Stone",
   "material": "Formula",
   "features": [
-    "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody — wrong for those who disl",
+    "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
     "Listed around $45 on the product page",
     "Salt & Stone fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody — wrong for those "
+      "label": "Details",
+      "value": "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody"
     },
     {
       "label": "Price seen",
@@ -4639,22 +4639,22 @@ export const products: Product[] = [
   "id": "ad-148",
   "slug": "lattafa-lattafa-angham-eau-de-parfum",
   "name": "Lattafa Angham Eau de Parfum",
-  "tagline": "100 ml, unisex EDP, wrong for those who dislike sweet praline and cacao gourmand scents",
-  "description": "Lattafa Angham Eau de Parfum. 100 ml, unisex EDP, wrong for those who dislike sweet praline and cacao gourmand scents",
+  "tagline": "100 ml, unisex EDP",
+  "description": "Lattafa Angham Eau de Parfum. 100 ml, unisex EDP",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Lattafa",
   "material": "Formula",
   "features": [
-    "100 ml, unisex EDP, wrong for those who dislike sweet praline and cacao gourmand scents",
+    "100 ml, unisex EDP",
     "Listed around $25 on the product page",
     "Lattafa fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "100 ml, unisex EDP, wrong for those who dislike sweet praline and cacao gourmand"
+      "label": "Details",
+      "value": "100 ml, unisex EDP"
     },
     {
       "label": "Price seen",
@@ -4684,22 +4684,22 @@ export const products: Product[] = [
   "id": "ad-149",
   "slug": "lattafa-lattafa-angham-second-song-eau-de-parfum",
   "name": "Lattafa Angham Second Song Eau de Parfum 100ml",
-  "tagline": "100 ml, scent Angham Second Song (unisex oriental vanilla), wrong for those who dislike sw",
-  "description": "Lattafa Angham Second Song Eau de Parfum 100ml. 100 ml, scent Angham Second Song (unisex oriental vanilla), wrong for those who dislike sweet creamy gourmand scents",
+  "tagline": "100 ml, scent Angham Second Song (unisex oriental vanilla)",
+  "description": "Lattafa Angham Second Song Eau de Parfum 100ml. 100 ml, scent Angham Second Song (unisex oriental vanilla)",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Lattafa",
   "material": "Formula",
   "features": [
-    "100 ml, scent Angham Second Song (unisex oriental vanilla), wrong for those who dislike ",
+    "100 ml, scent Angham Second Song (unisex oriental vanilla)",
     "Listed around $41 on the product page",
     "Lattafa fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "100 ml, scent Angham Second Song (unisex oriental vanilla), wrong for those who "
+      "label": "Details",
+      "value": "100 ml, scent Angham Second Song (unisex oriental vanilla)"
     },
     {
       "label": "Price seen",
@@ -4730,7 +4730,7 @@ export const products: Product[] = [
   "slug": "lattafa-lattafa-angham-citrus-spicy-gourmand-musky-perfume",
   "name": "Lattafa Angham – Citrus, Spicy, Gourmand, Musky –",
   "tagline": "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo",
-  "description": "Lattafa Angham – Citrus, Spicy, Gourmand, Musky –. 250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong for those who dislike gourmand scents",
+  "description": "Lattafa Angham – Citrus, Spicy, Gourmand, Musky –. 250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla)",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Lattafa",
@@ -4743,7 +4743,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla)"
     },
     {
@@ -4771,22 +4771,22 @@ export const products: Product[] = [
   "id": "ad-151",
   "slug": "maybelline-maybelline-instant-age-rewind-eraser-dark-circles",
   "name": "Maybelline Instant Age Rewind Eraser Dark Circles Multi-Use",
-  "tagline": "0.2 fl oz, shade 110, up to 12HR wear natural finish — wrong for those wanting full covera",
-  "description": "Maybelline Instant Age Rewind Eraser Dark Circles Multi-Use. 0.2 fl oz, shade 110, up to 12HR wear natural finish — wrong for those wanting full coverage",
+  "tagline": "0.2 fl oz, shade 110, up to 12HR wear natural finish",
+  "description": "Maybelline Instant Age Rewind Eraser Dark Circles Multi-Use. 0.2 fl oz, shade 110, up to 12HR wear natural finish",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Maybelline",
   "material": "Formula",
   "features": [
-    "0.2 fl oz, shade 110, up to 12HR wear natural finish — wrong for those wanting full cove",
+    "0.2 fl oz, shade 110, up to 12HR wear natural finish",
     "Listed around $10 on the product page",
     "Maybelline makeup",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "0.2 fl oz, shade 110, up to 12HR wear natural finish — wrong for those wanting f"
+      "label": "Details",
+      "value": "0.2 fl oz, shade 110, up to 12HR wear natural finish"
     },
     {
       "label": "Price seen",
@@ -4816,21 +4816,21 @@ export const products: Product[] = [
   "id": "ad-152",
   "slug": "maybelline-maybelline-fit-me-matte-poreless-pressed-face",
   "name": "Maybelline Fit Me Matte + Poreless Pressed Face",
-  "tagline": "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin, wrong for those wa",
-  "description": "Maybelline Fit Me Matte + Poreless Pressed Face. Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin, wrong for those wanting a dewy finish",
+  "tagline": "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
+  "description": "Maybelline Fit Me Matte + Poreless Pressed Face. Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Maybelline",
   "material": "Formula",
   "features": [
-    "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin, wrong for those ",
+    "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
     "Listed around $9 on the product page",
     "Maybelline makeup",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin, wrong fo"
     },
     {
@@ -4875,7 +4875,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "0.811 fl oz, translucent gel finish"
     },
     {
@@ -4920,7 +4920,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "3 ceramic clip barrels, 9 adjustable heat settings"
     },
     {
@@ -4965,7 +4965,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1\" barrel, 9 heat settings, 2 timer settings, auto-rotating ceramic barrel"
     },
     {
@@ -4996,22 +4996,22 @@ export const products: Product[] = [
   "id": "ad-156",
   "slug": "hot-tools-hot-tools-professional-1-25-extended",
   "name": "Hot Tools Professional 1.25\" Extended Barrel Curling Iron",
-  "tagline": "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat — wrong for those wantin",
-  "description": "Hot Tools Professional 1.25\" Extended Barrel Curling Iron. 1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat — wrong for those wanting a clamp-free wand",
+  "tagline": "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
+  "description": "Hot Tools Professional 1.25\" Extended Barrel Curling Iron. 1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
   "category": "tools",
   "collection": "Tools",
   "brand": "Hot Tools",
   "material": "Formula",
   "features": [
-    "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat — wrong for those want",
+    "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
     "Listed around $54 on the product page",
     "Hot Tools tools",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat — wrong for th"
+      "label": "Details",
+      "value": "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat"
     },
     {
       "label": "Price seen",
@@ -5052,7 +5052,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "1/2\" barrel, tight curls; wrong for those who want loose waves"
     },
     {
@@ -5079,22 +5079,22 @@ export const products: Product[] = [
   "id": "ad-158",
   "slug": "hot-tools-hot-tools-professional-3-4-extended",
   "name": "Hot Tools Professional 3/4\" Extended Barrel Curling Iron",
-  "tagline": "3/4 inch barrel, 450 °F max heat, ideal for defined curls, wrong for loose waves",
-  "description": "Hot Tools Professional 3/4\" Extended Barrel Curling Iron. 3/4 inch barrel, 450 °F max heat, ideal for defined curls, wrong for loose waves",
+  "tagline": "3/4 inch barrel, 450 °F max heat, ideal for defined curls",
+  "description": "Hot Tools Professional 3/4\" Extended Barrel Curling Iron. 3/4 inch barrel, 450 °F max heat, ideal for defined curls",
   "category": "tools",
   "collection": "Tools",
   "brand": "Hot Tools",
   "material": "Formula",
   "features": [
-    "3/4 inch barrel, 450 °F max heat, ideal for defined curls, wrong for loose waves",
+    "3/4 inch barrel, 450 °F max heat, ideal for defined curls",
     "Listed around $56 on the product page",
     "Hot Tools tools",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "3/4 inch barrel, 450 °F max heat, ideal for defined curls, wrong for loose waves"
+      "label": "Details",
+      "value": "3/4 inch barrel, 450 °F max heat, ideal for defined curls"
     },
     {
       "label": "Price seen",
@@ -5120,22 +5120,22 @@ export const products: Product[] = [
   "id": "ad-159",
   "slug": "ghd-ghd-platinum-styler-1-flat-iron-hair",
   "name": "ghd Platinum+ Styler 1\" Flat Iron Hair Straightener,",
-  "tagline": "1 inch plates, locked at 365°F with no dial — wrong for those who want adjustable heat set",
-  "description": "ghd Platinum+ Styler 1\" Flat Iron Hair Straightener,. 1 inch plates, locked at 365°F with no dial — wrong for those who want adjustable heat settings",
+  "tagline": "1 inch plates, locked at 365°F with no dial",
+  "description": "ghd Platinum+ Styler 1\" Flat Iron Hair Straightener,. 1 inch plates, locked at 365°F with no dial",
   "category": "tools",
   "collection": "Tools",
   "brand": "ghd",
   "material": "Formula",
   "features": [
-    "1 inch plates, locked at 365°F with no dial — wrong for those who want adjustable heat s",
+    "1 inch plates, locked at 365°F with no dial",
     "Listed around $223 on the product page",
     "ghd tools",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "1 inch plates, locked at 365°F with no dial — wrong for those who want adjustabl"
+      "label": "Details",
+      "value": "1 inch plates, locked at 365°F with no dial"
     },
     {
       "label": "Price seen",
@@ -5165,21 +5165,21 @@ export const products: Product[] = [
   "id": "ad-160",
   "slug": "bio-ionic-bio-ionic-twist-3-in-1",
   "name": "Bio Ionic Twist 3-in-1 Interchangeable Curling Iron & Wand",
-  "tagline": "0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F, wrong for those wh",
-  "description": "Bio Ionic Twist 3-in-1 Interchangeable Curling Iron & Wand. 0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F, wrong for those who want a single fixed-barrel i",
+  "tagline": "0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F",
+  "description": "Bio Ionic Twist 3-in-1 Interchangeable Curling Iron & Wand. 0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F",
   "category": "tools",
   "collection": "Tools",
   "brand": "Bio Ionic",
   "material": "Formula",
   "features": [
-    "0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F, wrong for those ",
+    "0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F",
     "Listed around $199 on the product page",
     "Bio Ionic tools",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F, wrong fo"
     },
     {
@@ -5210,22 +5210,22 @@ export const products: Product[] = [
   "id": "ad-161",
   "slug": "imissiu-imissiu-tourmaline-3-in-1-curling-wand",
   "name": "iMissiu Tourmaline 3 in 1 Curling Wand Set",
-  "tagline": "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat, wrong for those wanting a sin",
-  "description": "iMissiu Tourmaline 3 in 1 Curling Wand Set. 20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat, wrong for those wanting a single fixed-barrel wand",
+  "tagline": "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
+  "description": "iMissiu Tourmaline 3 in 1 Curling Wand Set. 20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
   "category": "tools",
   "collection": "Tools",
   "brand": "iMissiu",
   "material": "Formula",
   "features": [
-    "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat, wrong for those wanting a s",
+    "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
     "Listed around $26 on the product page",
     "iMissiu tools",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat, wrong for those wan"
+      "label": "Details",
+      "value": "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat"
     },
     {
       "label": "Price seen",
@@ -5269,7 +5269,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "4 Piece Set, 410°F max heat, cordless up to 30 minutes"
     },
     {
@@ -5300,22 +5300,22 @@ export const products: Product[] = [
   "id": "ad-163",
   "slug": "eltamd-eltamd-uv-clear-face-sunscreen-zinc-oxide",
   "name": "EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide",
-  "tagline": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
-  "description": "EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide. Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+  "tagline": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
+  "description": "EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide. Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
   "category": "sun-spf",
   "collection": "Sun Spf",
   "brand": "EltaMD",
   "material": "Formula",
   "features": [
-    "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+    "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
     "Listed around $46 on the product page",
     "EltaMD sun spf",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for a matte finish"
+      "label": "Details",
+      "value": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free"
     },
     {
       "label": "Price seen",
@@ -5346,7 +5346,7 @@ export const products: Product[] = [
   "slug": "blue-lizard-blue-lizard-sensitive-mineral-sunscreen-spf",
   "name": "Blue Lizard Sensitive Mineral Sunscreen SPF 50 Sunscreen Lotion",
   "tagline": "5 fl oz, SPF 50, 100% mineral actives (zinc oxide/titanium dioxide), fragrance-free, wrong",
-  "description": "Blue Lizard Sensitive Mineral Sunscreen SPF 50 Sunscreen Lotion. 5 fl oz, SPF 50, 100% mineral actives (zinc oxide/titanium dioxide), fragrance-free, wrong for those who want a she",
+  "description": "Blue Lizard Sensitive Mineral Sunscreen SPF 50 Sunscreen Lotion. 5 fl oz, SPF 50, 100% mineral actives (zinc oxide/titanium dioxide), fragrance-free",
   "category": "sun-spf",
   "collection": "Sun Spf",
   "brand": "Blue Lizard",
@@ -5359,7 +5359,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "5 fl oz, SPF 50, 100% mineral actives (zinc oxide/titanium dioxide), fragrance-f"
     },
     {
@@ -5399,7 +5399,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "3 fl. oz, SPF 70, dry-touch matte finish, water-resistant up to 80 minutes"
     },
     {
@@ -5430,22 +5430,22 @@ export const products: Product[] = [
   "id": "ad-166",
   "slug": "ogx-ogx-renewing-argan-oil-of-morocco-shampoo",
   "name": "OGX Renewing + Argan Oil of Morocco Shampoo",
-  "tagline": "13 fl oz, Moroccan Oil scent, sulfate-free surfactants, wrong for those who dislike argan ",
-  "description": "OGX Renewing + Argan Oil of Morocco Shampoo. 13 fl oz, Moroccan Oil scent, sulfate-free surfactants, wrong for those who dislike argan oil",
+  "tagline": "13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
+  "description": "OGX Renewing + Argan Oil of Morocco Shampoo. 13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
   "category": "hair",
   "collection": "Hair",
   "brand": "OGX",
   "material": "Formula",
   "features": [
-    "13 fl oz, Moroccan Oil scent, sulfate-free surfactants, wrong for those who dislike arga",
+    "13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
     "Listed around $5 on the product page",
     "OGX hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "13 fl oz, Moroccan Oil scent, sulfate-free surfactants, wrong for those who disl"
+      "label": "Details",
+      "value": "13 fl oz, Moroccan Oil scent, sulfate-free surfactants"
     },
     {
       "label": "Price seen",
@@ -5489,7 +5489,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "13.5 fl oz, KRT Keratin Resistance Therapy, for damaged hair"
     },
     {
@@ -5520,22 +5520,22 @@ export const products: Product[] = [
   "id": "ad-168",
   "slug": "luseta-luseta-rosemary-mint-shampoo-conditioner-set-hair",
   "name": "Luseta Rosemary Mint Shampoo and Conditioner Set for",
-  "tagline": "16.9 oz x 2, rosemary mint scent, wrong for those who dislike minty/herbal scents",
-  "description": "Luseta Rosemary Mint Shampoo and Conditioner Set for. 16.9 oz x 2, rosemary mint scent, wrong for those who dislike minty/herbal scents",
+  "tagline": "16.9 oz x 2, rosemary mint scent",
+  "description": "Luseta Rosemary Mint Shampoo and Conditioner Set for. 16.9 oz x 2, rosemary mint scent",
   "category": "hair",
   "collection": "Hair",
   "brand": "Luseta",
   "material": "Formula",
   "features": [
-    "16.9 oz x 2, rosemary mint scent, wrong for those who dislike minty/herbal scents",
+    "16.9 oz x 2, rosemary mint scent",
     "Listed around $25 on the product page",
     "Luseta hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "16.9 oz x 2, rosemary mint scent, wrong for those who dislike minty/herbal scent"
+      "label": "Details",
+      "value": "16.9 oz x 2, rosemary mint scent"
     },
     {
       "label": "Price seen",
@@ -5565,22 +5565,22 @@ export const products: Product[] = [
   "id": "ad-169",
   "slug": "hask-hask-monoi-coconut-oil-nourishing-shampoo",
   "name": "HASK Monoi Coconut Oil Nourishing Shampoo",
-  "tagline": "355 ml, scent Coconut/Monoi, wrong for those who dislike coconut scents",
-  "description": "HASK Monoi Coconut Oil Nourishing Shampoo. 355 ml, scent Coconut/Monoi, wrong for those who dislike coconut scents",
+  "tagline": "355 ml, scent Coconut/Monoi",
+  "description": "HASK Monoi Coconut Oil Nourishing Shampoo. 355 ml, scent Coconut/Monoi",
   "category": "hair",
   "collection": "Hair",
   "brand": "HASK",
   "material": "Formula",
   "features": [
-    "355 ml, scent Coconut/Monoi, wrong for those who dislike coconut scents",
+    "355 ml, scent Coconut/Monoi",
     "Listed around $11 on the product page",
     "HASK hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "355 ml, scent Coconut/Monoi, wrong for those who dislike coconut scents"
+      "label": "Details",
+      "value": "355 ml, scent Coconut/Monoi"
     },
     {
       "label": "Price seen",
@@ -5610,22 +5610,22 @@ export const products: Product[] = [
   "id": "ad-170",
   "slug": "kitsch-kitsch-rice-water-solid-shampoo-conditioner-set",
   "name": "Kitsch Rice Water Solid Shampoo and Conditioner Set",
-  "tagline": "6.5 oz total (2 bars), rice water scent, wrong for those who want a liquid shampoo",
-  "description": "Kitsch Rice Water Solid Shampoo and Conditioner Set. 6.5 oz total (2 bars), rice water scent, wrong for those who want a liquid shampoo",
+  "tagline": "6.5 oz total (2 bars), rice water scent",
+  "description": "Kitsch Rice Water Solid Shampoo and Conditioner Set. 6.5 oz total (2 bars), rice water scent",
   "category": "hair",
   "collection": "Hair",
   "brand": "Kitsch",
   "material": "Formula",
   "features": [
-    "6.5 oz total (2 bars), rice water scent, wrong for those who want a liquid shampoo",
+    "6.5 oz total (2 bars), rice water scent",
     "Listed around $28 on the product page",
     "Kitsch hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "6.5 oz total (2 bars), rice water scent, wrong for those who want a liquid shamp"
+      "label": "Details",
+      "value": "6.5 oz total (2 bars), rice water scent"
     },
     {
       "label": "Price seen",
@@ -5669,7 +5669,7 @@ export const products: Product[] = [
   ],
   "specs": [
     {
-      "label": "Limit",
+      "label": "Details",
       "value": "2 ml tube on this listing, not the 1 ml starter"
     },
     {
@@ -5696,22 +5696,22 @@ export const products: Product[] = [
   "id": "ad-172",
   "slug": "julep-julep-eyeshadow-101-cr-me-to-powder",
   "name": "Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer",
-  "tagline": "Champagne Shimmer shade, shimmer finish — wrong for those who prefer a matte eyeshadow",
-  "description": "Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer. Champagne Shimmer shade, shimmer finish — wrong for those who prefer a matte eyeshadow",
+  "tagline": "Champagne Shimmer shade, shimmer finish",
+  "description": "Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer. Champagne Shimmer shade, shimmer finish",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Julep",
   "material": "Formula",
   "features": [
-    "Champagne Shimmer shade, shimmer finish — wrong for those who prefer a matte eyeshadow",
+    "Champagne Shimmer shade, shimmer finish",
     "Listed around $20 on the product page",
     "Julep makeup",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "Champagne Shimmer shade, shimmer finish — wrong for those who prefer a matte eye"
+      "label": "Details",
+      "value": "Champagne Shimmer shade, shimmer finish"
     },
     {
       "label": "Price seen",
@@ -5741,22 +5741,22 @@ export const products: Product[] = [
   "id": "ad-173",
   "slug": "thrive-causemetics-thrive-causemetics-liquid-lash-extensions-mascara",
   "name": "Thrive Causemetics Liquid Lash Extensions Mascara",
-  "tagline": "0.38 oz, shade Brynn (Rich Black), wrong for those who want a waterproof rather than water",
-  "description": "Thrive Causemetics Liquid Lash Extensions Mascara. 0.38 oz, shade Brynn (Rich Black), wrong for those who want a waterproof rather than water-resistant mascara",
+  "tagline": "0.38 oz, shade Brynn (Rich Black)",
+  "description": "Thrive Causemetics Liquid Lash Extensions Mascara. 0.38 oz, shade Brynn (Rich Black)",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Thrive Causemetics",
   "material": "Formula",
   "features": [
-    "0.38 oz, shade Brynn (Rich Black), wrong for those who want a waterproof rather than wat",
+    "0.38 oz, shade Brynn (Rich Black)",
     "Listed around $26 on the product page",
     "Thrive Causemetics makeup",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
-      "label": "Limit",
-      "value": "0.38 oz, shade Brynn (Rich Black), wrong for those who want a waterproof rather "
+      "label": "Details",
+      "value": "0.38 oz, shade Brynn (Rich Black)"
     },
     {
       "label": "Price seen",

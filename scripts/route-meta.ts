@@ -37,6 +37,8 @@ import {
   type RouteMeta,
 } from '../src/lib/seoData'
 
+import { shoppingSeo } from '../src/lib/shoppingSeo'
+
 export type RouteMetaFile = {
   generatedAt: string
   ogImage: string
@@ -47,6 +49,8 @@ export type RouteMetaFile = {
 export function buildRouteMeta(): RouteMetaFile {
   const routes: Record<string, RouteMeta> = {}
 
+  routes['/compare'] = finalizeRouteMeta(shoppingSeo(false))
+  routes['/answers'] = finalizeRouteMeta(shoppingSeo(true))
   routes['/'] = finalizeRouteMeta(homeSeo())
   routes['/shop'] = finalizeRouteMeta(shopSeo({}))
   routes['/shop?limited=1'] = finalizeRouteMeta(shopSeo({ limited: true }))
