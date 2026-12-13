@@ -13,7 +13,6 @@ import {
 import {
   categoryLabel,
   formatExpiry,
-  formatMoney,
   showLimitedPlacement,
   getProduct,
   productGalleryThumbs,
@@ -25,6 +24,8 @@ import { ProductGrid } from '../components/ProductGrid'
 import { ProductEnrichmentSections } from '../components/ProductEnrichment'
 import { AffiliateNote } from '../components/AffiliateNote'
 import { StarRating } from '../components/StarRating'
+import { useOffer } from '../lib/useOffer'
+import { AmazonOffer } from '../components/AmazonOffer'
 import { Seo } from '../components/Seo'
 import { getProductEnrichment } from '../data/productEnrichments'
 import { buyerGuidesForProduct } from '../data/buyerGuides'
@@ -45,7 +46,7 @@ export function ProductPage() {
   const productId = product?.id
   const productName = product?.name
   const productCategory = product?.category
-  const productPrice = product?.priceHint
+  const offer = useOffer(slug, product?.asin)
   const productAsin = product?.asin
   const productLimited = product?.limitedTime
 
@@ -62,7 +63,6 @@ export function ProductPage() {
       id: productId,
       name: productName,
       category: productCategory,
-      price: productPrice,
       asin: productAsin,
       limitedTime: productLimited,
     })
@@ -70,7 +70,6 @@ export function ProductPage() {
     productId,
     productName,
     productCategory,
-    productPrice,
     productAsin,
     productLimited,
   ])
@@ -123,7 +122,7 @@ export function ProductPage() {
       id: p.id,
       name: p.name,
       category: p.category,
-      price: p.priceHint,
+      price: offer?.price,
       asin: p.asin,
       location,
     })
@@ -131,7 +130,7 @@ export function ProductPage() {
 
   return (
     <div className="pb-28">
-      <Seo {...productSeo(p, enrichment)} />
+      <Seo {...productSeo({ ...p, price: offer?.price, availability: offer?.availability, checkedAt: offer?.checkedAt }, enrichment)} />
       {/* Breadcrumb */}
       <div className="border-b border-line bg-card">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 py-3 flex items-center gap-2 text-xs text-muted">
@@ -300,16 +299,7 @@ export function ProductPage() {
               </div>
             </div>
 
-            <div className="flex items-baseline gap-3">
-              <span className="price text-3xl">{formatMoney(product.priceHint)}</span>
-              {product.listPrice != null &&
-                product.listPrice > product.priceHint && (
-                  <span className="text-muted line-through tabular-nums">
-                    {formatMoney(product.listPrice)}
-                  </span>
-                )}
-              <span className="text-xs text-muted">on Amazon · varies</span>
-            </div>
+            <AmazonOffer offer={offer} href={shopUrl} onClick={() => onAmazonClick('product_offer')} />
 
             <p className="text-ink-soft leading-relaxed">{product.tagline}</p>
             <p className="text-sm text-ink-soft/90 leading-relaxed">

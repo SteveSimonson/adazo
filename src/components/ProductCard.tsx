@@ -3,7 +3,6 @@ import { Clock3, ExternalLink } from 'lucide-react'
 import {
   type Product,
   categoryLabel,
-  formatMoney,
   isFreshExpiry,
   showLimitedPlacement,
   primaryImage,
@@ -153,17 +152,7 @@ export function ProductCard({
             <StarRating rating={product.rating} count={product.reviewCount} />
           </div>
           <div className="mt-auto pt-3 flex items-end justify-between gap-2 border-t border-line/70">
-            <div className="flex items-baseline gap-2">
-              <span className={`price ${compact ? 'text-base' : 'text-lg'}`}>
-                {formatMoney(product.priceHint)}
-              </span>
-              {product.listPrice != null &&
-                product.listPrice > product.priceHint && (
-                  <span className="text-xs text-muted line-through tabular-nums">
-                    {formatMoney(product.listPrice)}
-                  </span>
-                )}
-            </div>
+            <span className="text-sm font-semibold text-bamboo">Check price on Amazon</span>
             <span className="text-[11px] font-semibold text-bamboo opacity-0 group-hover:opacity-100 transition">
               View
             </span>

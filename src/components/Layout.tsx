@@ -275,7 +275,7 @@ export function Layout() {
               </li>
             </ul>
             <p className="text-xs text-muted mt-6 leading-relaxed">
-              {BRAND.affiliateDisclosure}
+              {BRAND.affiliateDisclosure} Some product content comes from Amazon. Amazon provides it as is and may change or remove it at any time.
             </p>
           </div>
         </div>

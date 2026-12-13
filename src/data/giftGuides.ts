@@ -29,7 +29,7 @@ export const giftGuides: GiftGuide[] = [
       'Buying for someone whose makeup shades you do not know? Start with the clear Laneige Berry mask for a nightstand or Summer Fridays Pink Sugar for a handbag if she wears a sheer tint. For a bigger gift, check which hair tool she already owns before choosing attachments. Check the delivery date for the exact size, seller and destination before ordering, then keep the gift receipt.',
     decision: {
       title: 'If you buy one',
-      body: 'Laneige Lip Sleeping Mask Berry duo, clear, when you do not want color. Read the live price, because this listing is a full jar plus a mini. Summer Fridays Lip Butter Balm in Pink Sugar, about $24, when she wants a thinner day balm and a sheer pink is welcome. Gisou, about $36, when hair is the hobby and she likes a honey scent. Olaplex No.7, about $30, when she wants a few drops and less perfume. Tatcha, about $72, when the gift should feel like a jar she keeps. One perfume only if you already know her scent. The Dyson, about $599, only if you have watched her dry her hair.',
+      body: 'Laneige Lip Sleeping Mask Berry duo, clear, when you do not want color. Read the live price, because this listing is a full jar plus a mini. Summer Fridays Lip Butter Balm in Pink Sugar, when she wants a thinner day balm and a sheer pink is welcome. Gisou, when hair is the hobby and she likes a honey scent. Olaplex No.7, when she wants a few drops and less perfume. Tatcha, when the gift should feel like a jar she keeps. One perfume only if you already know her scent. The Dyson, only if you have watched her dry her hair.',
     },
     productEntries: [
       {
@@ -38,7 +38,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: 'under-50',
         badge: 'If you buy one',
         giftWhy:
-          'The default when you do not want color. This listing is the clear Berry duo, a full jar plus a mini, for night. Berry is a scent, not a tint. About $24 is a single-jar memory, so read the live price. If she hates a thick night mask, the Summer Fridays balm is the other lip on this page.',
+          'The default when you do not want color. This listing is the clear Berry duo, a full jar plus a mini, for night. Berry is a scent, not a tint. If she hates a thick night mask, the Summer Fridays balm is the other lip on this page.',
       },
       {
         productSlug: 'summer-fridays-lip-butter-balm',
@@ -46,7 +46,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: 'under-50',
         badge: 'Day balm, sheer pink',
         giftWhy:
-          'About $24. Pink Sugar is a sheer pink, not a clear balm. Buy it when a thinner day balm is the gift and a little pink is fine. If any color is a risk, stay with Laneige.',
+          'Pink Sugar is a sheer pink, not a clear balm. Buy it when a thinner day balm is the gift and a little pink is fine. If any color is a risk, stay with Laneige.',
       },
       {
         productSlug: 'gisou-honey-infused-hair-oil',
@@ -54,7 +54,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: 'under-50',
         badge: 'If she likes scent',
         giftWhy:
-          'About $36. One drop on the mids and ends. The honey scent is the point. If she wants less perfume in her hair, Olaplex No.7 is the other oil.',
+          'One drop on the mids and ends. The honey scent is the point. If she wants less perfume in her hair, Olaplex No.7 is the other oil.',
       },
       {
         productSlug: 'olaplex-no7-bonding-oil',
@@ -62,7 +62,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: 'under-50',
         badge: 'If she wants less scent',
         giftWhy:
-          'About $30. Two or three drops, mids and ends. Buy this instead of Gisou when scent and weight are the worry. Do not buy both oils.',
+          'Two or three drops, mids and ends. Buy this instead of Gisou when scent and weight are the worry. Do not buy both oils.',
       },
       {
         productSlug: 'charlotte-tilbury-pillow-talk-lipstick',
@@ -70,7 +70,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: 'under-50',
         badge: 'Only if she wears lipstick',
         giftWhy:
-          'About $35, and only when you have seen Pillow Talk Medium on her mouth. The original Pillow Talk is a lighter nude-pink and a different lipstick. If you are guessing, go back to the lip mask.',
+          'Choose this only when you have seen Pillow Talk Medium on her mouth. The original Pillow Talk is a lighter nude-pink and a different lipstick. If you are guessing, go back to the lip mask.',
       },
       {
         productSlug: 'tatcha-the-dewy-skin-cream',
@@ -78,7 +78,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: '50-150',
         badge: 'The considered jar',
         giftWhy:
-          'About $72. This is the gift that feels expensive without being a gamble, for someone who likes a dewy cream. Skip it if she only wears oil-free gel. Pair the box with a short note. The jar does not need a basket of extras around it.',
+          'This is the gift that feels expensive without being a gamble, for someone who likes a dewy cream. Skip it if she only wears oil-free gel. Pair the box with a short note. The jar does not need a basket of extras around it.',
       },
       {
         productSlug: 'ysl-libre-eau-de-parfum',
@@ -86,7 +86,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: '50-150',
         badge: 'Perfume, if you know her',
         giftWhy:
-          'About $98. Lavender and orange blossom, modern, a little loud. Buy it when she already wears this bottle or this family. Do not buy it and Chanel Chance. One perfume is the gift. Two is you hoping.',
+          'Lavender and orange blossom, modern, a little loud. Buy it when she already wears this bottle or this family. Do not buy it and Chanel Chance. One perfume is the gift. Two is you hoping.',
       },
       {
         productSlug: 'chanel-chance-eau-tendre',
@@ -94,7 +94,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: '50-150',
         badge: 'The softer perfume',
         giftWhy:
-          'About $105. Softer than Libre. Choose Chance when her scents are powdery or tender, not when you want “a nice Chanel” as a category. If you cannot describe her scent, buy Tatcha or Laneige instead.',
+          'Softer than Libre. Choose Chance when her scents are powdery or tender, not when you want “a nice Chanel” as a category. If you cannot describe her scent, buy Tatcha or Laneige instead.',
       },
       {
         productSlug: 'la-mer-creme-de-la-mer',
@@ -102,7 +102,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: 'splurge',
         badge: 'Splurge cream',
         giftWhy:
-          'About $190. Buy this when she already loves rich creams and the pleasure of a jar is the point. Do not buy it to fix her skin, and do not buy it for someone who will feel guilty using it. A little, warmed between fingers, is how the jar is meant to be used.',
+          'Buy this when she already loves rich creams and the pleasure of a jar is the point. Do not buy it to fix her skin, and do not buy it for someone who will feel guilty using it. A little, warmed between fingers, is how the jar is meant to be used.',
       },
       {
         productSlug: 'dyson-airwrap-multi-styler',
@@ -110,7 +110,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: 'splurge',
         badge: 'Splurge tool',
         giftWhy:
-          'About $599. This listing is the Co-anda2x Straight+Wavy. The right splurge when she styles her hair and will learn the attachments. Older Airwrap barrels do not fit. Confirm the attachments in the title. If the budget is the problem, the Revlon on this page is the other tool.',
+          'This listing is the Co-anda2x Straight+Wavy. The right splurge when she styles her hair and will learn the attachments. Older Airwrap barrels do not fit. Confirm the attachments in the title. If the budget is the problem, the Revlon on this page is the other tool.',
       },
       {
         productSlug: 'revlon-one-step-volumizer-plus',
@@ -118,7 +118,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: 'under-50',
         badge: 'The tool under $50',
         giftWhy:
-          'About $50. The 2.8-inch fixed-head blowout brush, not the Plus 2.0. Buy this instead of a Dyson you cannot quite afford. Do not buy both.',
+          'The 2.8-inch fixed-head blowout brush, not the Plus 2.0. Buy this instead of a Dyson you cannot quite afford. Do not buy both.',
       },
     ],
     sections: [
@@ -638,7 +638,7 @@ export const giftGuides: GiftGuide[] = [
         priceBand: 'under-50',
         badge: 'Tool under $50',
         giftWhy:
-          'The 2.8-inch fixed-head One-Step, not the Plus 2.0. A weekday blowout brush near $50. If the live price leaves the band, leave the tool. It is a 120V brush.',
+          'The 2.8-inch fixed-head One-Step, not the Plus 2.0. If the live price leaves the band, leave the tool. It is a 120V brush.',
       },
     ],
     sections: [

@@ -8,10 +8,7 @@
  *   Route table: worker/generated/routeMeta.json, emitted by
  *   scripts/generate-sitemap.mjs from src/lib/seoData.ts (same source the
  *   React app hydrates from). og:image stays sitewide.
- *   Product offers in that snapshot include `offerCheckedAt`. renderShell
- *   drops them on the request when that Creators check is older than 24h,
- *   so JSON-LD is not frozen at build time. The React app applies the same
- *   cutoff when it renders. A deploy at least every 12h refreshes checkedAt.
+ *   Offer data lives in KV and is fetched separately by the product page.
  * - Real 404 status for unknown routes (SPA shell + noindex)
  * - Cache-Control: immutable for Vite-hashed /assets/*, 7d for unhashed media
  * - HSTS and baseline security headers on every response
@@ -29,6 +26,7 @@
 
 import { buildWelcomeEmail } from './welcomeEmail'
 import { measure, type Events } from './measurement'
+import { configured, refresh, lookup, type OfferEnv } from './offers'
 import routeMetaJson from './generated/routeMeta.json'
 import { renderShell, type RouteMeta } from './renderShell'
 import {
@@ -55,7 +53,7 @@ export type { RouteMeta }
 export { renderShell }
 
 /** Secrets not always present in generated Env until re-run wrangler types after secret put */
-type WorkerEnv = Env & {
+type WorkerEnv = Env & OfferEnv & {
   EVENTS?: Events
   GHL_PIT?: string
   GHL_LOCATION_ID?: string
@@ -498,6 +496,15 @@ async function handleRequest(
     })
   }
 
+  if (url.pathname.startsWith('/api/offer/')) {
+    if (request.method !== 'GET') return new Response(null, {status:405})
+    const slug = url.pathname.slice('/api/offer/'.length)
+    const asin = routeMeta.routes['/product/' + slug]?.jsonLd?.find(b => b['@type'] === 'Product')?.sku
+    if (typeof asin !== 'string') return new Response(null, {status:404})
+    const offer = await lookup(env, asin)
+    return Response.json(offer ?? null, {headers:{'Cache-Control':'no-store'}})
+  }
+
   if (url.pathname === '/api/measure') {
     if (await rateLimited('adazo-events', request, undefined, 90)) {
       return new Response(null, { status: 429 })
@@ -566,6 +573,15 @@ async function handleRequest(
 }
 
 export default {
+  async scheduled(_controller: unknown, env: WorkerEnv) {
+    if (!configured(env)) {
+      console.warn('Amazon refresh paused until Creators credentials and OFFERS are configured')
+      return
+    }
+    const ids = Object.values(routeMeta.routes).flatMap(meta =>
+      (meta.jsonLd ?? []).flatMap(b => b['@type'] === 'Product' && typeof b.sku === 'string' ? [b.sku] : []))
+    console.log('Amazon refresh', await refresh(env, ids))
+  },
   async fetch(request: Request, env: WorkerEnv): Promise<Response> {
     const res = await handleRequest(request, env)
     return secureResponse(res)

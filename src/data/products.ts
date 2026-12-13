@@ -530,7 +530,7 @@ export const products: Product[] = [
     name: 'Dyson Airwrap Co-anda2x Multi-styler, Straight+Wavy',
     tagline: 'The Co-anda2x for straight and wavy hair.',
     description:
-      'Ceramic Pink Straight+Wavy Co-anda2x. Older Airwrap barrels do not fit. Confirm the attachments in the title. About $599 is a typical recent street price. Dyson.com lists this colorway at $749.99.',
+      'Ceramic Pink Straight+Wavy Co-anda2x. Older Airwrap barrels do not fit. Confirm the attachments in the title.',
     category: 'tools',
     collection: 'Tools',
     brand: 'Dyson',
@@ -566,7 +566,7 @@ export const products: Product[] = [
     name: 'REVLON One-Step Volumizer Hair Dryer and Hot Air Brush',
     tagline: 'The 2.8-inch fixed-head brush, not the Plus 2.0.',
     description:
-      'The earlier One-Step, with a 2.8-inch fixed oval head. The Plus 2.0 is a smaller detachable brush and a different listing. About $50.',
+      'The earlier One-Step, with a 2.8-inch fixed oval head. The Plus 2.0 is a smaller detachable brush and a different listing.',
     category: 'tools',
     collection: 'Tools',
     brand: 'REVLON',
@@ -1107,7 +1107,7 @@ export const products: Product[] = [
     name: 'Olaplex No.7 Bonding Oil',
     tagline: 'A few drops of shine oil, sold as lighter than a scented honey oil.',
     description:
-      'Concentrated bonding oil for mids and ends. The brand says two or three drops. About $30 on a typical recent listing.',
+      'Concentrated bonding oil for mids and ends. The brand says two or three drops.',
     category: 'hair',
     collection: 'Hair',
     brand: 'Olaplex',
@@ -1145,7 +1145,7 @@ export const products: Product[] = [
     name: 'Summer Fridays Lip Butter Balm, Pink Sugar',
     tagline: 'A thin day balm with a sheer pink — the other lip, not the night jar.',
     description:
-      'Shea and murumuru lip butter balm in Pink Sugar, a sheer pink. About $24. Confirm the shade on the listing before you gift it.',
+      'Shea and murumuru lip butter balm in Pink Sugar, a sheer pink. Confirm the shade on the listing before you gift it.',
     category: 'lips',
     collection: 'Lips',
     brand: 'Summer Fridays',
@@ -1154,7 +1154,6 @@ export const products: Product[] = [
       'Day balm, thin layer',
       'Sheer pink, not a neutral',
       'Sold as smooth rather than a heavy sleeping mask',
-      'About $24',
     ],
     specs: [
       { label: 'Shade', value: 'Pink Sugar' },
@@ -1183,7 +1182,7 @@ export const products: Product[] = [
     name: 'CeraVe Moisturizing Cream',
     tagline: 'The unscented tub for winter legs when a scented lotion is the problem.',
     description:
-      'Fragrance-free ceramide cream for face and body. The 19 oz tub is the size that makes sense on legs. About $19.',
+      'Fragrance-free ceramide cream for face and body. The 19 oz tub is the size that makes sense on legs.',
     category: 'body',
     collection: 'Body',
     brand: 'CeraVe',
@@ -1219,9 +1218,9 @@ export const products: Product[] = [
     id: 'ad-jew-01',
     slug: 'dazzlingrock-necklace-lk8m',
     name: 'Dazzlingrock Collection 18K Solid White Gold Marquise with Pear & Round White Diamond Festoo…',
-    tagline: 'Fine necklace — big-ticket polish above $1,000.',
+    tagline: 'Fine necklace — big-ticket polish.',
     description:
-      'Elevated fine jewelry from Amazon luxury selection ($1,000+). Verify metal, carat, and seller details on Amazon.',
+      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Dazzlingrock',
@@ -1256,9 +1255,9 @@ export const products: Product[] = [
     id: 'ad-jew-02',
     slug: 'affy-necklace-dzs3',
     name: 'AFFY Rose-Cut Antique-Cut Diamond Chain Necklace IN 18k Solid Gold (16.29 cttw) - 27&#34; L',
-    tagline: 'Fine necklace — big-ticket polish above $1,000.',
+    tagline: 'Fine necklace — big-ticket polish.',
     description:
-      'Elevated fine jewelry from Amazon luxury selection ($1,000+). Verify metal, carat, and seller details on Amazon.',
+      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'AFFY',
@@ -1293,9 +1292,9 @@ export const products: Product[] = [
     id: 'ad-jew-03',
     slug: 'chow-sang-sang-necklace-29s8',
     name: 'CHOW SANG SANG 999.9 24K Pure Gold Cultural Blessings Diamond Steed Atop Hollow Clouds Neckl…',
-    tagline: 'Fine necklace — big-ticket polish above $1,000.',
+    tagline: 'Fine necklace — big-ticket polish.',
     description:
-      'Elevated fine jewelry from Amazon luxury selection ($1,000+). Verify metal, carat, and seller details on Amazon.',
+      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'CHOW SANG SANG',
@@ -1330,9 +1329,9 @@ export const products: Product[] = [
     id: 'ad-jew-04',
     slug: 'houston-diamond-tennis-bracelet-9g2k',
     name: 'Houston Diamond District 2 to 50 CT Lab Grown Diamond Tennis Bracelet | 14K White Gold Round…',
-    tagline: 'Fine tennis bracelet — big-ticket polish above $1,000.',
+    tagline: 'Fine tennis bracelet — big-ticket polish.',
     description:
-      'Elevated fine jewelry from Amazon luxury selection ($1,000+). Verify metal, carat, and seller details on Amazon.',
+      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Houston Diamond',
@@ -1367,9 +1366,9 @@ export const products: Product[] = [
     id: 'ad-jew-05',
     slug: 'fine-jewelry-necklace-jzkd',
     name: 'IGI Certified 1/4 to 4 Carat Round Lab Grown Diamond Solitaire Pendant Necklace for Women in…',
-    tagline: 'Fine necklace — big-ticket polish above $1,000.',
+    tagline: 'Fine necklace — big-ticket polish.',
     description:
-      'Elevated fine jewelry from Amazon luxury selection ($1,000+). Verify metal, carat, and seller details on Amazon.',
+      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Fine Jewelry',
@@ -1404,9 +1403,9 @@ export const products: Product[] = [
     id: 'ad-jew-06',
     slug: 'fine-jewelry-tennis-bracelet-5cxp',
     name: 'IGI Certified 3.00-10.00 Carat Lab Grown Diamond Tennis Bracelet for Women 14K / 18K Solid W…',
-    tagline: 'Fine tennis bracelet — big-ticket polish above $1,000.',
+    tagline: 'Fine tennis bracelet — big-ticket polish.',
     description:
-      'Elevated fine jewelry from Amazon luxury selection ($1,000+). Verify metal, carat, and seller details on Amazon.',
+      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Fine Jewelry',
@@ -1441,9 +1440,9 @@ export const products: Product[] = [
     id: 'ad-jew-07',
     slug: 'le-vian-bracelet-2r3q',
     name: 'LE VIAN 2 or 3 Carat Chocolate Diamond Bolo Bracelet for Women I 14k Gold Bracelet for Her (…',
-    tagline: 'Fine bracelet — big-ticket polish above $1,000.',
+    tagline: 'Fine bracelet — big-ticket polish.',
     description:
-      'Elevated fine jewelry from Amazon luxury selection ($1,000+). Verify metal, carat, and seller details on Amazon.',
+      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'LE VIAN',
@@ -1478,9 +1477,9 @@ export const products: Product[] = [
     id: 'ad-jew-08',
     slug: 'jewels-by-lux-tennis-bracelet-wqkb',
     name: 'Jewels By Lux 14K Yellow Or White Gold 3 Ctw Round Natural Gem Multi Color Sapphire Tennis B…',
-    tagline: 'Fine tennis bracelet — big-ticket polish above $1,000.',
+    tagline: 'Fine tennis bracelet — big-ticket polish.',
     description:
-      'Elevated fine jewelry from Amazon luxury selection ($1,000+). Verify metal, carat, and seller details on Amazon.',
+      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Jewels By Lux',
@@ -1883,9 +1882,9 @@ export const products: Product[] = [
     id: 'ad-watch-01',
     slug: 'rado-quartz-watch-8pg4',
     name: 'Rado - Florence - Women\'s Quartz Swiss Watch - 30mm White Dial with Date - Silver & Rose Gol…',
-    tagline: 'Quartz watch — luxury timepiece above $1,000.',
+    tagline: 'Quartz watch — luxury timepiece.',
     description:
-      'Elevated luxury watch from Amazon ($1,000+). Verify authenticity, size, and seller details on Amazon.',
+      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Rado',
@@ -1918,9 +1917,9 @@ export const products: Product[] = [
     id: 'ad-watch-02',
     slug: 'tissot-automatic-watch-dfk5',
     name: 'Tissot Ballade Powermatic 48 COSC 30mm, Swiss Automatic Watch for Women, Stainless Steel Cas…',
-    tagline: 'Automatic watch — luxury timepiece above $1,000.',
+    tagline: 'Automatic watch — luxury timepiece.',
     description:
-      'Elevated luxury watch from Amazon ($1,000+). Verify authenticity, size, and seller details on Amazon.',
+      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Tissot',
@@ -1954,9 +1953,9 @@ export const products: Product[] = [
     id: 'ad-watch-03',
     slug: 'versace-chronograph-g8ck',
     name: 'Versace Classic Round Chrono Bracelet Watch',
-    tagline: 'Chronograph — luxury timepiece above $1,000.',
+    tagline: 'Chronograph — luxury timepiece.',
     description:
-      'Elevated luxury watch from Amazon ($1,000+). Verify authenticity, size, and seller details on Amazon.',
+      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Versace',
@@ -1990,9 +1989,9 @@ export const products: Product[] = [
     id: 'ad-watch-04',
     slug: 'rado-automatic-watch-z2m1',
     name: 'Rado - Centrix - Women\'s Automatic Swiss Watch - 30mm Silver-White Dial with Date - White & …',
-    tagline: 'Automatic watch — luxury timepiece above $1,000.',
+    tagline: 'Automatic watch — luxury timepiece.',
     description:
-      'Elevated luxury watch from Amazon ($1,000+). Verify authenticity, size, and seller details on Amazon.',
+      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Rado',
@@ -2026,9 +2025,9 @@ export const products: Product[] = [
     id: 'ad-watch-05',
     slug: 'versace-luxury-watch-m7s1',
     name: 'Versace Antlia Leather Watch',
-    tagline: 'Luxury watch — luxury timepiece above $1,000.',
+    tagline: 'Luxury watch — luxury timepiece.',
     description:
-      'Elevated luxury watch from Amazon ($1,000+). Verify authenticity, size, and seller details on Amazon.',
+      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Versace',
@@ -2062,9 +2061,9 @@ export const products: Product[] = [
     id: 'ad-watch-06',
     slug: 'rado-automatic-watch-341n',
     name: 'Rado - DiaStar Original Open Heart - Women\'s Automatic Swiss Watch - 30mm Oval Yellow Dial -…',
-    tagline: 'Automatic watch — luxury timepiece above $1,000.',
+    tagline: 'Automatic watch — luxury timepiece.',
     description:
-      'Elevated luxury watch from Amazon ($1,000+). Verify authenticity, size, and seller details on Amazon.',
+      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Rado',
@@ -2097,15 +2096,15 @@ export const products: Product[] = [
     id: 'ad-gold-01',
     slug: '18k-gold-chain-necklace-2l6g',
     name: 'Real 18k Gold Heart Necklace for Women, Fine Cubic Zirconia Love Jewelry Gifts for Her (18kt…',
-    tagline: '18K gold chain necklace — solid gold polish $500+.',
+    tagline: '18K gold chain necklace — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '18K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '18K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2118,7 +2117,7 @@ export const products: Product[] = [
     priceHint: 699,
     asin: 'B07Q9Z2L6G',
     searchKeywords: '18K Gold chain necklace solid gold women',
-    badge: 'Gold $500+',
+    badge: 'Gold',
     images: [
       'https://m.media-amazon.com/images/I/611bdJjqKQL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/51Lzpjpqi6L._AC_SL1000_.jpg',
@@ -2134,15 +2133,15 @@ export const products: Product[] = [
     id: 'ad-gold-02',
     slug: '18k-rope-chain-1g9x',
     name: 'Nuragold 18k Real Yellow Gold Rope Chain Diamond Cut Italian Necklace - 3mm',
-    tagline: '18K rope chain — solid gold polish $500+.',
+    tagline: '18K rope chain — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '18K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '18K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2155,7 +2154,7 @@ export const products: Product[] = [
     priceHint: 1039,
     asin: 'B0BFLT1G9X',
     searchKeywords: '18K Rope chain solid gold women',
-    badge: 'Gold $500+',
+    badge: 'Gold',
     images: [
       'https://m.media-amazon.com/images/I/71Lb75zPJhL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81XFp1yTupL._AC_SL1000_.jpg',
@@ -2171,15 +2170,15 @@ export const products: Product[] = [
     id: 'ad-gold-03',
     slug: '14k-box-chain-fvcq',
     name: 'Jewelry Affairs 14k Yellow Gold Round Box Chain Necklace, 3.4mm',
-    tagline: '14K box chain — solid gold polish $500+.',
+    tagline: '14K box chain — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '14K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '14K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2208,15 +2207,15 @@ export const products: Product[] = [
     id: 'ad-gold-04',
     slug: '14k-herringbone-chain-lf26',
     name: 'Jewelry Affairs 14k Yellow Solid Gold Imperial Herringbone Chain Necklace, 4.7mm',
-    tagline: '14K herringbone chain — solid gold polish $500+.',
+    tagline: '14K herringbone chain — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '14K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '14K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2245,15 +2244,15 @@ export const products: Product[] = [
     id: 'ad-gold-05',
     slug: '18k-rope-chain-7g3j',
     name: 'Nuragold 18k Real Yellow Gold Rope Chain Diamond Cut Italian Necklace - 2mm',
-    tagline: '18K rope chain — solid gold polish $500+.',
+    tagline: '18K rope chain — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '18K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '18K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2266,7 +2265,7 @@ export const products: Product[] = [
     priceHint: 530,
     asin: 'B0BFK67G3J',
     searchKeywords: '18K Rope chain solid gold women',
-    badge: 'Gold $500+',
+    badge: 'Gold',
     images: [
       'https://m.media-amazon.com/images/I/71RZ3RV5DHL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81bYVims+HL._AC_SL1000_.jpg',
@@ -2282,15 +2281,15 @@ export const products: Product[] = [
     id: 'ad-gold-06',
     slug: '14k-herringbone-chain-gmpg',
     name: 'Jewelry Affairs 14k Yellow Solid Gold Imperial Herringbone Chain Necklace, 6.0mm',
-    tagline: '14K herringbone chain — solid gold polish $500+.',
+    tagline: '14K herringbone chain — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '14K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '14K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2319,15 +2318,15 @@ export const products: Product[] = [
     id: 'ad-gold-07',
     slug: '18k-cuban-link-chain-3gdl',
     name: 'Nuragold 18K Real Yellow Gold Solid Miami Cuban Link Chain Italian Necklace',
-    tagline: '18K cuban link chain — solid gold polish $500+.',
+    tagline: '18K cuban link chain — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '18K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '18K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2356,15 +2355,15 @@ export const products: Product[] = [
     id: 'ad-gold-08',
     slug: '14k-herringbone-chain-ffhw',
     name: 'Jewelry Affairs 14k Yellow Solid Gold Imperial Herringbone Chain Necklace, 3.0mm',
-    tagline: '14K herringbone chain — solid gold polish $500+.',
+    tagline: '14K herringbone chain — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '14K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '14K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2393,15 +2392,15 @@ export const products: Product[] = [
     id: 'ad-gold-09',
     slug: '10k-wedding-band-y5tz',
     name: '10k Yellow Gold 10mm Half Round Wedding Band for Men or Unisex - Wide Solid Gold Ring with S…',
-    tagline: '10K wedding band — solid gold polish $500+.',
+    tagline: '10K wedding band — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '10K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '10K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2414,7 +2413,7 @@ export const products: Product[] = [
     priceHint: 963,
     asin: 'B085PYY5TZ',
     searchKeywords: '10K Wedding band solid gold women',
-    badge: 'Gold $500+',
+    badge: 'Gold',
     images: [
       'https://m.media-amazon.com/images/I/71TlC0zLn6L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/51jJsd+mWsL._AC_SL1000_.jpg',
@@ -2430,15 +2429,15 @@ export const products: Product[] = [
     id: 'ad-gold-10',
     slug: '14k-wedding-band-g5z2',
     name: 'Womens 14k White Gold Rolling Ring Three Interlocking Polished Bands Russian Style Wedding B…',
-    tagline: '14K wedding band — solid gold polish $500+.',
+    tagline: '14K wedding band — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '14K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '14K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2466,15 +2465,15 @@ export const products: Product[] = [
     id: 'ad-gold-11',
     slug: '14k-gold-pendant-fpww',
     name: 'Houston Diamond District 0.5 to 10 CT Lab Grown Diamond Solitaire Pendant | 14K White Gold R…',
-    tagline: '14K gold pendant — solid gold polish $500+.',
+    tagline: '14K gold pendant — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '14K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '14K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2503,15 +2502,15 @@ export const products: Product[] = [
     id: 'ad-gold-12',
     slug: '14k-box-chain-2aaa',
     name: 'Jewelry Affairs 14k Yellow Real Gold Adjustable Box Chain Necklace, 1.15mm, 22&#34;',
-    tagline: '14K box chain — solid gold polish $500+.',
+    tagline: '14K box chain — solid gold polish.',
     description:
-      'Elevated solid-gold jewelry from Amazon (\$500+ focus). Verify karat, weight, and seller details on Amazon.',
+      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
     material: '14K gold',
     features: [
-      'Solid gold $500+',
+      'Solid gold',
       '14K gold piece',
       'Big-ticket gold polish',
       'Pairs with handbags and watches',
@@ -2524,7 +2523,7 @@ export const products: Product[] = [
     priceHint: 1016,
     asin: 'B004EU2AAA',
     searchKeywords: '14K Box chain solid gold women',
-    badge: 'Gold $500+',
+    badge: 'Gold',
     images: [
       'https://m.media-amazon.com/images/I/71-AL35GIML._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61w5KbT7-iL._AC_SL1000_.jpg',
@@ -2548,7 +2547,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1.94 oz (55 g); all skin types",
-    "Listed around $20 on the product page",
     "medicube skincare",
     "Confirm the live Amazon page before you buy"
   ],
@@ -2556,10 +2554,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1.94 oz (55 g); all skin types"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $20"
     },
     {
       "label": "Brand",
@@ -2593,7 +2587,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.07 fl oz (2 ml); available in 30 shades",
-    "Listed around $9 on the product page",
     "Revlon lips",
     "Confirm the live Amazon page before you buy"
   ],
@@ -2601,10 +2594,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.07 fl oz (2 ml); available in 30 shades"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $9"
     },
     {
       "label": "Brand",
@@ -2638,7 +2627,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "3 fl oz; fragrance-free formula for sensitive skin",
-    "Listed around $18 on the product page",
     "Vanicream skincare",
     "Confirm the live Amazon page before you buy"
   ],
@@ -2646,10 +2634,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "3 fl oz; fragrance-free formula for sensitive skin"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $18"
     },
     {
       "label": "Brand",
@@ -2683,7 +2667,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1.7 oz, fragrance-free",
-    "Listed around $24 on the product page",
     "Olay skincare",
     "Confirm the live Amazon page before you buy"
   ],
@@ -2691,10 +2674,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1.7 oz, fragrance-free"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $24"
     },
     {
       "label": "Brand",
@@ -2728,7 +2707,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1.69 fl.oz (50 ml)",
-    "Listed around $15 on the product page",
     "medicube skincare",
     "Confirm the live Amazon page before you buy"
   ],
@@ -2736,10 +2714,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1.69 fl.oz (50 ml)"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $15"
     },
     {
       "label": "Brand",
@@ -2773,7 +2747,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "80 mL / 2.70 fl oz",
-    "Listed around $32 on the product page",
     "AESTURA skincare",
     "Confirm the live Amazon page before you buy"
   ],
@@ -2781,10 +2754,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "80 mL / 2.70 fl oz"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $32"
     },
     {
       "label": "Brand",
@@ -2818,7 +2787,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shades",
-    "Listed around $8 on the product page",
     "Revlon makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -2826,10 +2794,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shad"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $8"
     },
     {
       "label": "Brand",
@@ -2863,7 +2827,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1.7 oz / 50 ml jar; scented (fragrance) formula",
-    "Listed around $21 on the product page",
     "L'Oreal Paris skincare",
     "Confirm the live Amazon page before you buy"
   ],
@@ -2871,10 +2834,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1.7 oz / 50 ml jar; scented (fragrance) formula"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $21"
     },
     {
       "label": "Brand",
@@ -2908,7 +2867,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "100 ml / 3.38 fl.oz",
-    "Listed around $17 on the product page",
     "PURITO skincare",
     "Confirm the live Amazon page before you buy"
   ],
@@ -2916,10 +2874,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "100 ml / 3.38 fl.oz"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $17"
     },
     {
       "label": "Brand",
@@ -2953,7 +2907,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "2 Oz (56 g), Unscented",
-    "Listed around $20 on the product page",
     "Terra Lotus skincare",
     "Confirm the live Amazon page before you buy"
   ],
@@ -2961,10 +2914,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "2 Oz (56 g), Unscented"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $20"
     },
     {
       "label": "Brand",
@@ -2998,7 +2947,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.15 oz; 22-shade range (Pink Wink is a cool-toned medium pink)",
-    "Listed around $6 on the product page",
     "Maybelline lips",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3006,10 +2954,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.15 oz; 22-shade range (Pink Wink is a cool-toned medium pink)"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $6"
     },
     {
       "label": "Brand",
@@ -3043,7 +2987,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "New Neutrals Shade Collection (7 shades); shade Good Mauve 140",
-    "Listed around $9 on the product page",
     "COVERGIRL lips",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3051,10 +2994,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "New Neutrals Shade Collection (7 shades); shade Good Mauve 140"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $9"
     },
     {
       "label": "Brand",
@@ -3088,7 +3027,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.12 oz; 16 shades total (8 matte, 8 satin)",
-    "Listed around $8 on the product page",
     "Maybelline lips",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3096,10 +3034,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.12 oz; 16 shades total (8 matte, 8 satin)"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $8"
     },
     {
       "label": "Brand",
@@ -3133,7 +3067,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "3 x 0.21 fl oz (0.63 fl oz total)",
-    "Listed around $8 on the product page",
     "evpct lips",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3141,10 +3074,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "3 x 0.21 fl oz (0.63 fl oz total)"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $8"
     },
     {
       "label": "Brand",
@@ -3178,7 +3107,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.24 fl oz liquid matte lipstick; full-coverage, cool deep-red shade",
-    "Listed around $13 on the product page",
     "The Lip Bar lips",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3186,10 +3114,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.24 fl oz liquid matte lipstick; full-coverage, cool deep-red shade"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $13"
     },
     {
       "label": "Brand",
@@ -3223,7 +3147,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "8.4 fl oz / 250 ml bottle; sulfate-free leave-in spray for dry, damaged hair",
-    "Listed around $9 on the product page",
     "Marc Anthony hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3231,10 +3154,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "8.4 fl oz / 250 ml bottle; sulfate-free leave-in spray for dry, damaged hair"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $9"
     },
     {
       "label": "Brand",
@@ -3268,7 +3187,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.4 fl oz, shade Black",
-    "Listed around $5 on the product page",
     "essence makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3276,10 +3194,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.4 fl oz, shade Black"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $5"
     },
     {
       "label": "Brand",
@@ -3313,7 +3227,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "16.5 fl oz each (2-pack), scent Coconut & Vanilla",
-    "Listed around $22 on the product page",
     "Native hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3321,10 +3234,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "16.5 fl oz each (2-pack), scent Coconut & Vanilla"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $22"
     },
     {
       "label": "Brand",
@@ -3358,7 +3267,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1.5 inch barrel, 5 heat settings (300-420°F), dry hair only",
-    "Listed around $50 on the product page",
     "Wavytalk tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3366,10 +3274,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1.5 inch barrel, 5 heat settings (300-420°F), dry hair only"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $50"
     },
     {
       "label": "Brand",
@@ -3403,7 +3307,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
-    "Listed around $11 on the product page",
     "TRESemmé hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3411,10 +3314,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $11"
     },
     {
       "label": "Brand",
@@ -3448,7 +3347,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "52.8 fl oz total, for dry, color-treated, straight-to-curly hair",
-    "Listed around $19 on the product page",
     "Pantene hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3456,10 +3354,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "52.8 fl oz total, for dry, color-treated, straight-to-curly hair"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $19"
     },
     {
       "label": "Brand",
@@ -3493,7 +3387,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.01 oz, shade Blonde",
-    "Listed around $4 on the product page",
     "e.l.f. makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3501,10 +3394,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.01 oz, shade Blonde"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $4"
     },
     {
       "label": "Brand",
@@ -3538,7 +3427,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "53 Fl Oz, for dry/dehydrated hair",
-    "Listed around $17 on the product page",
     "L'Oreal Paris hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3546,10 +3434,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "53 Fl Oz, for dry/dehydrated hair"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $17"
     },
     {
       "label": "Brand",
@@ -3583,7 +3467,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.28 fl. oz., Blackest Black shade",
-    "Listed around $9 on the product page",
     "L'Oréal Paris makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3591,10 +3474,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.28 fl. oz., Blackest Black shade"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $9"
     },
     {
       "label": "Brand",
@@ -3628,7 +3507,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "17 fl oz set, rosemary botanicals scent",
-    "Listed around $18 on the product page",
     "L'Oreal Paris hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3636,10 +3514,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "17 fl oz set, rosemary botanicals scent"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $18"
     },
     {
       "label": "Brand",
@@ -3673,7 +3547,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "10 oz, Fine Hair (volumizing) formula, sulfate-free",
-    "Listed around $64 on the product page",
     "OUAI hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3681,10 +3554,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "10 oz, Fine Hair (volumizing) formula, sulfate-free"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $64"
     },
     {
       "label": "Brand",
@@ -3718,7 +3587,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1 mL, 6-week starter supply",
-    "Listed around $36 on the product page",
     "Grande Cosmetics makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3726,10 +3594,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1 mL, 6-week starter supply"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $36"
     },
     {
       "label": "Brand",
@@ -3759,7 +3623,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "Blackest Black shade, 16-hour wear, waterproof satin gel finish",
-    "Listed around $2 on the product page",
     "wet n wild makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3767,10 +3630,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "Blackest Black shade, 16-hour wear, waterproof satin gel finish"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $2"
     },
     {
       "label": "Brand",
@@ -3804,7 +3663,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wr",
-    "Listed around $400 on the product page",
     "Dyson tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3812,10 +3670,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attach"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $400"
     },
     {
       "label": "Brand",
@@ -3849,7 +3703,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "2 oz, rosemary mint scent",
-    "Listed around $9 on the product page",
     "Mielle Organics hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3857,10 +3710,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "2 oz, rosemary mint scent"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $9"
     },
     {
       "label": "Brand",
@@ -3894,7 +3743,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
-    "Listed around $44 on the product page",
     "CHI tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3902,10 +3750,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1 inch ceramic floating plates, fixed heat setting with analog on/off switch, wr"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $44"
     },
     {
       "label": "Brand",
@@ -3939,7 +3783,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.5-inch plates, single 430°F heat setting",
-    "Listed around $45 on the product page",
     "BaBylissPRO tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3947,10 +3790,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.5-inch plates, single 430°F heat setting"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $45"
     },
     {
       "label": "Brand",
@@ -3984,7 +3823,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "6 fl oz, Vanilla Cashmere scent",
-    "Listed around $13 on the product page",
     "eos fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -3992,10 +3830,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "6 fl oz, Vanilla Cashmere scent"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $13"
     },
     {
       "label": "Brand",
@@ -4029,7 +3863,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
-    "Listed around $39 on the product page",
     "Sol de Janeiro fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4037,10 +3870,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $39"
     },
     {
       "label": "Brand",
@@ -4074,7 +3903,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "100 ml (3.4 fl oz), scent Honey Oud",
-    "Listed around $21 on the product page",
     "Bella Vita Luxury fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4082,10 +3910,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "100 ml (3.4 fl oz), scent Honey Oud"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $21"
     },
     {
       "label": "Brand",
@@ -4119,7 +3943,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "8 fl oz, Cherry Blossom floral scent",
-    "Listed around $5 on the product page",
     "Bodycology fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4127,10 +3950,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "8 fl oz, Cherry Blossom floral scent"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $5"
     },
     {
       "label": "Brand",
@@ -4164,7 +3983,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leathe",
-    "Listed around $39 on the product page",
     "Dossier fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4172,10 +3990,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $39"
     },
     {
       "label": "Brand",
@@ -4207,7 +4021,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer m",
-    "Listed around $17 on the product page",
     "Victoria's Secret fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4215,10 +4028,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia,"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $17"
     },
     {
       "label": "Brand",
@@ -4250,7 +4059,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "8.4 fl oz, scent Bombshell Summer",
-    "Listed around $68 on the product page",
     "Victoria's Secret fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4258,10 +4066,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "8.4 fl oz, scent Bombshell Summer"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $68"
     },
     {
       "label": "Brand",
@@ -4291,7 +4095,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1.7 oz / 50 ml, Eau de Toilette (EDT), hypoallergenic",
-    "Listed around $43 on the product page",
     "DIME Beauty fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4299,10 +4102,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1.7 oz / 50 ml, Eau de Toilette (EDT), hypoallergenic"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $43"
     },
     {
       "label": "Brand",
@@ -4336,7 +4135,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1.7 fl oz (50 ml), scent Ambery Vanilla",
-    "Listed around $23 on the product page",
     "Dossier fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4344,10 +4142,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1.7 fl oz (50 ml), scent Ambery Vanilla"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $23"
     },
     {
       "label": "Brand",
@@ -4381,7 +4175,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
-    "Listed around $42 on the product page",
     "PHLUR fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4389,10 +4182,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $42"
     },
     {
       "label": "Brand",
@@ -4426,7 +4215,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemi",
-    "Listed around $29 on the product page",
     "K18 hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4434,10 +4222,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, colo"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $29"
     },
     {
       "label": "Brand",
@@ -4467,7 +4251,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "12 fl oz, fragrance-free/unscented formula",
-    "Listed around $9 on the product page",
     "CeraVe hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4475,10 +4258,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "12 fl oz, fragrance-free/unscented formula"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $9"
     },
     {
       "label": "Brand",
@@ -4512,7 +4291,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "29.2 fl oz each (2-pack), rose hips scent",
-    "Listed around $21 on the product page",
     "Herbal Essences hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4520,10 +4298,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "29.2 fl oz each (2-pack), rose hips scent"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $21"
     },
     {
       "label": "Brand",
@@ -4557,7 +4331,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "¾-in barrel, 25 heat settings",
-    "Listed around $16 on the product page",
     "Conair tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4565,10 +4338,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "¾-in barrel, 25 heat settings"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $16"
     },
     {
       "label": "Brand",
@@ -4602,7 +4371,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
-    "Listed around $45 on the product page",
     "Salt & Stone fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4610,10 +4378,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $45"
     },
     {
       "label": "Brand",
@@ -4647,7 +4411,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "100 ml, unisex EDP",
-    "Listed around $25 on the product page",
     "Lattafa fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4655,10 +4418,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "100 ml, unisex EDP"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $25"
     },
     {
       "label": "Brand",
@@ -4692,7 +4451,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "100 ml, scent Angham Second Song (unisex oriental vanilla)",
-    "Listed around $41 on the product page",
     "Lattafa fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4700,10 +4458,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "100 ml, scent Angham Second Song (unisex oriental vanilla)"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $41"
     },
     {
       "label": "Brand",
@@ -4737,7 +4491,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong ",
-    "Listed around $15 on the product page",
     "Lattafa fragrance",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4745,10 +4498,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla)"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $15"
     },
     {
       "label": "Brand",
@@ -4779,7 +4528,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.2 fl oz, shade 110, up to 12HR wear natural finish",
-    "Listed around $10 on the product page",
     "Maybelline makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4787,10 +4535,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.2 fl oz, shade 110, up to 12HR wear natural finish"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $10"
     },
     {
       "label": "Brand",
@@ -4824,7 +4568,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
-    "Listed around $9 on the product page",
     "Maybelline makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4832,10 +4575,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin, wrong fo"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $9"
     },
     {
       "label": "Brand",
@@ -4869,7 +4608,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.811 fl oz, translucent gel finish",
-    "Listed around $11 on the product page",
     "e.l.f. makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4877,10 +4615,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.811 fl oz, translucent gel finish"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $11"
     },
     {
       "label": "Brand",
@@ -4914,7 +4648,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "3 ceramic clip barrels, 9 adjustable heat settings",
-    "Listed around $350 on the product page",
     "T3 tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4922,10 +4655,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "3 ceramic clip barrels, 9 adjustable heat settings"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $350"
     },
     {
       "label": "Brand",
@@ -4959,7 +4688,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1\" barrel, 9 heat settings, 2 timer settings, auto-rotating ceramic barrel",
-    "Listed around $168 on the product page",
     "T3 tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -4967,10 +4695,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1\" barrel, 9 heat settings, 2 timer settings, auto-rotating ceramic barrel"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $168"
     },
     {
       "label": "Brand",
@@ -5004,7 +4728,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
-    "Listed around $54 on the product page",
     "Hot Tools tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5012,10 +4735,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $54"
     },
     {
       "label": "Brand",
@@ -5046,7 +4765,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1/2\" barrel, tight curls; wrong for those who want loose waves",
-    "Listed around $56 on the product page",
     "Hot Tools tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5054,10 +4772,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1/2\" barrel, tight curls; wrong for those who want loose waves"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $56"
     },
     {
       "label": "Brand",
@@ -5087,7 +4801,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "3/4 inch barrel, 450 °F max heat, ideal for defined curls",
-    "Listed around $56 on the product page",
     "Hot Tools tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5095,10 +4808,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "3/4 inch barrel, 450 °F max heat, ideal for defined curls"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $56"
     },
     {
       "label": "Brand",
@@ -5128,7 +4837,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "1 inch plates, locked at 365°F with no dial",
-    "Listed around $223 on the product page",
     "ghd tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5136,10 +4844,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "1 inch plates, locked at 365°F with no dial"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $223"
     },
     {
       "label": "Brand",
@@ -5173,7 +4877,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F",
-    "Listed around $199 on the product page",
     "Bio Ionic tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5181,10 +4884,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F, wrong fo"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $199"
     },
     {
       "label": "Brand",
@@ -5218,7 +4917,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
-    "Listed around $26 on the product page",
     "iMissiu tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5226,10 +4924,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $26"
     },
     {
       "label": "Brand",
@@ -5263,7 +4957,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "4 Piece Set, 410°F max heat, cordless up to 30 minutes",
-    "Listed around $540 on the product page",
     "Dyson tools",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5271,10 +4964,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "4 Piece Set, 410°F max heat, cordless up to 30 minutes"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $540"
     },
     {
       "label": "Brand",
@@ -5308,7 +4997,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
-    "Listed around $46 on the product page",
     "EltaMD sun spf",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5316,10 +5004,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $46"
     },
     {
       "label": "Brand",
@@ -5353,7 +5037,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "5 fl oz, SPF 50, 100% mineral actives (zinc oxide/titanium dioxide), fragrance-free, wro",
-    "Listed around $13 on the product page",
     "Blue Lizard sun spf",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5361,10 +5044,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "5 fl oz, SPF 50, 100% mineral actives (zinc oxide/titanium dioxide), fragrance-f"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $13"
     },
     {
       "label": "Brand",
@@ -5393,7 +5072,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "3 fl. oz, SPF 70, dry-touch matte finish, water-resistant up to 80 minutes",
-    "Listed around $10 on the product page",
     "Neutrogena sun spf",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5401,10 +5079,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "3 fl. oz, SPF 70, dry-touch matte finish, water-resistant up to 80 minutes"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $10"
     },
     {
       "label": "Brand",
@@ -5438,7 +5112,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
-    "Listed around $5 on the product page",
     "OGX hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5446,10 +5119,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "13 fl oz, Moroccan Oil scent, sulfate-free surfactants"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $5"
     },
     {
       "label": "Brand",
@@ -5483,7 +5152,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "13.5 fl oz, KRT Keratin Resistance Therapy, for damaged hair",
-    "Listed around $17 on the product page",
     "Nexxus hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5491,10 +5159,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "13.5 fl oz, KRT Keratin Resistance Therapy, for damaged hair"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $17"
     },
     {
       "label": "Brand",
@@ -5528,7 +5192,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "16.9 oz x 2, rosemary mint scent",
-    "Listed around $25 on the product page",
     "Luseta hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5536,10 +5199,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "16.9 oz x 2, rosemary mint scent"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $25"
     },
     {
       "label": "Brand",
@@ -5573,7 +5232,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "355 ml, scent Coconut/Monoi",
-    "Listed around $11 on the product page",
     "HASK hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5581,10 +5239,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "355 ml, scent Coconut/Monoi"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $11"
     },
     {
       "label": "Brand",
@@ -5618,7 +5272,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "6.5 oz total (2 bars), rice water scent",
-    "Listed around $28 on the product page",
     "Kitsch hair",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5626,10 +5279,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "6.5 oz total (2 bars), rice water scent"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $28"
     },
     {
       "label": "Brand",
@@ -5663,7 +5312,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "2 ml tube on this listing, not the 1 ml starter",
-    "Listed around $36 on the product page",
     "Grande Cosmetics makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5671,10 +5319,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "2 ml tube on this listing, not the 1 ml starter"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $36"
     },
     {
       "label": "Brand",
@@ -5704,7 +5348,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "Champagne Shimmer shade, shimmer finish",
-    "Listed around $20 on the product page",
     "Julep makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5712,10 +5355,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "Champagne Shimmer shade, shimmer finish"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $20"
     },
     {
       "label": "Brand",
@@ -5749,7 +5388,6 @@ export const products: Product[] = [
   "material": "Formula",
   "features": [
     "0.38 oz, shade Brynn (Rich Black)",
-    "Listed around $26 on the product page",
     "Thrive Causemetics makeup",
     "Confirm the live Amazon page before you buy"
   ],
@@ -5757,10 +5395,6 @@ export const products: Product[] = [
     {
       "label": "Details",
       "value": "0.38 oz, shade Brynn (Rich Black)"
-    },
-    {
-      "label": "Price seen",
-      "value": "about $26"
     },
     {
       "label": "Brand",
