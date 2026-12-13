@@ -3816,7 +3816,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "rado-automatic-watch-z2m1",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "The Rado Centrix on this card is a women's 30mm automatic with a silver-white dial and a date, and the title breaks off at White and. It is not a quartz Centrix, and it is not the open-heart diamond Centrix sold in other diameters.",
+      "verdict": "This women’s Rado Centrix pairs a 30 mm case with an automatic movement, silver-white dial and date window. Check the reference number carefully when comparing quartz or open-heart versions.",
       "love": [
         "Automatic Centrix rather than a battery model",
         "30mm case with a date",
@@ -3836,7 +3836,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "skipIf": [
         "You wanted a quartz Centrix you can leave unworn",
         "You are shopping the open-heart diamond Centrix",
-        "The full listing never finishes the White and phrase"
+        "The seller cannot confirm the bracelet material"
       ]
     },
     "blog": {
@@ -3848,7 +3848,7 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "This Centrix is the women's automatic: 30mm, silver-white dial, date. The movement winds as you wear it. Leave the watch in a box and the hands eventually stop, which is correct behavior, not a defect. Quartz Centrix models sit in the same family and look similar at a glance, especially in silver dials. They take a battery and they do not care if you skip a week. If the listing does not show a rotor through a caseback or say automatic in the specifications that match this title, do not assume the card's movement. The date is part of the identity too. A no-date Centrix with a cleaner dial is attractive and wrong for this card. Match silver-white, the date window, 30mm, and automatic together."
         },
         {
-          "heading": "What White and is hiding",
+          "heading": "How to identify the bracelet",
           "body": "Match the reference number on the 30 mm Centrix with its papers to confirm the case and bracelet materials."
         },
         {
@@ -3857,7 +3857,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Living with a small automatic",
-          "body": "Match the reference number on the 30 mm Centrix with its papers to confirm the case and bracelet materials."
+          "body": "Compare the 30 mm case with a watch you wear often. Ask for a wrist photo so you can judge how easily you can read the date. If you rotate watches and leave this one unworn for several days, allow time to reset it."
         }
       ]
     },
@@ -3880,7 +3880,7 @@ export const productEnrichments: ProductEnrichment[] = [
       }
     ],
     "setupTips": [
-      "Get the uncut title after White and, plus the reference number.",
+      "Ask for a photo of the reference number on the watch papers.",
       "Confirm automatic, 30mm, silver-white dial, and a date.",
       "Do not transfer specs from an open-heart Centrix.",
       "Wear it often, and size the bracelet only once the material is known."
@@ -4555,8 +4555,8 @@ export const productEnrichments: ProductEnrichment[] = [
       "dek": "Ask for the width in millimeters and length in inches for the exact Cuban chain you select. Wider links sit differently at a shirt collar.",
       "sections": [
         {
-          "heading": "The chain that says solid",
-          "body": "Ask for the width in millimeters and length in inches for the exact Cuban chain you select. Wider links sit differently at a shirt collar."
+          "heading": "What the listing says about the gold",
+          "body": "Nuragold describes this Miami Cuban chain as solid 18k yellow gold. Ask for the gram weight of your selected length and width before comparing prices. A seller may show several sizes under the same photograph."
         },
         {
           "heading": "Width is the whole purchase",
@@ -5939,26 +5939,26 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "A $20 snapshot on a small tin",
-          "body": "Twenty dollars is the price hint. About $20 is a recent look at Terra Lotus Organic Grass-Fed Beef Tallow Balm with Raw, and the cart can show another number. The balm is still 2 oz if the price slides."
+          "body": "Twenty dollars is the price hint. About $20 is a recent look at Terra Lotus Organic Grass-Fed Beef Tallow Balm, and the cart can show another number. The balm is still 2 oz if the price slides."
         }
       ]
     },
     "faq": [
       {
         "q": "Is the Terra Lotus tallow balm scented?",
-        "a": "Check the full ingredient panel on the jar before choosing this tallow blend, especially if you avoid added fragrance."
+        "a": "The 2 oz jar is labeled unscented. The base ingredients may still have a natural odor."
       },
       {
         "q": "What is the size?",
         "a": "2 Oz (56 g)."
       },
       {
-        "q": "What is the 'Raw' in the name?",
-        "a": "Check the full ingredient panel on the jar before choosing this tallow blend, especially if you avoid added fragrance."
+        "q": "Is this balm plant-based?",
+        "a": "No. The balm contains beef tallow, an animal fat."
       },
       {
-        "q": "Is $20 the price forever?",
-        "a": "No. About $20 is a recent look at Terra Lotus Organic Grass-Fed Beef Tallow Balm with Raw, and the cart can show another number."
+        "q": "How do I compare this jar with a larger balm?",
+        "a": "Divide the current price by two to get the price per ounce, then compare the same unit across jars."
       }
     ],
     "setupTips": [
@@ -8151,7 +8151,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "k18-k18-leave-in-molecular-repair-hair-mask",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "K18 Leave-In Molecular Repair Hair Mask is 1.7 fl oz (50 ml), described as a 4-minute leave-in peptide treatment for bleach and color, with the line continuing into chemical work. Twenty-nine dollars is a snapshot Amazon can change, not a promise of repaired hair.",
+      "verdict": "K18 Leave-In Molecular Repair Hair Mask is a four-minute peptide treatment for color-treated or bleached hair. This bottle holds 1.7 fl oz (50 mL). Choose it if you want a step that stays in your hair after washing.",
       "love": [
         "Four minutes and leave-in are the use facts, on a 50 ml bottle",
         "Peptide treatment is what the listing calls it, aimed at bleach and color"
@@ -8178,8 +8178,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Allow four minutes for the K18 leave-in step before styling. A rinse-out mask suits a different routine."
         },
         {
-          "heading": "Repair is the marketing verb",
-          "body": "Allow four minutes for the K18 leave-in step before styling. A rinse-out mask suits a different routine."
+          "heading": "What to look for after styling",
+          "body": "To judge whether the mask earns a place in your routine, keep your other styling products the same. Notice how easily your ends comb through and how they feel once dry. The product name alone cannot tell you how your hair will respond."
         },
         {
           "heading": "Twenty-nine dollars, a snapshot",
@@ -8650,8 +8650,8 @@ export const productEnrichments: ProductEnrichment[] = [
       "dek": "About $15. 250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo",
       "sections": [
         {
-          "heading": "Two hundred fifty milliliters, and the notes change",
-          "body": "Compare the citrus opening with the sweeter finish on skin before committing to a full bottle."
+          "heading": "Check the size and scent together",
+          "body": "Look for the 250 mL (8.45 fl oz) bottle and compare its scent description with the sample you liked. This version lists coffee, whiskey, sandalwood and spiced vanilla. A similar bottle name alone is a poor guide to a repeat purchase."
         },
         {
           "heading": "From citrus to sweet",
@@ -9743,7 +9743,7 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "OGX Renewing + Argan Oil of Morocco Shampoo is 13 fl oz. The scent is Moroccan Oil. The surfactants are described as sulfate-free. This listing is a shampoo, not a paired conditioner. Renewing and Argan Oil of Morocco are the name. Sulfate-free refers to the surfactants, which is as specific as the formula note gets."
         },
         {
-          "heading": "The argan warning is clipped",
+          "heading": "When to choose a different scent",
           "body": "If you avoid argan oil or prefer unscented hair care, choose a different formula."
         },
         {

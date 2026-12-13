@@ -840,7 +840,7 @@ export const giftGuides: GiftGuide[] = [
     primaryQuery: 'valentines fragrance',
     recipientIds: ["girlfriend", "wife"],
     occasionIds: ['valentines'],
-    budgetBands: ["150-400", "50-150"],
+    budgetBands: ['50-150'],
     publishedAt: '2026-12-13',
     updatedAt: '2026-12-13',
     readMinutes: 2,
@@ -849,7 +849,7 @@ export const giftGuides: GiftGuide[] = [
       {
         productSlug: 'chanel-chance-eau-tendre',
         rank: 1,
-        priceBand: '150-400',
+        priceBand: '50-150',
         giftWhy: 'Choose Chance Eau Tendre eau de toilette for someone who wears soft fruity florals to lunch and keeps a light scent in her bag. Match the words on the box carefully. A photograph of a round pink bottle alone leaves several possibilities open.',
       },
       {
@@ -985,7 +985,7 @@ export const giftGuides: GiftGuide[] = [
     primaryQuery: 'hair oil gifts',
     recipientIds: ["mom", "wife"],
     occasionIds: ['mothers-day'],
-    budgetBands: ["50-150", "under-50"],
+    budgetBands: ['under-50'],
     publishedAt: '2026-12-13',
     updatedAt: '2026-12-13',
     readMinutes: 2,
@@ -994,7 +994,7 @@ export const giftGuides: GiftGuide[] = [
       {
         productSlug: 'gisou-honey-infused-hair-oil',
         rank: 1,
-        priceBand: '50-150',
+        priceBand: 'under-50',
         giftWhy: 'Gisou suits a person who enjoys the fragrance of her hair products long after styling. The honey scent is part of this gift. Wrap it with a wide-tooth comb if she likes a slow morning routine, and choose a lighter scent if she usually wears a distinctive perfume.',
       },
       {
