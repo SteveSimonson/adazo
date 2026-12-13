@@ -1331,7 +1331,7 @@ export const products: Product[] = [
     name: "Houston Diamond District 14K Lab Diamond Bracelet",
     tagline: "A white gold setting for a line of lab-grown diamonds.",
     description:
-      "This white gold tennis bracelet spans 2 to 50 carats across variants. Confirm the total weight and wrist length of the strand you select.",
+      "Compare the total diamond weight and bracelet length together. The same carat weight can look different on a longer strand.",
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Houston Diamond',
@@ -3776,7 +3776,7 @@ export const products: Product[] = [
   "slug": "babylisspro-babylisspro-nano-titanium-mini-flat-iron-hair",
   "name": "BaBylissPRO Nano Titanium Mini Flat Iron",
   "tagline": "0.5-inch plates, single 430°F heat setting",
-  "description": "Half-inch plates let you work on small sections around a fringe. The Nano Titanium Mini runs at a single temperature of 430°F.",
+  "description": "Half-inch plates let you work on small sections around a fringe. The BaBylissPRO Nano Titanium Mini reaches up to 430°F.",
   "category": "tools",
   "collection": "Tools",
   "brand": "BaBylissPRO",
@@ -3976,7 +3976,7 @@ export const products: Product[] = [
   "slug": "dossier-dossier-ambery-saffron-inspired-by-baccarat-rouge",
   "name": "Dossier Ambery Saffron, 50 mL",
   "tagline": "50 mL amber fragrance with saffron and woody notes.",
-  "description": "Saffron, amber wood and leather shape this unisex Dossier scent. Sample it if you like a leather accent in a warm, woody fragrance.",
+  "description": "Dossier pairs saffron with cedarwood and amber in this warm fragrance. Try a sample first if you usually reach for airy florals.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Dossier",
@@ -4482,9 +4482,9 @@ export const products: Product[] = [
 {
   "id": "ad-150",
   "slug": "lattafa-lattafa-angham-citrus-spicy-gourmand-musky-perfume",
-  "name": "Lattafa Angham Fragrance, 250 mL",
+  "name": "Lattafa Angham Perfume Mist, 250 mL",
   "tagline": "Check the bottle size and fragrance format before ordering.",
-  "description": "This 250 mL edition pairs spiced vanilla with sandalwood, coffee and whiskey notes. Check the size when comparing Angham fragrances.",
+  "description": "Choose the 250 mL Angham perfume mist for a sweet blend of praline and vanilla. Check the label to distinguish it from the 100 mL eau de parfum.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Lattafa",
@@ -4497,7 +4497,7 @@ export const products: Product[] = [
   "specs": [
     {
       "label": "Details",
-      "value": "Check the bottle size and fragrance format before ordering."
+      "value": "250 mL perfume mist"
     },
     {
       "label": "Brand",
@@ -4506,7 +4506,7 @@ export const products: Product[] = [
   ],
   "priceHint": 15,
   "asin": "B0FHBRTBFK",
-  "searchKeywords": "Lattafa Lattafa Angham – Citrus, Spicy, Gourmand, Musky –",
+  "searchKeywords": "Lattafa Angham Perfume Mist 250 mL",
   "badge": "New",
   "images": [
     "https://m.media-amazon.com/images/I/61MP+H2Y0BL._AC_SL1500_.jpg",
@@ -4601,7 +4601,7 @@ export const products: Product[] = [
   "slug": "e-l-f-e-l-f-power-grip",
   "name": "e.l.f. Power Grip Primer, Translucent Gel",
   "tagline": "0.811 fl oz, translucent gel finish",
-  "description": "Power Grip gives makeup grip under foundation while leaving your shade unchanged. This translucent e.l.f. gel comes in a 0.811 fl oz size.",
+  "description": "The translucent e.l.f. primer feels tacky as it sets. Try a thin layer if you want foundation to stay in place without adding another tint.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "e.l.f.",

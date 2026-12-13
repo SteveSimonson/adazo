@@ -7172,7 +7172,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Sixteen hundred watts, four heats, one nozzle",
-      "dek": "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wron",
+      "dek": "The 1600 W dryer has four heat settings and a styling concentrator.",
       "sections": [
         {
           "heading": "Sixteen hundred watts, four heats, one nozzle",
@@ -7184,7 +7184,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Check the selected version",
-          "body": "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wron. Match these details to the selected listing before ordering."
+          "body": "The 1600 W dryer has four heat settings and a styling concentrator. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7208,7 +7208,7 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You need more than one styling attachment in the box",
-      "Check the live page still matches this limit: 1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wron"
+      "Check the label before ordering. The 1600 W dryer has four heat settings and a styling concentrator."
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7688,39 +7688,39 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "dossier-dossier-ambery-saffron-inspired-by-baccarat-rouge",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Dossier Ambery Saffron, named as inspired by Baccarat Rouge, is 1.7 fl oz (50 ml) of a unisex amber-woody scent with saffron, amber wood, and leather.",
+      "verdict": "Dossier Ambery Saffron opens with warm spice over cedarwood and amber. The 50 mL bottle suits someone who enjoys a woody fragrance with a bold opening.",
       "love": [
-        "The notes that are finished are saffron, amber wood, and leather",
-        "Unisex amber-woody is the structure, in a 50 ml bottle"
+        "Saffron gives the opening a spicy edge",
+        "Cedarwood brings a dry contrast to the warmth of amber"
       ],
       "caveats": [
-        "Inspired-by is a naming position, not a sameness test",
+        "Sharing an inspiration with another perfume does not guarantee the same finish.",
         "Try a sample first if you usually wear airy florals."
       ],
       "bestFor": [
-        "Someone who wants a unisex amber-woody 50 ml with saffron and leather",
+        "Anyone who enjoys a mix of warm spice and dry woods",
         "Shoppers who like the Ambery Saffron name on its own terms"
       ],
       "skipIf": [
-        "You dislike saffron, amber wood, or leather",
-        "You need a proven match to another bottle the listing does not demonstrate"
+        "You prefer cool citrus or soft, powdery scents",
+        "You want an exact replacement for a different perfume"
       ]
     },
     "blog": {
-      "title": "Saffron, amber wood, leather",
-      "dek": "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather,",
+      "title": "How Ambery Saffron settles on skin",
+      "dek": "Ambery Saffron comes in a 50 mL bottle.",
       "sections": [
         {
-          "heading": "Saffron, amber wood, leather",
-          "body": "Dossier Ambery Saffron is 1.7 fl oz, or 50 ml. The scent is called unisex and amber-woody, with saffron, amber wood, and leather written out. The list ends on a comma, so those three are the notes you can use. Do not add a fourth."
+          "heading": "Start with the spice",
+          "body": "Saffron is the first thing Dossier calls out. If you like the warmth but find the opening intense, give the cedarwood and amber a little time to come through before deciding."
         },
         {
-          "heading": "Inspired by is not a duplicate",
-          "body": "The name says Inspired by Baccarat Rouge. That is a positioning line. These facts do not show a similarity score, a side-by-side, or a shared formula. Buy Ambery Saffron for the amber-woody notes that are printed, in a 50 ml bottle, or skip it."
+          "heading": "Compare the finish",
+          "body": "Dossier cites Baccarat Rouge 540 as its inspiration. Wear the two on separate days and compare the scent at the end of the afternoon. A similar first impression can fade in different directions."
         },
         {
           "heading": "Check the selected version",
-          "body": "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather,. Match these details to the selected listing before ordering."
+          "body": "Ambery Saffron comes in a 50 mL bottle. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7731,7 +7731,7 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "Which notes are actually listed?",
-        "a": "Saffron, amber wood, and leather, in a unisex amber-woody scent."
+        "a": "Dossier highlights saffron, cedarwood and amber in its description of the scent."
       },
       {
         "q": "Does inspired-by mean it is the same as Baccarat Rouge?",
@@ -7743,11 +7743,11 @@ export const productEnrichments: ProductEnrichment[] = [
       }
     ],
     "setupTips": [
-      "You dislike saffron, amber wood, or leather",
-      "Check the live page still matches this limit: 1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather,"
+      "Try a sample on a day when you can skip other scented products.",
+      "Check the label before ordering. Ambery Saffron comes in a 50 mL bottle."
     ],
     "researchNotes": [
-      "Product listing and package details"
+      "https://dossier.co/collections/all/products/ambery-saffron"
     ]
   },
   {
@@ -7775,7 +7775,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Melon, red plum, freesia",
-      "dek": "8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer mus",
+      "dek": "Pure Seduction is an 8.4 fl oz fruity floral mist.",
       "sections": [
         {
           "heading": "Melon, red plum, freesia",
@@ -7787,7 +7787,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Check the selected version",
-          "body": "8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer mus. Match these details to the selected listing before ordering."
+          "body": "Pure Seduction is an 8.4 fl oz fruity floral mist. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7811,7 +7811,7 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike fruity florals",
-      "Check the live page still matches this limit: 8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer mus"
+      "Check the label before ordering. Pure Seduction is an 8.4 fl oz fruity floral mist."
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8109,7 +8109,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Fifty milliliters, four minutes, leave it in",
-      "dek": "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemica",
+      "dek": "The 50 mL K18 leave-in mask has a four-minute wait time.",
       "sections": [
         {
           "heading": "Fifty milliliters, four minutes, leave it in",
@@ -8121,7 +8121,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Check the selected version",
-          "body": "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemica. Match these details to the selected listing before ordering."
+          "body": "The 50 mL K18 leave-in mask has a four-minute wait time. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8145,7 +8145,7 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You wanted a traditional rinse-out mask in a big jar",
-      "Check the live page still matches this limit: 1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemica"
+      "Check the label before ordering. The 50 mL K18 leave-in mask has a four-minute wait time."
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8439,7 +8439,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "skipIf": [
         "You dislike sweet praline and cacao gourmand scents",
-        "You wanted the citrus, coffee, and whiskey telling of Angham instead"
+        "You prefer the 250 mL Angham perfume mist"
       ]
     },
     "blog": {
@@ -8558,39 +8558,39 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "lattafa-lattafa-angham-citrus-spicy-gourmand-musky-perfume",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "This Lattafa Angham is the 250 ml / 8.45 fl oz bottle named citrus, spicy, gourmand, and musky, with sandalwood, coffee and whiskey, and spiced vanilla.",
+      "verdict": "Lattafa Angham Perfume Mist comes in a 250 mL bottle. Praline and cacao give the floral heart a sweet edge, with vanilla and amber in the base. Check the format if you usually wear the 100 mL eau de parfum.",
       "love": [
-        "8.45 fl oz is a large bottle, with coffee, whiskey, sandalwood, and spiced vanilla named",
-        "Citrus, spicy, gourmand, and musky are all in the product name"
+        "Lavender and jasmine alongside the sweeter praline notes",
+        "A generous bottle for someone who already loves the scent"
       ],
       "caveats": [
-        "Compare the citrus opening with the sweeter finish on skin before committing to a full bottle.",
-        "A big gourmand with whiskey and coffee is not a fresh office mist"
+        "A large bottle takes up space in a small bag",
+        "The mist and the eau de parfum can wear differently on skin"
       ],
       "bestFor": [
-        "Someone who wants a lot of Angham and likes coffee, whiskey, and spiced vanilla",
-        "Shoppers who want sandalwood in a citrus-spicy-gourmand-musky blend"
+        "Fans of sweet florals with a warm vanilla finish",
+        "Someone who likes to keep a fragrance mist on the dresser"
       ],
       "skipIf": [
-        "You dislike boozy vanilla or coffee notes",
-        "You only wanted a 100 ml and will not store 250 ml"
+        "You are replacing a bottle of Angham eau de parfum",
+        "You prefer a dry, unsweetened floral"
       ]
     },
     "blog": {
-      "title": "Two hundred fifty milliliters, and the notes change",
-      "dek": "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo",
+      "title": "Which Angham bottle belongs on your dresser?",
+      "dek": "Look at the words beneath the name before comparing bottle sizes.",
       "sections": [
         {
-          "heading": "Check the size and scent together",
-          "body": "Look for the 250 mL (8.45 fl oz) bottle and compare its scent description with the sample you liked. This version lists coffee, whiskey, sandalwood and spiced vanilla. A similar bottle name alone is a poor guide to a repeat purchase."
+          "heading": "Read the format first",
+          "body": "The 250 mL Angham bottle is a perfume mist. If you are replacing a favorite, look for the words Perfume Mist on the old label. A 100 mL bottle marked Eau de Parfum is a different purchase."
         },
         {
-          "heading": "From citrus to sweet",
-          "body": "Compare the citrus opening with the sweeter finish on skin before committing to a full bottle."
+          "heading": "A floral heart with a sweet edge",
+          "body": "Lattafa pairs lavender and jasmine with praline and cacao. Imagine a floral scent with the warmth of dessert. If you like a little sweetness but worry about vanilla, try a sample and wait for the base notes to settle."
         },
         {
-          "heading": "Check the selected version",
-          "body": "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo. Match these details to the selected listing before ordering."
+          "heading": "Compare a single wear",
+          "body": "Try the mist on a day when you can leave other scented products aside. Check how it smells later in the afternoon before choosing a full bottle. A larger volume tells you how much is inside, not how long the scent will last."
         }
       ]
     },
@@ -8600,12 +8600,12 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "250 ml / 8.45 fl oz."
       },
       {
-        "q": "What should I check before buying?",
-        "a": "Sandalwood, coffee and whiskey, and spiced vanilla."
+        "q": "How does Angham mist differ from the 100 mL Angham?",
+        "a": "The 250 mL spray is a perfume mist. The 100 mL eau de parfum is a separate format. Match the wording on your original bottle when ordering a replacement."
       },
       {
-        "q": "What else does the name call the scent?",
-        "a": "Citrus, spicy, gourmand, and musky."
+        "q": "Which sweet notes are in Angham Perfume Mist?",
+        "a": "Lattafa lists praline and cacao alongside lavender and jasmine, with vanilla, amber and musk in the base."
       },
       {
         "q": "Where can I check the current price?",
@@ -8613,11 +8613,12 @@ export const productEnrichments: ProductEnrichment[] = [
       }
     ],
     "setupTips": [
-      "You dislike boozy vanilla or coffee notes",
-      "Check the live page still matches this limit: 250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo"
+      "Compare the format printed on the bottle with your sample.",
+      "Try the mist on its own before layering it with a scented lotion."
     ],
     "researchNotes": [
-      "Product listing and package details"
+      "https://www.lattafa-usa.com/products/angham-perfume-mist",
+      "https://lattafa.com/product/angham-perfume-mist/"
     ]
   },
   {
