@@ -13,7 +13,7 @@ Use Google Search Console Web (text) over 28 complete days. Keep Google generati
    - /compare
    - /answers
 3. Test the published Laneige page in Google Rich Results Test. Verify the visible verdict, positives, caveats and organization match the review markup. Check eligibility separately from indexing. Validate the product issue in Search Console after Google confirms the correction. Never substitute a price hint for an offer.
-4. Check required workflow secrets before relying on scheduled pricing or deployment. Confirm the refresh and deployment steps actually execute.
+4. The Cloudflare Worker checks US offers at minute 17 every two hours UTC. Set Worker secrets `AMAZON_CREATORS_CREDENTIAL_ID` and `AMAZON_CREATORS_CREDENTIAL_SECRET` for Creators API 3.1. Confirm the existing US partner tag or override via `AMAZON_CREATORS_PARTNER_TAG`. Verify requested, availableRecords and priced counts in the scheduled event logs and check `/api/offer/laneige-lip-sleeping-mask`. Null means no current offer. The storefront links directly to Amazon when data is missing or four hours old. Removing either secret pauses the job and hides offers. The manual GitHub library sync is independent.
 5. Compare 28-day click totals to Amazon Associates reports by tracking ID. Outbound events are directional and can include repeats. They cannot prove a sale. Review the new pages before expanding content.
 
 ## Cloudflare Analytics Engine SQL

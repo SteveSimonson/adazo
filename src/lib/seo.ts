@@ -229,7 +229,6 @@ export function productJsonLd(opts: {
       priceCurrency: 'USD',
       price: opts.price.toFixed(2),
       availability: availabilityUrl,
-      seller: { '@type': 'Organization', name: 'Amazon' },
     }
   }
 

@@ -28,6 +28,8 @@
     }
   ],
   "analytics_engine_datasets": [{ "binding": "EVENTS", "dataset": "adazo_events" }],
+  "kv_namespaces": [{ "binding": "OFFERS", "id": "931f8a873d1c4307b0656df058281db8" }],
+  "triggers": { "crons": ["17 */2 * * *"] },
   "observability": {
     "enabled": true
   }

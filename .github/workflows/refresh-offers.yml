@@ -1,4 +1,4 @@
-# Refresh Amazon offer availability, build, and deploy every 12 hours.
+# Manual legacy library sync only. Cloudflare handles scheduled US offer refresh.
 # `npm run deploy` is `npm run build && wrangler deploy`.
 # If any required secret is missing, the job logs a skip line and does not
 # refresh, sync, build, or deploy.
@@ -16,8 +16,6 @@
 name: Refresh offers
 
 on:
-  schedule:
-    - cron: "0 */12 * * *"
   workflow_dispatch:
 
 concurrency:

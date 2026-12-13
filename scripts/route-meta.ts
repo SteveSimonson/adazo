@@ -119,7 +119,8 @@ export function buildRouteMeta(): RouteMetaFile {
   for (const p of products) {
     if (p.slug.startsWith('fill-')) continue
     routes[`/product/${p.slug}`] = finalizeRouteMeta(
-      productSeo(p, getProductEnrichment(p.slug)),
+      // Never bake transient Amazon pricing into static SEO assets.
+      productSeo({ ...p, price: undefined, availability: undefined, checkedAt: undefined }, getProductEnrichment(p.slug)),
     )
   }
 

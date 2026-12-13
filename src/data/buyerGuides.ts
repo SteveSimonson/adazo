@@ -39,7 +39,7 @@ export const buyerGuides: BuyerGuide[] = [
         rank: 1,
         badge: 'Face serum',
         pickWhy:
-          'This is the face retinol. Encapsulated retinol, ceramides, fragrance-free, about $19. CeraVe does not print a simple percent on the bottle, so do not hunt the front label for 0.3%. Two nights a week, a pea for the whole face, moisturizer as the buffer. It is not an eye cream.',
+          'This is the face retinol. Encapsulated retinol, ceramides, fragrance-free. CeraVe does not print a simple percent on the bottle, so do not hunt the front label for 0.3%. Two nights a week, a pea for the whole face, moisturizer as the buffer. It is not an eye cream.',
       },
       {
         productSlug: 'the-inkey-list-retinol-eye-cream',
@@ -342,14 +342,14 @@ export const buyerGuides: BuyerGuide[] = [
         rank: 1,
         badge: 'Fewer drops',
         pickWhy:
-          'Choose this when a scented honey oil made the roots look wet. Olaplex sells No.7 as two or three drops, about $30. Still mids and ends, not the scalp. It is a leave-in oil, not the No.3 rinse-out treatment.',
+          'Choose this when a scented honey oil made the roots look wet. Olaplex sells No.7 as two or three drops. Still mids and ends, not the scalp. It is a leave-in oil, not the No.3 rinse-out treatment.',
       },
       {
         productSlug: 'gisou-honey-infused-hair-oil',
         rank: 2,
         badge: 'Scent and shine',
         pickWhy:
-          'Choose this when you want the honey scent and you already know one drop stays on the ends. About $36. If the part looks wet by noon, you wanted No.7, or you used too much of this.',
+          'Choose this when you want the honey scent and you already know one drop stays on the ends. If the part looks wet by noon, you wanted No.7, or you used too much of this.',
       },
     ],
     pairWith: [
@@ -415,14 +415,14 @@ export const buyerGuides: BuyerGuide[] = [
         rank: 1,
         badge: 'Unscented tub',
         pickWhy:
-          'Choose this when fragrance is the reason lotion sits unused, or when legs need a lot of cream. Fragrance-free, about $19 for 19 ounces. Apply on damp skin. It is a tub, not a pretty gift bottle.',
+          'Choose this when fragrance is the reason lotion sits unused, or when legs need a lot of cream. Fragrance-free, 19 ounces. Apply on damp skin. It is a tub, not a pretty gift bottle.',
       },
       {
         productSlug: 'eos-shea-better-body-lotion',
         rank: 2,
         badge: 'Scented shea',
         pickWhy:
-          'Choose this when a light shea scent is a pleasure and you want a lotion, not a thick tub. About $11. If you react to fragrance, go back to the CeraVe cream.',
+          'Choose this when a light shea scent is a pleasure and you want a lotion, not a thick tub. If you react to fragrance, go back to the CeraVe cream.',
       },
     ],
     pairWith: [
@@ -488,7 +488,7 @@ export const buyerGuides: BuyerGuide[] = [
         rank: 1,
         badge: 'Day balm',
         pickWhy:
-          'Choose this when the complaint is a heavy night jar. Pink Sugar is a sheer pink day balm, about $24. Use a thin layer. It is not a neutral, so skip it if any pink is too much color.',
+          'Choose this when the complaint is a heavy night jar. Pink Sugar is a sheer pink day balm. Use a thin layer. It is not a neutral, so skip it if any pink is too much color.',
       },
       {
         productSlug: 'laneige-lip-sleeping-mask',
@@ -649,7 +649,7 @@ export const buyerGuides: BuyerGuide[] = [
         rank: 5,
         badge: 'The comparison',
         pickWhy:
-          'Not a prestige cream. The control. If this repair cream already makes the face comfortable, a $300 jar is optional pleasure, not an upgrade you owe your skin.',
+          'Not a prestige cream. The control. If this repair cream already makes the face comfortable, a luxury jar is optional pleasure, not an upgrade you owe your skin.',
       },
     ],
     sections: [

@@ -407,8 +407,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "A treatment before shampoo, then a rinse",
         "The bond-care step people mean by No.3",
-        "Separate from the No.7 oil",
-        "About $30"
+        "Separate from the No.7 oil"
       ],
       "caveats": [
         "It is not a leave-in",
@@ -441,7 +440,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "Olaplex’s No.3PLUS page says about three minutes when you use it alone, and a longer sit when you layer it with No.0. Follow the bottle in your hand, not a memory of the old ten-minute habit, unless that bottle still says the longer time.\n\nThe brand full size is 100 ml. About $30 is a typical recent price. Confirm 100 ml versus a jumbo, and confirm the name on the label."
+          "body": "Olaplex’s No.3PLUS page says about three minutes when you use it alone, and a longer sit when you layer it with No.0. Follow the bottle in your hand, not a memory of the old ten-minute habit, unless that bottle still says the longer time. The brand full size is 100 ml. Confirm 100 ml versus a jumbo, and confirm the name on the label."
         }
       ]
     },
@@ -459,8 +458,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Enough to saturate the lengths, not two drops. Then rinse. If the hair feels coated after, it was not rinsed."
       },
       {
-        "q": "Why does the price differ from $30?",
-        "a": "That is a typical recent price for the standard bottle. A jumbo and a mini are different. Confirm you are buying the treatment, not the oil."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -483,8 +482,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "Original Perfect Hair Day, not Advanced Clean",
         "Aerosol",
-        "9.9 oz on this listing",
-        "About $29"
+        "9.9 oz on this listing"
       ],
       "caveats": [
         "Advanced Clean is the lower-residue can",
@@ -517,7 +515,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "Confirm original Perfect Hair Day and 9.9 oz if that is the size you want. About $29 is a typical recent price for this large can.\n\nUse it in a room with air. Keep it off a hot tool while you spray. This refreshes a style. It does not wash the hair."
+          "body": "Confirm original Perfect Hair Day and 9.9 oz if that is the size you want. Use it in a room with air. Keep it off a hot tool while you spray. This refreshes a style. It does not wash the hair."
         }
       ]
     },
@@ -535,8 +533,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Any dry shampoo can, if you soak one spot. Spray from a distance, wait, then brush. If a cast remains, you used too much."
       },
       {
-        "q": "Why does the price differ from $29?",
-        "a": "That is a typical recent price for the 9.9 oz original. A mini will not match it. Confirm the name is not Advanced Clean."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -558,8 +556,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "Washable",
         "Cosmic Black",
-        "The Sky High length people mean at the drugstore",
-        "About $12"
+        "The Sky High length people mean at the drugstore"
       ],
       "caveats": [
         "Waterproof is a different buy",
@@ -592,7 +589,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "Confirm washable and Cosmic Black in the title. About $12 is a typical recent price. Multipacks change it.\n\nReplace a mascara on a normal cadence when it dries out or smells off. This is makeup, not an eye treatment."
+          "body": "Confirm washable and Cosmic Black in the title. Multipacks change it. Replace a mascara on a normal cadence when it dries out or smells off. This is makeup, not an eye treatment."
         }
       ]
     },
@@ -610,8 +607,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "A different Maybelline mascara, with a different wand. It is not this tube."
       },
       {
-        "q": "Why does the price differ from $12?",
-        "a": "About $12 is a typical recent price for one tube. Confirm you are not looking at a waterproof or a set."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -633,8 +630,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "Shade Grace",
         "Liquid, so it blends",
-        "The US listing describes this Grace as matte",
-        "About $23"
+        "The US listing describes this Grace as matte"
       ],
       "caveats": [
         "Other shades are other listings",
@@ -667,7 +663,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "About $23 is a typical recent price for the liquid. Minis and other shades move around it. The size on the US description is 0.25 fl oz. Confirm that on the listing in front of you.\n\nThis is color, not skincare. If a cheek product stings, take it off."
+          "body": "Minis and other shades move around it. The size on the US description is 0.25 fl oz. Confirm that on the listing in front of you. This is color, not skincare. If a cheek product stings, take it off."
         }
       ]
     },
@@ -685,8 +681,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Start with less than you think. Tap it out. You can add a second dot. You cannot easily remove a stripe once it sets."
       },
       {
-        "q": "Why does the price differ from $23?",
-        "a": "That is a typical recent price. Minis, sets, and other shades are priced on their own listings."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -786,8 +782,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "Cheirosa 59 on the listing title",
         "Plum, vanilla orchid, and sandalwood in the listing’s own note list",
-        "A body and hair mist",
-        "About $20"
+        "A body and hair mist"
       ],
       "caveats": [
         "Confirm the ounces. Public pages disagree",
@@ -820,7 +815,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "Confirm the size. One marketplace page for this ASIN has shown both a small ounce count and a 240 ml claim. Read the title’s milliliters or ounces.\n\nAbout $20 is a typical recent price. It moves with size. This is a fragrance mist, not a lotion and not a perfume extrait."
+          "body": "Confirm the size. One marketplace page for this ASIN has shown both a small ounce count and a 240 ml claim. Read the title’s milliliters or ounces. It moves with size. This is a fragrance mist, not a lotion and not a perfume extrait."
         }
       ]
     },
@@ -838,8 +833,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The title says hair and body. Keep it off the scalp if oil at the roots bothers you, and keep it off silk you care about until you know the stain."
       },
       {
-        "q": "Why does the price differ from $20?",
-        "a": "That is a typical recent price, and size changes it. Confirm ounces on the listing so you do not compare a travel bottle with a full mist."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -866,8 +861,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "caveats": [
         "It is not the Unseen gel",
         "Supergoop’s current gel page is SPF 50",
-        "The brand stick page says 40 minutes of water and sweat resistance",
-        "About $38 may be a gel-era figure. Read the live price"
+        "The brand stick page says 40 minutes of water and sweat resistance"
       ],
       "bestFor": [
         "Reapplying over makeup",
@@ -894,7 +888,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "How to use the number",
-          "body": "Follow the drug facts on the stick you receive. The brand page for this stick describes 40 minutes of water and sweat resistance. That is the label’s claim, not a promise about your day at the beach.\n\nAbout $38 is the figure this shelf has carried. A stick and a gel do not have to share a price. Confirm the live listing."
+          "body": "Follow the drug facts on the stick you receive. The brand page for this stick describes 40 minutes of water and sweat resistance. That is the label’s claim, not a promise about your day at the beach. A stick and a gel do not have to share a price. Confirm the live listing."
         }
       ]
     },
@@ -912,8 +906,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "It is clear and unscented on the listing. It does not replace a tinted sunscreen. Glow Screen is the tinted one."
       },
       {
-        "q": "Why does the price differ from $38?",
-        "a": "That number is a typical recent figure from when this page treated Unseen as one product. Read the live stick price. Follow the drug facts for how often to reapply."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -940,8 +934,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "caveats": [
         "The Japanese Watery Essence is a different sunscreen",
         "A PA++++ mark in a title is not a US drug-facts panel",
-        "Seller names on this ASIN have not matched Kao",
-        "About $15 is not a reason to skip the label"
+        "Seller names on this ASIN have not matched Kao"
       ],
       "bestFor": [
         "Someone who will open the listing and read the brand and the drug facts"
@@ -967,7 +960,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "Match brand, size, and the drug facts. The Japanese 2025 essence is a real product on Kao’s side of the world. It is not established as this ASIN.\n\nAbout $15 is the figure on this shelf. A suspiciously cheap jar of a cult essence is a reason to read slower, not faster. This is shopping guidance, not a medical claim. Follow the label on the bottle you actually receive."
+          "body": "Match brand, size, and the drug facts. The Japanese 2025 essence is a real product on Kao’s side of the world. It is not established as this ASIN. A suspiciously cheap jar of a cult essence is a reason to read slower, not faster. This is shopping guidance, not a medical claim. Follow the label on the bottle you actually receive."
         }
       ]
     },
@@ -985,8 +978,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The Supergoop on this shelf is a known clear SPF 40 stick. This listing needs a brand check first. If you cannot see Bioré on the bottle, take the stick."
       },
       {
-        "q": "Why does the price differ from $15?",
-        "a": "That is the shelf’s typical recent figure. A live price that looks too good for a Japanese essence is part of the warning. Confirm seller and brand."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -1009,13 +1002,11 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "Co-anda2x Straight+Wavy",
         "Ceramic Pink on the pages that cite this listing",
-        "One machine for dry, curl, wave, and smooth",
-        "About $599 on a typical recent street price"
+        "One machine for dry, curl, wave, and smooth"
       ],
       "caveats": [
         "Older Airwrap barrels do not fit this machine",
         "The attachments in the Amazon title can differ from the Dyson.com box",
-        "Dyson.com lists this colorway at $749.99",
         "The Airsmooth is a dryer brush, sold separately"
       ],
       "bestFor": [
@@ -1043,7 +1034,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What it is not",
-          "body": "Original Airwrap and i.d. attachments do not fit the Co-anda2x. Dyson says so on the product page. The Curly+Coily Co-anda2x is a different kit.\n\nIn September 2026 Dyson introduced the Airsmooth, a dryer brush, and still called the Co-anda2x its latest Airwrap. The Airsmooth does not replace this machine. About $599 is a typical recent street price here. Dyson.com shows $749.99 for the colorway. The live listing wins."
+          "body": "Original Airwrap and i.d. attachments do not fit the Co-anda2x. Dyson says so on the product page. The Curly+Coily Co-anda2x is a different kit. In September 2026 Dyson introduced the Airsmooth, a dryer brush, and still called the Co-anda2x its latest Airwrap. The Airsmooth does not replace this machine. The live listing wins."
         }
       ]
     },
@@ -1061,8 +1052,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Treat those as separate purchases. Match the attachment names in the Amazon title to the photo. A Dyson.com kit list and a marketplace title have already disagreed."
       },
       {
-        "q": "Why does the price differ from $599?",
-        "a": "That is a typical recent street price on this shelf. Dyson.com lists the Ceramic Pink Straight+Wavy at $749.99. Confirm the seller, the color, and the kit before you pay."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -1084,8 +1075,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "2.8-inch oval for a broad pass",
         "Fixed head, three heat settings on the current listing notes",
-        "A straightforward blowout brush",
-        "About $50"
+        "A straightforward blowout brush"
       ],
       "caveats": [
         "The wide head is clumsy on a short cut",
@@ -1118,7 +1108,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "About $50 is a typical recent price. It moves. Confirm black, the 2.8-inch head, and a US plug. Revlon warns against running this 120V tool on a voltage converter.\n\nThe Airwrap on this shelf is the tool when you want curls and waves from attachments. This brush is the shorter lesson."
+          "body": "It moves. Confirm black, the 2.8-inch head, and a US plug. Revlon warns against running this 120V tool on a voltage converter. The Airwrap on this shelf is the tool when you want curls and waves from attachments. This brush is the shorter lesson."
         }
       ]
     },
@@ -1136,8 +1126,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "This brush when the goal is a blowout. The Airwrap Co-anda2x when you want several shapes and you will learn the attachments. They are different mornings."
       },
       {
-        "q": "Why does the price differ from $50?",
-        "a": "About $50 is a typical recent street price. Read the live listing, and read the barrel size in the title so you do not pay for the wrong generation."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -1165,8 +1155,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "caveats": [
         "A duo is not the price of a single jar by default",
         "Other scents exist and are other listings",
-        "A thick layer feels like a mask, because it is one",
-        "About $24 may be the single-jar memory"
+        "A thick layer feels like a mask, because it is one"
       ],
       "bestFor": [
         "Night, on lips that can take a leave-on mask",
@@ -1193,7 +1182,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "Confirm the title says Berry and duo, or full size plus mini. A single Vanilla jar is a successful product and the wrong checkout.\n\nAbout $24 is the typical recent figure this shelf has used for a Laneige mask. A duo can sit higher. A Japan listing of this ASIN was about $31. Read the live US price."
+          "body": "Confirm the title says Berry and duo, or full size plus mini. A single Vanilla jar is a successful product and the wrong checkout. A duo can sit higher. Read the live US price."
         }
       ]
     },
@@ -1211,8 +1200,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Laneige Berry at night when you want no color. Summer Fridays Pink Sugar in the day when a sheer pink is welcome. A heavy coat of either one can feel like a mask."
       },
       {
-        "q": "Why does the price differ from $24?",
-        "a": "That figure is a typical recent single-mask memory. This listing is a duo. Read the live price and the count."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -1704,8 +1693,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "Matte Revolution",
         "Pillow Talk Medium, the deeper shade",
-        "A square-tip lipstick",
-        "About $35"
+        "A square-tip lipstick"
       ],
       "caveats": [
         "Original Pillow Talk will disappoint you if you receive Medium",
@@ -1738,7 +1726,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "Confirm Medium in the title and on the tube in the photos. About $35 is a typical recent price. It moves.\n\nMatte color on flakes shows the flakes. A thin layer of balm first, then this, if the lips are dry. This is color for the day, not an overnight mask."
+          "body": "Confirm Medium in the title and on the tube in the photos. It moves. Matte color on flakes shows the flakes. A thin layer of balm first, then this, if the lips are dry. This is color for the day, not an overnight mask."
         }
       ]
     },
@@ -1756,8 +1744,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "A thin layer of balm, then the lipstick. A thick balm makes the color slide. The Summer Fridays balm on this shelf is a sheer pink of its own, so stack with a light hand."
       },
       {
-        "q": "Why does the price differ from $35?",
-        "a": "That is a typical recent price. Confirm you are paying for Matte Revolution in Medium, not a mini or a liner."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -2101,8 +2089,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "caveats": [
         "Original Olympéa will not smell like this",
         "The bottle may still say Paco Rabanne",
-        "80 ml is not a miniature",
-        "About $85 needs a live check"
+        "80 ml is not a miniature"
       ],
       "bestFor": [
         "Someone who already knows Absolu Intense",
@@ -2129,7 +2116,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "About $85 is the typical recent figure this shelf has shown. An 80 ml intense can price differently from the original. Confirm seller and that the seal looks intact. Grey-market fragrance is a real way to receive a tired bottle.\n\nIf you cannot describe her scent, this is the wrong gift. Take a mask or a cream she already uses."
+          "body": "An 80 ml intense can price differently from the original. Confirm seller and that the seal looks intact. Grey-market fragrance is a real way to receive a tired bottle. If you cannot describe her scent, this is the wrong gift. Take a mask or a cream she already uses."
         }
       ]
     },
@@ -2147,8 +2134,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Only if she already wears Absolu Intense. A new flanker with a familiar name is how perfume gifts miss."
       },
       {
-        "q": "Why does the price differ from $85?",
-        "a": "That is a typical recent figure for an Olympéa on this shelf. Confirm you are looking at Absolu Intense, 80 ml, and at the seller."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -5002,8 +4989,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "Encapsulated retinol for the face",
         "Ceramides in the same bottle",
-        "Fragrance-free",
-        "A typical price near $19"
+        "Fragrance-free"
       ],
       "caveats": [
         "The bottle does not print a simple percent",
@@ -5035,7 +5021,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "Match the Amazon title to Resurfacing Retinol Serum, not a different CeraVe retinol or a multipack. Price moves around $19. Confirm the seller and the return window on the listing."
+          "body": "Match the Amazon title to Resurfacing Retinol Serum, not a different CeraVe retinol or a multipack. Confirm the seller and the return window on the listing."
         }
       ]
     },
@@ -5049,8 +5035,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The bottle does not print a simple percent the way some serums do. Follow the schedule instead: two nights a week to start."
       },
       {
-        "q": "Why does the price differ from $19?",
-        "a": "Adazo shows a typical recent price. Amazon changes it by seller and promotion. Read the live listing."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       },
       {
         "q": "Who should skip it?",
@@ -5077,8 +5063,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "Sold as two or three drops",
         "Less perfume than a honey oil",
-        "Leave-in, not the No.3 rinse-out",
-        "About $30"
+        "Leave-in, not the No.3 rinse-out"
       ],
       "caveats": [
         "Still greasy if you oil the scalp",
@@ -5106,11 +5091,11 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What it does differently",
-          "body": "Gisou is the honey-scented shine oil, about $36. No.7 is the quieter few-drop oil, about $30. Olaplex No.3 is a different product again: a rinse-out treatment, not a leave-in oil. Do not buy No.7 thinking it is No.3."
+          "body": "Gisou is the honey-scented shine oil. No.7 is the quieter few-drop oil. Olaplex No.3 is a different product again: a rinse-out treatment, not a leave-in oil. Do not buy No.7 thinking it is No.3."
         },
         {
           "heading": "What to confirm",
-          "body": "Confirm you are looking at the 1 fl oz bonding oil, not a gift set. About $30 is a typical recent price. It moves."
+          "body": "Confirm you are looking at the 1 fl oz bonding oil, not a gift set. It moves."
         }
       ]
     },
@@ -5128,8 +5113,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Gisou if you want the honey scent. No.7 if you want fewer drops and less perfume. Not both, unless you already know you use two different oils."
       },
       {
-        "q": "Why does the price differ from $30?",
-        "a": "That is a typical recent street price. Confirm the live Amazon listing before you buy."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -5151,7 +5136,6 @@ export const productEnrichments: ProductEnrichment[] = [
       "love": [
         "Thin layer through the day",
         "Sheer pink instead of a heavy mask",
-        "About $24",
         "A real alternative to the sleeping mask"
       ],
       "caveats": [
@@ -5184,7 +5168,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What to confirm",
-          "body": "The listing must say Pink Sugar. Other Summer Fridays balms are other shades, including mint. About $24 is typical. Confirm it."
+          "body": "The listing must say Pink Sugar. Other Summer Fridays balms are other shades, including mint. Confirm it."
         }
       ]
     },
@@ -5202,8 +5186,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "A thin layer, then Pillow Talk Medium or whatever she already wears. The original nude-pink Pillow Talk is a different lipstick. A thick layer makes color slide."
       },
       {
-        "q": "Why does the price differ from $24?",
-        "a": "That is a typical recent price. The Amazon listing is the price that matters today."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -5221,12 +5205,11 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "cerave-moisturizing-cream",
     "updatedAt": "2026-09-22",
     "reviewSnapshot": {
-      "verdict": "The unscented tub when eos lotion’s fragrance is why the bottle stays closed. 19 ounces, about $19.",
+      "verdict": "The unscented tub when eos lotion’s fragrance is why the bottle stays closed. 19 ounces.",
       "love": [
         "Fragrance-free",
         "A size that makes sense for legs",
-        "Ceramides",
-        "About $19"
+        "Ceramides"
       ],
       "caveats": [
         "It looks like a tub, not a gift bottle",
@@ -5254,11 +5237,11 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What it does differently",
-          "body": "eos Shea Better is the scented lotion, about $11, and the right pick when a light fragrance is a pleasure. This cream is the fragrance-free tub. A body mist does not replace either one."
+          "body": "This cream is the fragrance-free tub. A body mist does not replace either one."
         },
         {
           "heading": "What to confirm",
-          "body": "Confirm 19 ounce moisturizing cream, not a smaller lotion bottle with a similar name. About $19 is typical. It moves."
+          "body": "Confirm 19 ounce moisturizing cream, not a smaller lotion bottle with a similar name. It moves."
         }
       ]
     },
@@ -5276,8 +5259,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Use it on damp skin and wait a minute before jeans. A thick coat on dry skin is what sits on top."
       },
       {
-        "q": "Why does the price differ from $19?",
-        "a": "That is a typical recent price for the 19 ounce size. Read the live listing, and check you are not buying a smaller bottle by accident."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
@@ -5295,7 +5278,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "medicube-medicube-capsule-cream-salmon-dna-pdrn",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "medicube Capsule Cream with Salmon DNA PDRN is a 1.94 oz (55 g) jar labeled for all skin types. The $20 figure is only a snapshot Amazon can change, not a promise that the jar stays at that price.",
+      "verdict": "medicube Capsule Cream with Salmon DNA PDRN is a 1.94 oz (55 g) jar labeled for all skin types.",
       "love": [
         "A 55 g fill with the skin-type line left wide open",
         "Salmon DNA PDRN is on the name, so the jar is identifiable on a crowded shelf"
@@ -5315,7 +5298,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Fifty-five grams and a wide door",
-      "dek": "About $20. 1.94 oz (55 g); all skin types",
+      "dek": "1.94 oz (55 g); all skin types",
       "sections": [
         {
           "heading": "Fifty-five grams and a wide door",
@@ -5326,8 +5309,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Salmon DNA PDRN is how this cream is titled. It is not evidence of a clinical change, and the jar is not a treatment for a condition. Read it as the capsule cream in the medicube pair, distinct from the jelly, with the skin-type claim left unrestricted."
         },
         {
-          "heading": "What $20 is doing here",
-          "body": "Twenty dollars is the price hint attached to this 55 g jar. Call it a snapshot Amazon can change, not a promise. The ounces will still read 1.94 even if the cart number moves."
+          "heading": "Check the selected version",
+          "body": "1.94 oz (55 g); all skin types. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -5345,14 +5328,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. The words are the product name. They are not a medical result."
       },
       {
-        "q": "Is $20 locked in?",
-        "a": "No. That price hint is a snapshot Amazon can change, not a promise."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You judge a moisturizer by how many weeks the jar must last",
-      "Check the live page still matches this limit: 1.94 oz (55 g); all skin types",
-      "About $20 can move before you check out."
+      "Check the live page still matches this limit: 1.94 oz (55 g); all skin types"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -5363,7 +5345,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "revlon-revlon-colorstay-overtime-lipcolor-350-bare-maximum",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Revlon ColorStay Overtime Lipcolor in 350 Bare Maximum holds 0.07 fl oz (2 ml), inside a line the listing says comes in 30 shades. Nine dollars is a snapshot Amazon can change, not a promise you will check out at $9.",
+      "verdict": "Revlon ColorStay Overtime Lipcolor in 350 Bare Maximum holds 0.07 fl oz (2 ml), inside a line the listing says comes in 30 shades.",
       "love": [
         "Shade 350 Bare Maximum is named, so you are not guessing which overtime lipcolor this is",
         "Thirty shades exist around it if Bare Maximum is only the starting point"
@@ -5383,7 +5365,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Two milliliters of Bare Maximum",
-      "dek": "About $9. 0.07 fl oz (2 ml); available in 30 shades",
+      "dek": "0.07 fl oz (2 ml); available in 30 shades",
       "sections": [
         {
           "heading": "Two milliliters of Bare Maximum",
@@ -5394,8 +5376,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The listing says the lipcolor is available in 30 shades. This note is about 350 Bare Maximum only. The other twenty-nine are a range, not extra product in the carton. If Bare Maximum is the color you meant, the shade count is just context. If it is not, the tube will not become another number by wishing."
         },
         {
-          "heading": "Nine dollars, unfixed",
-          "body": "The price hint is $9. That is a snapshot Amazon can change, not a promise. A 2 ml overtime lipcolor can look cheap or abrupt depending on the day the price moves."
+          "heading": "Check the selected version",
+          "body": "0.07 fl oz (2 ml); available in 30 shades. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -5413,14 +5395,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. The line is available in 30 shades. This listing is the Bare Maximum shade."
       },
       {
-        "q": "Will I pay $9?",
-        "a": "Not necessarily. Nine dollars is a snapshot Amazon can change, not a promise."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need a fat lipstick you can see shrinking for months",
-      "Check the live page still matches this limit: 0.07 fl oz (2 ml); available in 30 shades",
-      "About $9 can move before you check out."
+      "Check the live page still matches this limit: 0.07 fl oz (2 ml); available in 30 shades"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -5431,7 +5412,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "vanicream-vanicream-daily-facial-moisturizer-lightweight-non-greasy",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Vanicream Daily Facial Moisturizer is the 3 fl oz, fragrance-free bottle named lightweight and non-greasy for sensitive skin. Eighteen dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Vanicream Daily Facial Moisturizer is the 3 fl oz, fragrance-free bottle named lightweight and non-greasy for sensitive skin.",
       "love": [
         "Fragrance-free is stated, which matters if perfume in a face cream is a problem",
         "Three fluid ounces is a practical daily size, and the name says lightweight and non-greasy"
@@ -5451,7 +5432,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "A 3 fl oz bottle with the perfume left out",
-      "dek": "About $18. 3 fl oz; fragrance-free formula for sensitive skin",
+      "dek": "3 fl oz; fragrance-free formula for sensitive skin",
       "sections": [
         {
           "heading": "A 3 fl oz bottle with the perfume left out",
@@ -5462,8 +5443,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The formula is pointed at sensitive skin. That is a labeling choice. It does not mean the moisturizer treats a condition or that every reactive face will like it. What you can hold onto is the absence of fragrance and the lightweight, non-greasy description."
         },
         {
-          "heading": "The $18 snapshot",
-          "body": "Eighteen dollars is the price hint. About $18 is a recent look at Vanicream Daily Facial Moisturizer, and the cart can show another number. The bottle remains 3 fl oz either way."
+          "heading": "Check the selected version",
+          "body": "3 fl oz; fragrance-free formula for sensitive skin. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -5481,14 +5462,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The name uses those words. It does not promise a shine result."
       },
       {
-        "q": "Is $18 the final price?",
-        "a": "No. About $18 is a recent look at Vanicream Daily Facial Moisturizer, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a scented cream or a jar you can scoop",
-      "Check the live page still matches this limit: 3 fl oz; fragrance-free formula for sensitive skin",
-      "About $18 can move before you check out."
+      "Check the live page still matches this limit: 3 fl oz; fragrance-free formula for sensitive skin"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -5499,7 +5479,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "olay-olay-face-moisturizer-regenerist-micro-sculpting-cream",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Olay Regenerist Micro-Sculpting Cream is a 1.7 oz, fragrance-free face moisturizer with Women in the name. The $24 hint is a snapshot Amazon can change, not a promise, and the small jar does not prove a sculpting result.",
+      "verdict": "Olay Regenerist Micro-Sculpting Cream is a 1.7 oz, fragrance-free face moisturizer with Women in the name.",
       "love": [
         "Fragrance-free at 1.7 oz, a clear alternative to scented jars of the same weight class",
         "Regenerist Micro-Sculpting is the specific Olay cream, not a generic face lotion"
@@ -5519,7 +5499,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Fragrance-free, and only 1.7 oz",
-      "dek": "About $24. 1.7 oz, fragrance-free",
+      "dek": "1.7 oz, fragrance-free",
       "sections": [
         {
           "heading": "Fragrance-free, and only 1.7 oz",
@@ -5530,8 +5510,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Micro-sculpting describes the cream's title. It is not a clinical claim and it does not mean the cream reshapes anything. Fragrance-free is the concrete spec. The rest is branding on a 1.7 oz jar."
         },
         {
-          "heading": "Twenty-four dollars can move",
-          "body": "The price hint sits at $24. Treat that as a snapshot Amazon can change, not a promise. You are paying for this fragrance-free 1.7 oz jar, whatever the cart says later."
+          "heading": "Check the selected version",
+          "body": "1.7 oz, fragrance-free. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -5549,14 +5529,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The listing does not show that. Micro-sculpting is the cream's name, not a promised result."
       },
       {
-        "q": "Is $24 guaranteed?",
-        "a": "No. About $24 is a recent look at Olay Face Moisturizer, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a scented cream",
-      "Check the live page still matches this limit: 1.7 oz, fragrance-free",
-      "About $24 can move before you check out."
+      "Check the live page still matches this limit: 1.7 oz, fragrance-free"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -5567,7 +5546,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "medicube-medicube-jelly-cream-hyaluronic-acid-long-lasting",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "medicube Jelly Cream with Hyaluronic Acid is sold as the long-lasting jelly at 1.69 fl.oz (50 ml). Fifteen dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "medicube Jelly Cream with Hyaluronic Acid is sold as the long-lasting jelly at 1.69 fl.oz (50 ml).",
       "love": [
         "Hyaluronic acid is named, and the format is a jelly cream rather than the capsule jar",
         "50 ml is an easy size to finish while you decide if the texture belongs in the routine"
@@ -5587,7 +5566,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Fifty milliliters of jelly, named for hyaluronic acid",
-      "dek": "About $15. medicube Jelly Cream with Hyaluronic Acid for Long-lasting — 1.69 fl.oz (50 ml)",
+      "dek": "medicube Jelly Cream with Hyaluronic Acid for Long-lasting — 1.69 fl.oz (50 ml)",
       "sections": [
         {
           "heading": "Fifty milliliters of jelly, named for hyaluronic acid",
@@ -5598,8 +5577,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "This is the jelly cream. It is not the capsule cream, and it does not borrow that jar's all-skin-types line. What you have is 50 ml of a product titled as a jelly with hyaluronic acid. Texture preference is the real filter, because the listing does not add a skin-type limit."
         },
         {
-          "heading": "A $15 snapshot beside a small bottle",
-          "body": "Fifteen dollars is the price hint. About $15 is a recent look at medicube Jelly Cream with Hyaluronic Acid for Long-lasting, and the cart can show another number. For 50 ml, the number is either a low-stakes trial or a reminder that the bottle is small."
+          "heading": "Check the selected version",
+          "body": "medicube Jelly Cream with Hyaluronic Acid for Long-lasting — 1.69 fl.oz (50 ml). Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -5617,14 +5596,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. Long-lasting is in the product name. No hour count is given."
       },
       {
-        "q": "Is $15 the price I will see?",
-        "a": "About $15 is a recent look at medicube Jelly Cream with Hyaluronic Acid for Long-lasting, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You wanted the 55 g capsule cream instead",
-      "Check the live page still matches this limit: medicube Jelly Cream with Hyaluronic Acid for Long-lasting — 1.69 fl.oz (50 ml)",
-      "About $15 can move before you check out."
+      "Check the live page still matches this limit: medicube Jelly Cream with Hyaluronic Acid for Long-lasting — 1.69 fl.oz (50 ml)"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -5635,14 +5613,14 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "aestura-aestura-atobarrier365-cream-ceramides-80-ml",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "AESTURA ATOBARRIER365 Cream with Ceramides comes in an 80 mL (2.70 fl oz) size. Thirty-two dollars is a snapshot Amazon can change, not a promise, and ceramides on the label are not a repair claim.",
+      "verdict": "AESTURA ATOBARRIER365 Cream with Ceramides comes in an 80 mL (2.70 fl oz) size.",
       "love": [
         "80 mL is a fuller cream than the little 50 ml jars nearby in a routine",
         "Ceramides are named on ATOBARRIER365, so the ingredient story is on the tin"
       ],
       "caveats": [
-        "$32 is a higher snapshot for a face cream that still has to earn its place by feel",
-        "Barrier language in the name is not a medical fix"
+        "Barrier language in the name is not a medical fix",
+        "Try the texture before buying the full 80 mL cream."
       ],
       "bestFor": [
         "Someone who wants a ceramide cream with a stated 80 mL / 2.70 fl oz fill",
@@ -5655,7 +5633,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Eighty milliliters, written twice",
-      "dek": "About $32. AESTURA ATOBARRIER365 Cream with Ceramides, 80 ML — 80 mL / 2.70 fl oz",
+      "dek": "AESTURA ATOBARRIER365 Cream with Ceramides, 80 ML — 80 mL / 2.70 fl oz",
       "sections": [
         {
           "heading": "Eighty milliliters, written twice",
@@ -5666,8 +5644,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "ATOBARRIER365 sounds technical. The facts stop at a ceramide cream in that 80 mL fill. Nothing here says the cream cures dryness, eczema, or a damaged barrier. Ceramides are the labeled ingredient story, not a clinical result."
         },
         {
-          "heading": "Thirty-two dollars, still movable",
-          "body": "The price hint is $32. That is a snapshot Amazon can change, not a promise. The 2.70 fl oz measure stays put even when the price does not."
+          "heading": "Check the selected version",
+          "body": "AESTURA ATOBARRIER365 Cream with Ceramides, 80 ML — 80 mL / 2.70 fl oz. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -5685,14 +5663,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The listing does not say that, and a cream name is not a cure."
       },
       {
-        "q": "Is $32 fixed?",
-        "a": "No. About $32 is a recent look at AESTURA ATOBARRIER365 Cream with Ceramides, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need a gel, a mist, or an unscented claim this listing does not make",
-      "Check the live page still matches this limit: AESTURA ATOBARRIER365 Cream with Ceramides, 80 ML — 80 mL / 2.70 fl oz",
-      "About $32 can move before you check out."
+      "Check the live page still matches this limit: AESTURA ATOBARRIER365 Cream with Ceramides, 80 ML — 80 mL / 2.70 fl oz"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -5703,7 +5680,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "revlon-revlon-colorstay-pencil-waterproof-eyeliner-202-black",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Revlon ColorStay Pencil Waterproof Eyeliner in 202 Black Brown is a 0.01 oz (0.28 ml) pencil, waterproof and smudge-proof, from a 13-shade range. Eight dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Revlon ColorStay Pencil Waterproof Eyeliner in 202 Black Brown is a 0.01 oz (0.28 ml) pencil, waterproof and smudge-proof, from a 13-shade range.",
       "love": [
         "Black Brown is a specific pencil, shade 202, not a mystery black",
         "Waterproof and smudge-proof are both stated on a pencil this small"
@@ -5723,7 +5700,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Shade 202, and it is a pencil",
-      "dek": "About $8. 0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shades",
+      "dek": "0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shades",
       "sections": [
         {
           "heading": "Shade 202, and it is a pencil",
@@ -5734,8 +5711,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The formula is described as waterproof and smudge-proof, and the pencil is available in 13 shades. Those are listing claims about this ColorStay pencil, not a promise that every eye crease will behave. 202 Black Brown is the shade in the carton."
         },
         {
-          "heading": "Eight dollars can drift",
-          "body": "The price hint is $8. About $8 is a recent look at Revlon ColorStay Pencil Waterproof Eyeliner, and the cart can show another number. For a 0.01 oz waterproof pencil, the number is small, and so is the product."
+          "heading": "Check the selected version",
+          "body": "0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shades. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -5753,14 +5730,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "0.01 oz, also given as 0.28 ml."
       },
       {
-        "q": "Does $8 stay $8?",
-        "a": "No. About $8 is a recent look at Revlon ColorStay Pencil Waterproof Eyeliner, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You wanted a liquid liner or a true jet black",
-      "Check the live page still matches this limit: 0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shades",
-      "About $8 can move before you check out."
+      "Check the live page still matches this limit: 0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shades"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -5771,7 +5747,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "l-oreal-paris-l-oreal-paris-revitalift-triple",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "L'Oreal Paris Revitalift Triple Power Anti-Aging Face Moisturizer is a scented 1.7 oz / 50 ml jar. Twenty-one dollars is a snapshot Amazon can change, not a promise, and anti-aging in the name is not a result.",
+      "verdict": "L'Oreal Paris Revitalift Triple Power Anti-Aging Face Moisturizer is a scented 1.7 oz / 50 ml jar.",
       "love": [
         "The jar size is stated both ways, 1.7 oz and 50 ml",
         "It is openly scented, so you are not discovering perfume after the first use"
@@ -5791,7 +5767,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "A 50 ml jar that admits it is scented",
-      "dek": "About $21. 1.7 oz / 50 ml jar; scented (fragrance) formula",
+      "dek": "1.7 oz / 50 ml jar; scented (fragrance) formula",
       "sections": [
         {
           "heading": "A 50 ml jar that admits it is scented",
@@ -5802,8 +5778,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Match the exact Revitalift formula and bottle size before comparing cost per ounce."
         },
         {
-          "heading": "Twenty-one dollars, photographed",
-          "body": "The price hint is $21. Call it a snapshot Amazon can change, not a promise. Scent and fill are the stable parts."
+          "heading": "Check the selected version",
+          "body": "1.7 oz / 50 ml jar; scented (fragrance) formula. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -5821,14 +5797,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. That wording is the product name, not a clinical result."
       },
       {
-        "q": "Is $21 a promise?",
-        "a": "No. About $21 is a recent look at L'Oreal Paris Revitalift Triple Power Anti-Aging Face Moisturizer, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need an unscented moisturizer",
-      "Check the live page still matches this limit: 1.7 oz / 50 ml jar; scented (fragrance) formula",
-      "About $21 can move before you check out."
+      "Check the live page still matches this limit: 1.7 oz / 50 ml jar; scented (fragrance) formula"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -5839,7 +5814,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "purito-purito-oat-calming-gel-cream-sensitive-skin",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "PURITO Oat Calming Gel Cream for Sensitive Skin is a 100 ml / 3.38 fl.oz gel cream. Seventeen dollars is a snapshot Amazon can change, not a promise, and calming in the name does not mean it treats irritation.",
+      "verdict": "PURITO Oat Calming Gel Cream for Sensitive Skin is a 100 ml / 3.38 fl.oz gel cream.",
       "love": [
         "100 ml is a generous gel-cream fill compared with a 50 ml trial",
         "Oat and sensitive skin are both on the label, so the brief is clear"
@@ -5859,7 +5834,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "A hundred milliliters of oat gel cream",
-      "dek": "About $17. PURITO Oat Calming Gel Cream for Sensitive Skin, — 100 ml / 3.38 fl.oz",
+      "dek": "PURITO Oat Calming Gel Cream for Sensitive Skin, — 100 ml / 3.38 fl.oz",
       "sections": [
         {
           "heading": "A hundred milliliters of oat gel cream",
@@ -5870,8 +5845,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The cream is titled calming. That does not mean it cures redness, allergy, or a flare. It means you are looking at an oat gel cream aimed at sensitive skin, in a bottle just over 100 ml. Feel and tolerance still belong to your skin, not to the adjective."
         },
         {
-          "heading": "Seventeen dollars beside a bigger fill",
-          "body": "The price hint is $17. About $17 is a recent look at PURITO Oat Calming Gel Cream for Sensitive Skin, and the cart can show another number. A 3.38 fl.oz gel cream at a movable price is a different buy than a tiny jar at a similar number."
+          "heading": "Check the selected version",
+          "body": "PURITO Oat Calming Gel Cream for Sensitive Skin, — 100 ml / 3.38 fl.oz. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -5889,14 +5864,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The name says calming. It does not document a medical result."
       },
       {
-        "q": "Is $17 locked?",
-        "a": "No. About $17 is a recent look at PURITO Oat Calming Gel Cream for Sensitive Skin, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You wanted a tiny sample, not 3.38 fl.oz",
-      "Check the live page still matches this limit: PURITO Oat Calming Gel Cream for Sensitive Skin, — 100 ml / 3.38 fl.oz",
-      "About $17 can move before you check out."
+      "Check the live page still matches this limit: PURITO Oat Calming Gel Cream for Sensitive Skin, — 100 ml / 3.38 fl.oz"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -5907,7 +5881,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "terra-lotus-terra-lotus-organic-grass-fed-beef",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Terra Lotus Organic Grass-Fed Beef Tallow Balm is a 2 oz (56 g) unscented balm. Twenty dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Terra Lotus Organic Grass-Fed Beef Tallow Balm is a 2 oz (56 g) unscented balm. The beef tallow makes it unsuitable for a plant-based routine.",
       "love": [
         "Unscented is explicit, which is the point if perfume and balm do not mix",
         "Two ounces of a tallow balm is a straightforward tin, not a mystery size"
@@ -5927,7 +5901,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Two ounces, unscented, and it is tallow",
-      "dek": "About $20. 2 Oz (56 g), Unscented",
+      "dek": "2 Oz (56 g), Unscented",
       "sections": [
         {
           "heading": "Two ounces, unscented, and it is tallow",
@@ -5938,8 +5912,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Check the full ingredient panel on the jar before choosing this tallow blend, especially if you avoid added fragrance."
         },
         {
-          "heading": "A $20 snapshot on a small tin",
-          "body": "Twenty dollars is the price hint. About $20 is a recent look at Terra Lotus Organic Grass-Fed Beef Tallow Balm, and the cart can show another number. The balm is still 2 oz if the price slides."
+          "heading": "Check the selected version",
+          "body": "2 Oz (56 g), Unscented. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -5963,8 +5937,7 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You avoid animal ingredients",
-      "Check the live page still matches this limit: 2 Oz (56 g), Unscented",
-      "About $20 can move before you check out."
+      "Check the live page still matches this limit: 2 Oz (56 g), Unscented"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -5975,7 +5948,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "maybelline-maybelline-color-sensational-lipstick-lip-makeup-cream",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Maybelline Color Sensational Lipstick in a cream finish is the 0.15 oz bullet whose listing singles out Pink Wink, a cool-toned medium pink, inside a 22-shade range. Six dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Maybelline Color Sensational Lipstick in a cream finish is the 0.15 oz bullet whose listing singles out Pink Wink, a cool-toned medium pink, inside a 22-shade range.",
       "love": [
         "Pink Wink is described, not just numbered: cool-toned medium pink",
         "0.15 oz is a standard lipstick bullet, and the finish is named cream"
@@ -5986,7 +5959,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "bestFor": [
         "Someone matching a cool-toned medium pink cream lipstick",
-        "A low snapshot price on a named Color Sensational shade"
+        "A specific Color Sensational shade you can match to an existing tube"
       ],
       "skipIf": [
         "You hate cool pinks",
@@ -5995,7 +5968,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Pink Wink, cool and medium",
-      "dek": "About $6. 0.15 oz; 22-shade range (Pink Wink is a cool-toned medium pink)",
+      "dek": "0.15 oz; 22-shade range (Pink Wink is a cool-toned medium pink)",
       "sections": [
         {
           "heading": "Pink Wink, cool and medium",
@@ -6006,8 +5979,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Cream finish is in the name. You are not getting a liquid, and you are not getting the other twenty-one shades in the same tube. 0.15 oz is the amount of Pink Wink on the wand's sibling, the bullet. Twist it up, and that is the color story."
         },
         {
-          "heading": "Six dollars that can move",
-          "body": "The price hint is $6. About $6 is a recent look at Maybelline Color Sensational Lipstick, and the cart can show another number. A cream lipstick this specific is still a good or bad pink after the price changes."
+          "heading": "Check the selected version",
+          "body": "0.15 oz; 22-shade range (Pink Wink is a cool-toned medium pink). Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6025,14 +5998,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Cream finish."
       },
       {
-        "q": "Is $6 guaranteed?",
-        "a": "No. About $6 is a recent look at Maybelline Color Sensational Lipstick, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You hate cool pinks",
-      "Check the live page still matches this limit: 0.15 oz; 22-shade range (Pink Wink is a cool-toned medium pink)",
-      "About $6 can move before you check out."
+      "Check the live page still matches this limit: 0.15 oz; 22-shade range (Pink Wink is a cool-toned medium pink)"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6043,7 +6015,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "covergirl-covergirl-outlast-all-day-lip-color-moisturizing",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "COVERGIRL Outlast All-Day Lip Color with a moisturizing topcoat is shade Good Mauve 140 from the New Neutrals collection of 7 shades. Nine dollars is a snapshot Amazon can change, not a promise, and no fill weight is stated.",
+      "verdict": "COVERGIRL Outlast All-Day Lip Color with a moisturizing topcoat is shade Good Mauve 140 from the New Neutrals collection of 7 shades.",
       "love": [
         "Good Mauve 140 is named, inside a small 7-shade neutrals edit",
         "The name includes a moisturizing topcoat, so the lip color is a two-part idea"
@@ -6063,7 +6035,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Good Mauve 140, from a seven-shade neutrals set",
-      "dek": "About $9. New Neutrals Shade Collection (7 shades); shade Good Mauve 140",
+      "dek": "New Neutrals Shade Collection (7 shades); shade Good Mauve 140",
       "sections": [
         {
           "heading": "Good Mauve 140, from a seven-shade neutrals set",
@@ -6074,8 +6046,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The name says with Moisturizing Topcoat. That is the structure: lip color plus a moisturizing topcoat, not a plain bullet. No fluid-ounce measure is printed in the facts, so the shade and the topcoat are the specs you have."
         },
         {
-          "heading": "Nine dollars, not a contract",
-          "body": "The price hint is $9. About $9 is a recent look at COVERGIRL Outlast All-Day Lip Color with Moisturizing Topcoat, and the cart can show another number. Good Mauve 140 does not get larger because the price looks friendly."
+          "heading": "Check the selected version",
+          "body": "New Neutrals Shade Collection (7 shades); shade Good Mauve 140. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6093,14 +6065,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The product name says Moisturizing Topcoat."
       },
       {
-        "q": "Is $9 fixed?",
-        "a": "No. About $9 is a recent look at COVERGIRL Outlast All-Day Lip Color with Moisturizing Topcoat, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You wanted a red, a gloss, or a single cream bullet",
-      "Check the live page still matches this limit: New Neutrals Shade Collection (7 shades); shade Good Mauve 140",
-      "About $9 can move before you check out."
+      "Check the live page still matches this limit: New Neutrals Shade Collection (7 shades); shade Good Mauve 140"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6111,7 +6082,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "maybelline-maybelline-serum-lipstick-hydrating-lip-makeup-8hrs",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Maybelline Serum Lipstick is a 0.12 oz hydrating lip makeup whose name carries an 8-hour claim, in a 16-shade line split into 8 matte and 8 satin. Eight dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Maybelline Serum Lipstick is a 0.12 oz hydrating lip makeup whose name carries an 8-hour claim, in a 16-shade line split into 8 matte and 8 satin.",
       "love": [
         "The range tells you the split: eight matte and eight satin",
         "0.12 oz and an 8-hour name are both on the record"
@@ -6131,7 +6102,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Sixteen shades, halved",
-      "dek": "About $8. 0.12 oz; 16 shades total (8 matte, 8 satin)",
+      "dek": "0.12 oz; 16 shades total (8 matte, 8 satin)",
       "sections": [
         {
           "heading": "Sixteen shades, halved",
@@ -6142,8 +6113,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "8HRs is printed in the product name. Treat it as the brand's wear line, not as your day counted in advance. The solid measure is 0.12 oz of serum lipstick. Hydrating describes the makeup. It does not document a lip treatment."
         },
         {
-          "heading": "Eight dollars, able to change",
-          "body": "The price hint is $8. That is a snapshot Amazon can change, not a promise. Finish questions survive any price the cart shows."
+          "heading": "Check the selected version",
+          "body": "0.12 oz; 16 shades total (8 matte, 8 satin). Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6161,14 +6132,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The name includes 8HRs. That is the brand's claim, not a personal guarantee."
       },
       {
-        "q": "Is $8 a promise?",
-        "a": "No. About $8 is a recent look at Maybelline Serum Lipstick, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need the finish named on this exact tube",
-      "Check the live page still matches this limit: 0.12 oz; 16 shades total (8 matte, 8 satin)",
-      "About $8 can move before you check out."
+      "Check the live page still matches this limit: 0.12 oz; 16 shades total (8 matte, 8 satin)"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6179,7 +6149,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "evpct-evpct-3pcs-dark-red-purple-plum-matte",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "evpct 3Pcs Dark Red Purple Plum Matte Liquid is three 0.21 fl oz liquids, 0.63 fl oz in total. Eight dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "evpct 3Pcs Dark Red Purple Plum Matte Liquid is three 0.21 fl oz liquids, 0.63 fl oz in total.",
       "love": [
         "Three deep mattes in one buy: dark red, purple, and plum",
         "The math is printed, 3 times 0.21 fl oz"
@@ -6199,7 +6169,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Three small mattes, colors named",
-      "dek": "About $8. 3 x 0.21 fl oz (0.63 fl oz total)",
+      "dek": "3 x 0.21 fl oz (0.63 fl oz total)",
       "sections": [
         {
           "heading": "Three small mattes, colors named",
@@ -6210,8 +6180,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "You do not get to drop the plum and keep a mystery fourth shade. The pack is those three. If one of the three is the only one you will wear, two bottles ride along. That is the bargain and the clutter."
         },
         {
-          "heading": "Eight dollars for the set",
-          "body": "The price hint is $8 for the trio, not a per-bottle contract. About $8 is a recent look at evpct 3Pcs Dark Red Purple Plum Matte Liquid, and the cart can show another number. The 0.63 fl oz total is what stays still."
+          "heading": "Check the selected version",
+          "body": "3 x 0.21 fl oz (0.63 fl oz total). Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6229,14 +6199,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Dark red, purple, and plum, in a matte liquid."
       },
       {
-        "q": "Is $8 guaranteed for the trio?",
-        "a": "No. About $8 is a recent look at evpct 3Pcs Dark Red Purple Plum Matte Liquid, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You wanted one nude",
-      "Check the live page still matches this limit: 3 x 0.21 fl oz (0.63 fl oz total)",
-      "About $8 can move before you check out."
+      "Check the live page still matches this limit: 3 x 0.21 fl oz (0.63 fl oz total)"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6247,7 +6216,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "lip-bar-lip-bar-nonstop-liquid-matte-lipstick",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "The Lip Bar Nonstop Liquid Matte Lipstick in Bawse Lady is a 0.24 fl oz, full-coverage, cool deep-red. Thirteen dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "The Lip Bar Nonstop Liquid Matte Lipstick in Bawse Lady is a 0.24 fl oz, full-coverage, cool deep-red.",
       "love": [
         "Bawse Lady is a named cool deep-red, not a brown called red by marketing",
         "0.24 fl oz of liquid matte is a more generous single than a 2 ml tube"
@@ -6267,7 +6236,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Bawse Lady is the whole color decision",
-      "dek": "About $13. 0.24 fl oz liquid matte lipstick; full-coverage, cool deep-red shade",
+      "dek": "0.24 fl oz liquid matte lipstick; full-coverage, cool deep-red shade",
       "sections": [
         {
           "heading": "Bawse Lady is the whole color decision",
@@ -6278,8 +6247,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Three descriptors stack: liquid, matte, full-coverage. Nonstop is the line. None of that is a shade family of thirty. It is one 0.24 fl oz lipstick with a specific red. Expect pigment, not a wash of color."
         },
         {
-          "heading": "Thirteen dollars, not pinned",
-          "body": "The price hint is $13. About $13 is a recent look at The Lip Bar Nonstop Liquid Matte Lipstick, and the cart can show another number. Bawse Lady's fill does not grow if the price drops, and it does not shrink if the price rises."
+          "heading": "Check the selected version",
+          "body": "0.24 fl oz liquid matte lipstick; full-coverage, cool deep-red shade. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6297,14 +6266,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. It is a liquid matte lipstick."
       },
       {
-        "q": "Is $13 locked?",
-        "a": "No. About $13 is a recent look at The Lip Bar Nonstop Liquid Matte Lipstick, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You wanted a warm red, a gloss, or a bullet",
-      "Check the live page still matches this limit: 0.24 fl oz liquid matte lipstick; full-coverage, cool deep-red shade",
-      "About $13 can move before you check out."
+      "Check the live page still matches this limit: 0.24 fl oz liquid matte lipstick; full-coverage, cool deep-red shade"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6315,7 +6283,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "marc-anthony-marc-anthony-grow-long-detangling-leave",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Marc Anthony Grow Long Detangling Leave-In Hair Conditioner Spray is an 8.4 fl oz / 250 ml sulfate-free spray for dry, damaged hair. Nine dollars is a snapshot Amazon can change, not a promise that hair grows.",
+      "verdict": "Marc Anthony Grow Long Detangling Leave-In Hair Conditioner Spray is an 8.4 fl oz / 250 ml sulfate-free spray for dry, damaged hair.",
       "love": [
         "Sulfate-free is stated, and the format is a leave-in spray rather than a wash",
         "8.4 fl oz is a real bottle for dry, damaged hair"
@@ -6335,7 +6303,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "A 250 ml leave-in, sulfate-free",
-      "dek": "About $9. 8.4 fl oz / 250 ml bottle; sulfate-free leave-in spray for dry, damaged hair",
+      "dek": "8.4 fl oz / 250 ml bottle; sulfate-free leave-in spray for dry, damaged hair",
       "sections": [
         {
           "heading": "A 250 ml leave-in, sulfate-free",
@@ -6346,8 +6314,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The line is called Grow Long. The listing does not show new growth, and a conditioner spray is not a cure for breakage or a medical treatment. Detangling is the use named on the bottle. Dry, damaged hair is the audience. Sulfate-free is the formula note you can actually check against the label."
         },
         {
-          "heading": "Nine dollars for the spray",
-          "body": "The price hint is $9. About $9 is a recent look at Marc Anthony Grow Long, and the cart can show another number. The 250 ml bottle is the same size if the number moves."
+          "heading": "Check the selected version",
+          "body": "8.4 fl oz / 250 ml bottle; sulfate-free leave-in spray for dry, damaged hair. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6371,8 +6339,7 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You need a shampoo, not a leave-in",
-      "Check the live page still matches this limit: 8.4 fl oz / 250 ml bottle; sulfate-free leave-in spray for dry, damaged hair",
-      "About $9 can move before you check out."
+      "Check the live page still matches this limit: 8.4 fl oz / 250 ml bottle; sulfate-free leave-in spray for dry, damaged hair"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6383,7 +6350,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "essence-essence-lash-princess-false-lash-effect-mascara",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "essence Lash Princess False Lash Effect Mascara is 0.4 fl oz in shade Black, and the listing says it is wrong for anyone who wants a waterproof mascara. Five dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "essence Lash Princess False Lash Effect Mascara is 0.4 fl oz in shade Black, and the listing says it is wrong for anyone who wants a waterproof mascara.",
       "love": [
         "Black is named, and 0.4 fl oz is a full-looking mascara tube at a low snapshot",
         "The waterproof mismatch is printed, so you do not discover it after a rainy day"
@@ -6403,7 +6370,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Black, 0.4 fl oz, and not the waterproof ask",
-      "dek": "About $5. 0.4 fl oz, shade Black",
+      "dek": "0.4 fl oz, shade Black",
       "sections": [
         {
           "heading": "Black, 0.4 fl oz, and not the waterproof ask",
@@ -6414,8 +6381,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "False Lash Effect describes the mascara's title. It does not mean the tube contains strip lashes, and it does not document a lash-count result. You are buying 0.4 fl oz of black mascara with that name, knowing waterproof is the wrong expectation."
         },
         {
-          "heading": "Five dollars, still a snapshot",
-          "body": "The price hint is $5. About $5 is a recent look at essence Lash Princess False Lash Effect Mascara, and the cart can show another number. A low number does not turn this into the waterproof mascara the listing just refused."
+          "heading": "Check the selected version",
+          "body": "0.4 fl oz, shade Black. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6433,14 +6400,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. The listing says it is wrong for those who want a waterproof mascara."
       },
       {
-        "q": "Is $5 the price I will pay?",
-        "a": "About $5 is a recent look at essence Lash Princess False Lash Effect Mascara, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a waterproof mascara",
-      "Check the live page still matches this limit: 0.4 fl oz, shade Black",
-      "About $5 can move before you check out."
+      "Check the live page still matches this limit: 0.4 fl oz, shade Black"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6451,7 +6417,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "native-native-coconut-vanilla-shampoo-conditioner",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Native Coconut & Vanilla Shampoo and Conditioner is 16.5 fl oz each in a 2-pack, and the listing warns off anyone who dislikes sweet coconut. Twenty-two dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Native Coconut & Vanilla Shampoo and Conditioner is 16.5 fl oz each in a 2-pack, and the listing warns off anyone who dislikes sweet coconut.",
       "love": [
         "You get shampoo and conditioner, 16.5 fl oz each, with the scent named up front",
         "Coconut & Vanilla is specific enough to accept or refuse"
@@ -6471,7 +6437,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Two bottles, coconut and vanilla",
-      "dek": "About $22. 16.5 fl oz each (2-pack), scent Coconut & Vanilla",
+      "dek": "16.5 fl oz each (2-pack), scent Coconut & Vanilla",
       "sections": [
         {
           "heading": "Two bottles, coconut and vanilla",
@@ -6482,8 +6448,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "If sweet coconut smells like dessert you do not want in the shower, this pair is the wrong shelf. The vanilla does not hide that warning. If you like the scent, you are looking at two sizable bottles, not minis."
         },
         {
-          "heading": "Twenty-two dollars can move",
-          "body": "The price hint is $22. About $22 is a recent look at Native Coconut & Vanilla Shampoo and Conditioner, and the cart can show another number. You would still be buying 16.5 fl oz of each."
+          "heading": "Check the selected version",
+          "body": "16.5 fl oz each (2-pack), scent Coconut & Vanilla. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6501,14 +6467,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who dislike sweet coconut."
       },
       {
-        "q": "Is $22 fixed?",
-        "a": "No. About $22 is a recent look at Native Coconut & Vanilla Shampoo and Conditioner, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike sweet coconut",
-      "Check the live page still matches this limit: 16.5 fl oz each (2-pack), scent Coconut & Vanilla",
-      "About $22 can move before you check out."
+      "Check the live page still matches this limit: 16.5 fl oz each (2-pack), scent Coconut & Vanilla"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6519,7 +6484,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "wavytalk-wavytalk-thermal-brush-1-5-heated-round",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Wavytalk Thermal Brush is a 1.5 inch heated round brush with 5 heat settings from 300–420°F, and it is for dry hair only. Fifty dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Wavytalk Thermal Brush is a 1.5 inch heated round brush with 5 heat settings from 300–420°F, and it is for dry hair only.",
       "love": [
         "Five heat settings on a 1.5 inch barrel give a range instead of one locked temperature",
         "Dry hair only is printed, which keeps wet styling out of the plan"
@@ -6539,7 +6504,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "A 1.5 inch barrel, and the hair must be dry",
-      "dek": "About $50. 1.5 inch barrel, 5 heat settings (300-420°F), dry hair only",
+      "dek": "1.5 inch barrel, 5 heat settings (300-420°F), dry hair only",
       "sections": [
         {
           "heading": "A 1.5 inch barrel, and the hair must be dry",
@@ -6550,8 +6515,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "There are 5 heat settings, running from 300 to 420°F. Heat is the point of a thermal brush, and the top number is high. Five steps means you are not stuck on a single output, but you are still inside that band. Nothing here claims a cool shot or a sixth setting."
         },
         {
-          "heading": "Fifty dollars, unpinned",
-          "body": "The price hint is $50. About $50 is a recent look at Wavytalk Thermal Brush 1.5″ Heated Round Brush for, and the cart can show another number. The dry-hair rule and the 1.5 inch barrel do not change with the price."
+          "heading": "Check the selected version",
+          "body": "1.5 inch barrel, 5 heat settings (300-420°F), dry hair only. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6569,14 +6534,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. The listing says dry hair only."
       },
       {
-        "q": "Is $50 guaranteed?",
-        "a": "No. About $50 is a recent look at Wavytalk Thermal Brush 1.5″ Heated Round Brush for, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "Your hair is still wet",
-      "Check the live page still matches this limit: 1.5 inch barrel, 5 heat settings (300-420°F), dry hair only",
-      "About $50 can move before you check out."
+      "Check the live page still matches this limit: 1.5 inch barrel, 5 heat settings (300-420°F), dry hair only"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6587,10 +6551,9 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "tresemm-tresemm-rich-moisture-shampoo-conditioner-set",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "TRESemmé Rich Moisture Shampoo & Conditioner Set is 16.5 oz each in a 2-pack, a scented Rich Moisture pair with hyaluronic acid. Eleven dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "TRESemmé Rich Moisture Shampoo & Conditioner Set is 16.5 oz each in a 2-pack, a scented Rich Moisture pair with hyaluronic acid.",
       "love": [
-        "Hyaluronic acid is named on a large 2-pack, not hidden in a travel set",
-        "16.5 oz each is a lot of wash for the $11 snapshot"
+        "Hyaluronic acid is named on a large 2-pack, not hidden in a travel set"
       ],
       "caveats": [
         "Choose a fragrance-free wash if you prefer a neutral base for perfume.",
@@ -6607,7 +6570,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Sixteen and a half ounces, twice",
-      "dek": "About $11. 16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
+      "dek": "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
       "sections": [
         {
           "heading": "Sixteen and a half ounces, twice",
@@ -6618,8 +6581,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The TRESemmé formula has a scent. Choose a fragrance-free wash if you prefer a neutral base for perfume."
         },
         {
-          "heading": "Eleven dollars, a snapshot",
-          "body": "The price hint is $11. About $11 is a recent look at TRESemmé Rich Moisture Shampoo & Conditioner Set, and the cart can show another number. Two 16.5 oz bottles at a movable price are still two 16.5 oz bottles."
+          "heading": "Check the selected version",
+          "body": "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6637,14 +6600,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The TRESemmé formula has a scent. Choose a fragrance-free wash if you prefer a neutral base for perfume."
       },
       {
-        "q": "Is $11 a promise?",
-        "a": "No. About $11 is a recent look at TRESemmé Rich Moisture Shampoo & Conditioner Set, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need an unscented set",
-      "Check the live page still matches this limit: 16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
-      "About $11 can move before you check out."
+      "Check the live page still matches this limit: 16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6655,7 +6617,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "pantene-pantene-shampoo-conditioner-set-daily-moisture-renewal",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Pantene Daily Moisture Renewal shampoo and conditioner set totals 52.8 fl oz and is labeled for dry, color-treated, straight-to-curly hair. Nineteen dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Pantene Daily Moisture Renewal shampoo and conditioner set totals 52.8 fl oz and is labeled for dry, color-treated, straight-to-curly hair.",
       "love": [
         "52.8 fl oz total is a bulk fill, not a weekender",
         "The hair brief is wide: dry, color-treated, and straight through curly"
@@ -6675,7 +6637,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "52.8 fl oz, stated as a total",
-      "dek": "About $19. 52.8 fl oz total, for dry, color-treated, straight-to-curly hair",
+      "dek": "52.8 fl oz total, for dry, color-treated, straight-to-curly hair",
       "sections": [
         {
           "heading": "52.8 fl oz, stated as a total",
@@ -6686,8 +6648,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The set is for dry, color-treated, straight-to-curly hair. That is a wide net: color-treated is called out, and the texture line runs from straight to curly. It does not name a scent. Daily Moisture Renewal is the variant, which tells you moisture is the brief, not volume and not a scalp treatment."
         },
         {
-          "heading": "Nineteen dollars, movable",
-          "body": "The price hint is $19. About $19 is a recent look at Pantene Shampoo & Conditioner Set, and the cart can show another number. Bulk ounces at a soft number are still 52.8 fl oz total when the price jumps."
+          "heading": "Check the selected version",
+          "body": "52.8 fl oz total, for dry, color-treated, straight-to-curly hair. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6705,14 +6667,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. It gives a total."
       },
       {
-        "q": "Is $19 locked in?",
-        "a": "No. About $19 is a recent look at Pantene Shampoo & Conditioner Set, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need a tiny bottle or a published scent",
-      "Check the live page still matches this limit: 52.8 fl oz total, for dry, color-treated, straight-to-curly hair",
-      "About $19 can move before you check out."
+      "Check the live page still matches this limit: 52.8 fl oz total, for dry, color-treated, straight-to-curly hair"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6723,7 +6684,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "e-l-f-e-l-f-instant-lift",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "e.l.f. Instant Lift Brow Pencil in shade Blonde is 0.01 oz, and it is wrong for dark brown or black hair. Four dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "e.l.f. Instant Lift Brow Pencil in shade Blonde is 0.01 oz, and it is wrong for dark brown or black hair.",
       "love": [
         "Blonde is named before you buy a brow pencil that could ghost on darker hair",
         "0.01 oz is a small, cheap-to-try pencil if blonde is actually your match"
@@ -6734,7 +6695,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "bestFor": [
         "Blonde hair that needs a blonde brow pencil",
-        "A low snapshot price on a 0.01 oz pencil you will use up or lose"
+        "A 0.01 oz pencil that fits in a small makeup pouch"
       ],
       "skipIf": [
         "Your hair is dark brown or black",
@@ -6743,7 +6704,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Blonde, and the listing names who should pass",
-      "dek": "About $4. 0.01 oz, shade Blonde",
+      "dek": "0.01 oz, shade Blonde",
       "sections": [
         {
           "heading": "Blonde, and the listing names who should pass",
@@ -6754,8 +6715,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "0.01 oz is the entire pencil content listed. Instant Lift is the product name, not a result about the brow sitting higher. You are choosing a blonde pencil of that tiny fill, for hair that is not dark brown or black."
         },
         {
-          "heading": "Four dollars, not a vow",
-          "body": "The price hint is $4. About $4 is a recent look at e.l.f. Instant Lift Brow Pencil, and the cart can show another number. The shade will still be Blonde if the price twitches."
+          "heading": "Check the selected version",
+          "body": "0.01 oz, shade Blonde. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6773,14 +6734,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "0.01 oz."
       },
       {
-        "q": "Is $4 the checkout price?",
-        "a": "About $4 is a recent look at e.l.f. Instant Lift Brow Pencil, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "Your hair is dark brown or black",
-      "Check the live page still matches this limit: 0.01 oz, shade Blonde",
-      "About $4 can move before you check out."
+      "Check the live page still matches this limit: 0.01 oz, shade Blonde"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6791,7 +6751,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "l-oreal-paris-l-oreal-paris-elvive-hyaluron",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "L'Oreal Paris Elvive Hyaluron Plump Shampoo and Conditioner Set is 53 Fl Oz for dry or dehydrated hair, and it is wrong for anyone who dislikes a lightweight, non-greasy finish. Seventeen dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "L'Oreal Paris Elvive Hyaluron Plump Shampoo and Conditioner Set is 53 Fl Oz for dry or dehydrated hair, and it is wrong for anyone who dislikes a lightweight, non-greasy finish.",
       "love": [
         "53 Fl Oz is a large set aimed at dry, dehydrated hair",
         "The listing admits the finish is lightweight and non-greasy, so heavy-cream seekers can leave"
@@ -6811,7 +6771,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Fifty-three fluid ounces for dry hair",
-      "dek": "About $17. 53 Fl Oz, for dry/dehydrated hair",
+      "dek": "53 Fl Oz, for dry/dehydrated hair",
       "sections": [
         {
           "heading": "Fifty-three fluid ounces for dry hair",
@@ -6822,8 +6782,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The listing says the set is wrong for people who dislike a lightweight, non-greasy finish. If you want a wash that feels coated or oily, this is the wrong pair. Plump does not override that finish note, and it is not a clinical thickening result."
         },
         {
-          "heading": "Seventeen dollars, a snapshot",
-          "body": "The price hint is $17. About $17 is a recent look at L'Oreal Paris Elvive Hyaluron Plump Shampoo and Conditioner Set, and the cart can show another number. Fifty-three fluid ounces remain the fill either way."
+          "heading": "Check the selected version",
+          "body": "53 Fl Oz, for dry/dehydrated hair. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6841,14 +6801,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "A lightweight, non-greasy finish. Skip it if that is what you dislike."
       },
       {
-        "q": "Is $17 fixed?",
-        "a": "No. About $17 is a recent look at L'Oreal Paris Elvive Hyaluron Plump Shampoo and Conditioner Set, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike a lightweight, non-greasy finish",
-      "Check the live page still matches this limit: 53 Fl Oz, for dry/dehydrated hair",
-      "About $17 can move before you check out."
+      "Check the live page still matches this limit: 53 Fl Oz, for dry/dehydrated hair"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6859,7 +6818,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "l-or-al-paris-l-or-al-paris",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "L'Oréal Paris Voluminous Original Mascara in Blackest Black is 0.28 fl. oz. Nine dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "L'Oréal Paris Voluminous Original Mascara in Blackest Black is 0.28 fl. oz.",
       "love": [
         "Blackest Black is a specific shade name, not a soft black",
         "0.28 fl. oz. is a clear tube size on a classic mascara name"
@@ -6879,7 +6838,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Blackest Black, 0.28 fl. oz.",
-      "dek": "About $9. 0.28 fl. oz., Blackest Black shade",
+      "dek": "0.28 fl. oz., Blackest Black shade",
       "sections": [
         {
           "heading": "Blackest Black, 0.28 fl. oz.",
@@ -6890,8 +6849,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Voluminous is the mascara's name. These facts do not include a lash count, a tubing claim, or a waterproof line. Do not add them. What you can say is 0.28 fl. oz. of Blackest Black under the Original name."
         },
         {
-          "heading": "Nine dollars that Amazon can rewrite",
-          "body": "The price hint is $9. About $9 is a recent look at L'Oréal Paris Voluminous Original Mascara, and the cart can show another number. Blackest Black does not become more black if the price falls."
+          "heading": "Check the selected version",
+          "body": "0.28 fl. oz., Blackest Black shade. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6909,14 +6868,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. Waterproof is not in this product's name or tagline."
       },
       {
-        "q": "Is $9 a promise?",
-        "a": "No. About $9 is a recent look at L'Oréal Paris Voluminous Original Mascara, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need a brown mascara",
-      "Check the live page still matches this limit: 0.28 fl. oz., Blackest Black shade",
-      "About $9 can move before you check out."
+      "Check the live page still matches this limit: 0.28 fl. oz., Blackest Black shade"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6927,7 +6885,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "l-oreal-paris-l-oreal-paris-everpure-moisture",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "L'Oreal Paris EverPure Moisture Shampoo and Conditioner Set is a 17 fl oz set with a rosemary botanicals scent. Eighteen dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "L'Oreal Paris EverPure Moisture Shampoo and Conditioner Set is a 17 fl oz set with a rosemary botanicals scent.",
       "love": [
         "Rosemary botanicals is the named scent, not a vague fresh claim",
         "17 fl oz set is a modest pair if you do not want a gallon of moisture wash"
@@ -6947,7 +6905,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Seventeen fluid ounces and rosemary",
-      "dek": "About $18. 17 fl oz set, rosemary botanicals scent",
+      "dek": "17 fl oz set, rosemary botanicals scent",
       "sections": [
         {
           "heading": "Seventeen fluid ounces and rosemary",
@@ -6958,8 +6916,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Rosemary botanicals will read green and herbal to a lot of noses. If that is the shower you want, the set is coherent: moisture, rosemary, 17 fl oz. If you wanted coconut, vanilla, or no perfume at all, nothing else in the name rescues the scent."
         },
         {
-          "heading": "Eighteen dollars, unfixed",
-          "body": "The price hint is $18. About $18 is a recent look at L'Oreal Paris EverPure Moisture Shampoo and Conditioner Set, and the cart can show another number. The rosemary line on the label will not rewrite itself when the price does."
+          "heading": "Check the selected version",
+          "body": "17 fl oz set, rosemary botanicals scent. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -6977,14 +6935,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The name says shampoo and conditioner set."
       },
       {
-        "q": "Is $18 locked?",
-        "a": "No. About $18 is a recent look at L'Oreal Paris EverPure Moisture Shampoo and Conditioner Set, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike rosemary botanicals",
-      "Check the live page still matches this limit: 17 fl oz set, rosemary botanicals scent",
-      "About $18 can move before you check out."
+      "Check the live page still matches this limit: 17 fl oz set, rosemary botanicals scent"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -6995,18 +6952,18 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "ouai-ouai-fine-hair-shampoo-conditioner-set",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "OUAI Fine Hair Shampoo and Conditioner Set is a 10 oz, sulfate-free volumizing formula, and it is the wrong set for thick or coily hair. Sixty-four dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "OUAI Fine Hair Shampoo and Conditioner Set is a 10 oz, sulfate-free volumizing formula, and it is the wrong set for thick or coily hair.",
       "love": [
         "Fine Hair is the formula name, sulfate-free, with volumizing in the brief",
         "The mismatch for thick and coily hair is printed, not implied"
       ],
       "caveats": [
-        "10 oz is a small set next to a $64 snapshot",
-        "Volumizing is a formula word, not a proof your hair will look fuller"
+        "Volumizing is a formula word, not a proof your hair will look fuller",
+        "Compare the cost per ounce of shampoo and conditioner separately if you finish one faster."
       ],
       "bestFor": [
         "Fine hair that wants a sulfate-free volumizing shampoo and conditioner",
-        "Someone who accepts a 10 oz set at a high price hint"
+        "Someone comfortable with the 10 oz size"
       ],
       "skipIf": [
         "Your hair is thick or coily",
@@ -7015,15 +6972,15 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Ten ounces, built for fine hair",
-      "dek": "About $64. 10 oz, Fine Hair (volumizing) formula, sulfate-free",
+      "dek": "10 oz, Fine Hair (volumizing) formula, sulfate-free",
       "sections": [
         {
           "heading": "Ten ounces, built for fine hair",
           "body": "OUAI Fine Hair Shampoo and Conditioner Set is 10 oz. The formula is named Fine Hair and described as volumizing, and it is sulfate-free. The listing then draws a hard line: wrong for thick or coily hair types. That is the filter. Fine hair is the audience. Thick and coily hair are told to look elsewhere."
         },
         {
-          "heading": "The price hint is the loud number",
-          "body": "Sixty-four dollars is attached to 10 oz. Whether that feels steep is your call, but the price hint is a snapshot Amazon can change, not a promise. A later cart can fall or climb. The bottles do not become a liter because the number looks luxury-coded."
+          "heading": "Check the selected version",
+          "body": "10 oz, Fine Hair (volumizing) formula, sulfate-free. Match these details to the selected listing before ordering."
         },
         {
           "heading": "Sulfate-free does not widen the hair type",
@@ -7045,14 +7002,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "10 oz."
       },
       {
-        "q": "Is $64 the price I will pay?",
-        "a": "About $64 is a recent look at OUAI Fine Hair Shampoo and Conditioner Set, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "Your hair is thick or coily",
-      "Check the live page still matches this limit: 10 oz, Fine Hair (volumizing) formula, sulfate-free",
-      "About $64 can move before you check out."
+      "Check the live page still matches this limit: 10 oz, Fine Hair (volumizing) formula, sulfate-free"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7063,14 +7019,14 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "grande-cosmetics-grande-cosmetics-grandelash-md-lash-enhancing",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum in this listing is a 1 mL, 6-week starter, not the full-size 3-month supply. Thirty-six dollars is a snapshot Amazon can change, not a promise of longer lashes.",
+      "verdict": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum in this listing is a 1 mL, 6-week starter, not the full-size 3-month supply.",
       "love": [
         "The 6-week starter is labeled against the 3-month full size, so the limit is honest",
         "1 mL tells you this is the short supply before you treat it like a season of product"
       ],
       "caveats": [
         "Enhancing is a name, not a lash result",
-        "You pay a $36 snapshot for a starter, not for the 3-month bottle"
+        "The starter size is smaller than the three-month supply."
       ],
       "bestFor": [
         "Someone who wants to try GrandeLASH-MD for 6 weeks before the full-size supply",
@@ -7083,7 +7039,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "One milliliter, six weeks, called a starter",
-      "dek": "About $36. 1 mL, 6-week starter supply",
+      "dek": "1 mL, 6-week starter supply",
       "sections": [
         {
           "heading": "One milliliter, six weeks, called a starter",
@@ -7091,7 +7047,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Enhancing is not a clinical sentence",
-          "body": "Lash Enhancing Serum is the product name. These facts do not show a measured lash change, and a serum is not a cure. What they show is a 6-week starter of 1 mL, priced as a snapshot of $36 that Amazon can change, not a promise."
+          "body": "Lash Enhancing Serum is the product name. These facts do not show a measured lash change, and a serum is not a cure."
         },
         {
           "heading": "Starter versus the 3-month bottle",
@@ -7113,14 +7069,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. It is wrong for shoppers who want that full-size supply."
       },
       {
-        "q": "Does $36 buy a lash result?",
-        "a": "No. Thirty-six dollars is a snapshot Amazon can change, not a promise, and enhancing is the product name."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want the full-size 3-month supply",
-      "Check the live page still matches this limit: 1 mL, 6-week starter supply",
-      "About $36 can move before you check out."
+      "Check the live page still matches this limit: 1 mL, 6-week starter supply"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7131,18 +7086,17 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "wet-n-wild-wet-n-wild-mega-last",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "wet n wild Mega Last Breakup Proof is a Blackest Black retractable gel with a 16-hour wear line and a waterproof satin gel finish. Two dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "wet n wild Mega Last Breakup Proof is a Blackest Black retractable gel with a 16-hour wear line and a waterproof satin gel finish.",
       "love": [
         "Blackest Black, waterproof, and a satin gel finish are all stated",
-        "The wear line says 16 hours, and the price hint is about as low as a retractable gel gets"
+        "The retractable gel carries a 16-hour wear claim"
       ],
       "caveats": [
         "A satin finish still catches light along the lash line.",
         "Sixteen hours and waterproof gel is a commitment if you wanted a soft pencil you remove in one swipe"
       ],
       "bestFor": [
-        "Someone who wants a waterproof satin gel in Blackest Black",
-        "A retractable gel at a $2 snapshot when 16-hour wear is welcome"
+        "Someone who wants a waterproof satin gel in Blackest Black"
       ],
       "skipIf": [
         "You do not want a waterproof formula",
@@ -7151,7 +7105,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Retractable, waterproof, satin",
-      "dek": "About $2. Blackest Black shade, 16-hour wear, waterproof satin gel finish",
+      "dek": "Blackest Black shade, 16-hour wear, waterproof satin gel finish",
       "sections": [
         {
           "heading": "Retractable, waterproof, satin",
@@ -7162,8 +7116,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Check the shade swatch in daylight. A satin finish still catches light along the lash line."
         },
         {
-          "heading": "Two dollars, still not a contract",
-          "body": "The price hint is $2. About $2 is a recent look at wet n wild Mega Last Breakup Proof Waterproof Retractable Gel, and the cart can show another number. A tiny number does not add a shade or cancel the waterproof line."
+          "heading": "Check the selected version",
+          "body": "Blackest Black shade, 16-hour wear, waterproof satin gel finish. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7181,14 +7135,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Yes. Retractable gel is in the product name."
       },
       {
-        "q": "Is $2 guaranteed?",
-        "a": "No. About $2 is a recent look at wet n wild Mega Last Breakup Proof Waterproof Retractable Gel, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You do not want a waterproof formula",
-      "Check the live page still matches this limit: Blackest Black shade, 16-hour wear, waterproof satin gel finish",
-      "About $2 can move before you check out."
+      "Check the live page still matches this limit: Blackest Black shade, 16-hour wear, waterproof satin gel finish"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7199,7 +7152,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "dyson-dyson-supersonic-origin-hair-dryer",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Dyson Supersonic Origin is a 1600 W dryer with 4 heat settings up to 212°F and only one styling concentrator attachment. Four hundred dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Dyson Supersonic Origin is a 1600 W dryer with 4 heat settings up to 212°F and only one styling concentrator attachment.",
       "love": [
         "1600 W and a 212°F ceiling are printed, along with 4 heat settings",
         "The attachment limit is specific: only 1 styling concentrator"
@@ -7219,7 +7172,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Sixteen hundred watts, four heats, one nozzle",
-      "dek": "About $400. 1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wron",
+      "dek": "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wron",
       "sections": [
         {
           "heading": "Sixteen hundred watts, four heats, one nozzle",
@@ -7230,8 +7183,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The Origin kit includes a concentrator. Check the box contents if you usually style curls with a diffuser."
         },
         {
-          "heading": "Four hundred dollars, photographed once",
-          "body": "The price hint is $400. About $400 is a recent look at Dyson Supersonic Origin Hair Dryer, and the cart can show another number. A dryer this expensive in the hint can move a lot, and you would still be getting one concentrator."
+          "heading": "Check the selected version",
+          "body": "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wron. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7249,14 +7202,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Only 1 styling concentrator."
       },
       {
-        "q": "Is $400 the price I will pay?",
-        "a": "About $400 is a recent look at Dyson Supersonic Origin Hair Dryer, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need more than one styling attachment in the box",
-      "Check the live page still matches this limit: 1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wron",
-      "About $400 can move before you check out."
+      "Check the live page still matches this limit: 1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wron"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7267,7 +7219,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "mielle-organics-mielle-organics-rosemary-mint-hair-oil",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Mielle Organics Rosemary Mint Hair Oil with Biotin is a 2 oz oil in a rosemary mint scent, wrong for anyone who dislikes herbal mint fragrance. Nine dollars is a snapshot Amazon can change, not a promise of growth.",
+      "verdict": "Mielle Organics Rosemary Mint Hair Oil with Biotin is a 2 oz oil in a rosemary mint scent, wrong for anyone who dislikes herbal mint fragrance.",
       "love": [
         "Two ounces of a named rosemary mint oil is easy to judge by scent before you commit",
         "Biotin is on the label, so you know which Mielle oil this is"
@@ -7287,7 +7239,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Two ounces of rosemary mint",
-      "dek": "About $9. 2 oz, rosemary mint scent",
+      "dek": "2 oz, rosemary mint scent",
       "sections": [
         {
           "heading": "Two ounces of rosemary mint",
@@ -7298,8 +7250,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "With Biotin is on the product. It does not document growth, thickness, or a medical change. The oil is a 2 oz rosemary mint leave-on style product in the facts you have. Herbal mint is the part a shopper can reject without debating biotin at all."
         },
         {
-          "heading": "Nine dollars, movable",
-          "body": "The price hint is $9. About $9 is a recent look at Mielle Organics Rosemary Mint Hair Oil with Biotin, and the cart can show another number. The scent warning stays even if the oil looks inexpensive."
+          "heading": "Check the selected version",
+          "body": "2 oz, rosemary mint scent. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7317,14 +7269,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. Biotin is named on the product. The listing does not show a growth result."
       },
       {
-        "q": "Is $9 fixed?",
-        "a": "No. About $9 is a recent look at Mielle Organics Rosemary Mint Hair Oil with Biotin, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike herbal mint fragrance",
-      "Check the live page still matches this limit: 2 oz, rosemary mint scent",
-      "About $9 can move before you check out."
+      "Check the live page still matches this limit: 2 oz, rosemary mint scent"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7335,7 +7286,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "chi-chi-original-1-ceramic-hair-straightener-flat",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "CHI Original 1 inch Ceramic Hair Straightener is a flat iron with 1 inch ceramic floating plates and a fixed heat setting on an analog on/off switch. Forty-four dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "CHI Original 1 inch Ceramic Hair Straightener is a flat iron with 1 inch ceramic floating plates and a fixed heat setting on an analog on/off switch.",
       "love": [
         "One-inch ceramic floating plates are a classic iron width, plainly stated",
         "The control is simple: analog on/off and a fixed heat setting"
@@ -7355,7 +7306,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "One inch, ceramic, floating",
-      "dek": "About $44. 1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
+      "dek": "1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
       "sections": [
         {
           "heading": "One inch, ceramic, floating",
@@ -7366,8 +7317,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Choose this CHI for a simple straightening routine. Look for adjustable heat if you alternate between delicate sections and thicker hair."
         },
         {
-          "heading": "Forty-four dollars, a snapshot",
-          "body": "The price hint is $44. About $44 is a recent look at CHI Original 1\\\" Ceramic Hair Straightener Flat Iron, and the cart can show another number. Simplicity is what the $44 hint is attached to, not a menu of temperatures."
+          "heading": "Check the selected version",
+          "body": "1 inch ceramic floating plates, fixed heat setting with analog on/off switch. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7385,14 +7336,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. It is a flat iron hair straightener."
       },
       {
-        "q": "Is $44 guaranteed?",
-        "a": "No. About $44 is a recent look at CHI Original 1\\\" Ceramic Hair Straightener Flat Iron, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need several heat choices",
-      "Check the live page still matches this limit: 1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
-      "About $44 can move before you check out."
+      "Check the live page still matches this limit: 1 inch ceramic floating plates, fixed heat setting with analog on/off switch"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7403,7 +7353,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "babylisspro-babylisspro-nano-titanium-mini-flat-iron-hair",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "BaBylissPRO Nano Titanium Mini Flat Iron has 0.5-inch plates and a single 430°F heat setting, and it is wrong for long thick hair. Forty-five dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "BaBylissPRO Nano Titanium Mini Flat Iron has 0.5-inch plates and a single 430°F heat setting, and it is wrong for long thick hair.",
       "love": [
         "Half-inch plates make this a mini iron with a clear job",
         "The single 430°F setting is stated, so you know there is no lower click"
@@ -7423,7 +7373,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Half-inch plates, one temperature",
-      "dek": "About $45. 0.5-inch plates, single 430°F heat setting",
+      "dek": "0.5-inch plates, single 430°F heat setting",
       "sections": [
         {
           "heading": "Half-inch plates, one temperature",
@@ -7434,8 +7384,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The listing says this iron is wrong for long thick hair. A 0.5-inch plate on a lot of long, dense hair is the mismatch they are pointing at. If your hair is short, or you only need the mini for detail, the warning is not about you. If your hair is long and thick, believe the tagline."
         },
         {
-          "heading": "Forty-five dollars can slide",
-          "body": "The price hint is $45. About $45 is a recent look at BaBylissPRO Nano Titanium Mini Flat Iron Hair Straightener, and the cart can show another number. The plates stay 0.5 inch and the heat stays a single 430°F."
+          "heading": "Check the selected version",
+          "body": "0.5-inch plates, single 430°F heat setting. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7453,14 +7403,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Long thick hair."
       },
       {
-        "q": "Is $45 a promise?",
-        "a": "No. About $45 is a recent look at BaBylissPRO Nano Titanium Mini Flat Iron Hair Straightener, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You have long thick hair",
-      "Check the live page still matches this limit: 0.5-inch plates, single 430°F heat setting",
-      "About $45 can move before you check out."
+      "Check the live page still matches this limit: 0.5-inch plates, single 430°F heat setting"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7471,7 +7420,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "eos-eos-cashmere-body-mist-vanilla",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "eos Cashmere Body Mist in Vanilla is 6 fl oz of Vanilla Cashmere, and it is wrong for anyone who dislikes sweet gourmand vanilla. Thirteen dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "eos Cashmere Body Mist in Vanilla is 6 fl oz of Vanilla Cashmere, and it is wrong for anyone who dislikes sweet gourmand vanilla.",
       "love": [
         "Vanilla Cashmere is named, with sweet gourmand vanilla called out as the risk",
         "6 fl oz is a modest mist, not a giant body spray"
@@ -7491,7 +7440,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Six ounces of Vanilla Cashmere",
-      "dek": "About $13. 6 fl oz, Vanilla Cashmere scent",
+      "dek": "6 fl oz, Vanilla Cashmere scent",
       "sections": [
         {
           "heading": "Six ounces of Vanilla Cashmere",
@@ -7502,8 +7451,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The format is a body mist. Nothing here assigns an eau de parfum concentration or a note pyramid beyond Vanilla Cashmere and that sweet gourmand warning. Spray it as a body mist of that scent, in a 6 fl oz bottle."
         },
         {
-          "heading": "Thirteen dollars, not pinned",
-          "body": "The price hint is $13. About $13 is a recent look at eos Cashmere Body Mist- Vanilla, and the cart can show another number. Liking vanilla still matters more than catching the number on a given day."
+          "heading": "Check the selected version",
+          "body": "6 fl oz, Vanilla Cashmere scent. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7521,14 +7470,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Vanilla Cashmere."
       },
       {
-        "q": "Is $13 locked?",
-        "a": "No. About $13 is a recent look at eos Cashmere Body Mist- Vanilla, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike sweet gourmand vanilla",
-      "Check the live page still matches this limit: 6 fl oz, Vanilla Cashmere scent",
-      "About $13 can move before you check out."
+      "Check the live page still matches this limit: 6 fl oz, Vanilla Cashmere scent"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7539,7 +7487,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "sol-de-janeiro-sol-de-janeiro-cheirosa-40",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Sol de Janeiro Cheirosa 40 Hair & Body Fragrance Mist is 240 ml (8.1 fl oz) and smells of amber plum, jasmine, and vanilla. Thirty-nine dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Sol de Janeiro Cheirosa 40 Hair & Body Fragrance Mist is 240 ml (8.1 fl oz) and smells of amber plum, jasmine, and vanilla.",
       "love": [
         "The notes are specific: amber plum, jasmine, and vanilla",
         "8.1 fl oz is a generous hair-and-body mist"
@@ -7559,7 +7507,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Amber plum, jasmine, vanilla",
-      "dek": "About $39. 240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
+      "dek": "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
       "sections": [
         {
           "heading": "Amber plum, jasmine, vanilla",
@@ -7570,8 +7518,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Amber plum and vanilla give Cheirosa 40 a sweeter profile. If you prefer crisp citrus, sample the mist before buying the large bottle."
         },
         {
-          "heading": "Thirty-nine dollars, a snapshot",
-          "body": "The price hint is $39. About $39 is a recent look at Sol de Janeiro Cheirosa 40 Hair & Body Fragrance Mist, and the cart can show another number. Cheirosa 40's fill stays 240 ml whether the cart agrees with that hint."
+          "heading": "Check the selected version",
+          "body": "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla). Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7589,14 +7537,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The name says hair and body fragrance mist."
       },
       {
-        "q": "Is $39 guaranteed?",
-        "a": "No. About $39 is a recent look at Sol de Janeiro Cheirosa 40 Hair & Body Fragrance Mist, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "Those three notes are not your scent",
-      "Check the live page still matches this limit: 240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
-      "About $39 can move before you check out."
+      "Check the live page still matches this limit: 240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7607,7 +7554,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "bella-vita-luxury-bellavita-luxury-honey-oud-eau",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Bella Vita Luxury Honey Oud Eau de Parfum is 100 ml (3.4 fl oz) of Honey Oud, and it is wrong for anyone who dislikes sweet gourmand oud. Twenty-one dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Bella Vita Luxury Honey Oud Eau de Parfum is 100 ml (3.4 fl oz) of Honey Oud, and it is wrong for anyone who dislikes sweet gourmand oud.",
       "love": [
         "Honey Oud is an eau de parfum at a full 100 ml, not a mist sample",
         "Sweet gourmand oud is named as the reason to skip"
@@ -7627,7 +7574,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Honey Oud, 100 ml, eau de parfum",
-      "dek": "About $21. 100 ml (3.4 fl oz), scent Honey Oud",
+      "dek": "100 ml (3.4 fl oz), scent Honey Oud",
       "sections": [
         {
           "heading": "Honey Oud, 100 ml, eau de parfum",
@@ -7638,8 +7585,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The listing says it is wrong for people who dislike sweet gourmand oud scents. Honey plus oud, in this telling, sits on the sweet gourmand side. If you like oud only when it is dry, smoky, or unsweetened, this bottle is the mismatch."
         },
         {
-          "heading": "Twenty-one dollars can move",
-          "body": "The price hint is $21. About $21 is a recent look at Bella Vita Luxury Bellavita Luxury Honey Oud Eau de Parfum, and the cart can show another number. A 100 ml EDP at a soft hint is still Honey Oud."
+          "heading": "Check the selected version",
+          "body": "100 ml (3.4 fl oz), scent Honey Oud. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7657,14 +7604,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who dislike sweet gourmand oud scents."
       },
       {
-        "q": "Is $21 a promise?",
-        "a": "No. About $21 is a recent look at Bella Vita Luxury Bellavita Luxury Honey Oud Eau de Parfum, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike sweet gourmand oud scents",
-      "Check the live page still matches this limit: 100 ml (3.4 fl oz), scent Honey Oud",
-      "About $21 can move before you check out."
+      "Check the live page still matches this limit: 100 ml (3.4 fl oz), scent Honey Oud"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7675,10 +7621,10 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "bodycology-bodycology-long-lasting-fragrance-body-mist-cherry",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Bodycology Long-Lasting Fragrance Body Mist in Cherry Blossom is 8 fl oz of a sweet floral, and it is wrong for anyone who dislikes sweet floral fragrances. Five dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Bodycology Long-Lasting Fragrance Body Mist in Cherry Blossom is 8 fl oz of a sweet floral, and it is wrong for anyone who dislikes sweet floral fragrances.",
       "love": [
         "Cherry Blossom is named as a floral, and the bottle is a full 8 fl oz",
-        "Long-lasting is in the name while the price hint stays very low"
+        "The bottle is labeled long-lasting"
       ],
       "caveats": [
         "Sweet floral is exactly who the listing tells to leave",
@@ -7686,7 +7632,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "bestFor": [
         "Someone who wants a sweet cherry-blossom body mist in an 8 fl oz bottle",
-        "A low snapshot price on a floral mist you already know you like"
+        "A familiar floral mist for everyday use"
       ],
       "skipIf": [
         "You dislike sweet floral fragrances",
@@ -7695,7 +7641,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Cherry blossom, eight ounces, sweet floral",
-      "dek": "About $5. 8 fl oz, Cherry Blossom floral scent",
+      "dek": "8 fl oz, Cherry Blossom floral scent",
       "sections": [
         {
           "heading": "Cherry blossom, eight ounces, sweet floral",
@@ -7706,8 +7652,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Long-Lasting sits in the product name. No hour count is printed. Treat the phrase as the line's claim for an 8 fl oz body mist, not as your afternoon measured in advance. Cherry Blossom is the part you can accept or refuse today."
         },
         {
-          "heading": "Five dollars, still a snapshot",
-          "body": "The price hint is $5. About $5 is a recent look at Bodycology Long-Lasting Fragrance Body Mist, and the cart can show another number. Cheap-looking and sweet floral can both be true."
+          "heading": "Check the selected version",
+          "body": "8 fl oz, Cherry Blossom floral scent. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7725,14 +7671,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who dislike sweet floral fragrances."
       },
       {
-        "q": "Is $5 locked?",
-        "a": "No. About $5 is a recent look at Bodycology Long-Lasting Fragrance Body Mist, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike sweet floral fragrances",
-      "Check the live page still matches this limit: 8 fl oz, Cherry Blossom floral scent",
-      "About $5 can move before you check out."
+      "Check the live page still matches this limit: 8 fl oz, Cherry Blossom floral scent"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7743,7 +7688,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "dossier-dossier-ambery-saffron-inspired-by-baccarat-rouge",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Dossier Ambery Saffron, named as inspired by Baccarat Rouge, is 1.7 fl oz (50 ml) of a unisex amber-woody scent with saffron, amber wood, and leather. Thirty-nine dollars is a snapshot Amazon can change, not a promise it matches another perfume.",
+      "verdict": "Dossier Ambery Saffron, named as inspired by Baccarat Rouge, is 1.7 fl oz (50 ml) of a unisex amber-woody scent with saffron, amber wood, and leather.",
       "love": [
         "The notes that are finished are saffron, amber wood, and leather",
         "Unisex amber-woody is the structure, in a 50 ml bottle"
@@ -7763,7 +7708,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Saffron, amber wood, leather",
-      "dek": "About $39. 1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather,",
+      "dek": "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather,",
       "sections": [
         {
           "heading": "Saffron, amber wood, leather",
@@ -7774,8 +7719,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The name says Inspired by Baccarat Rouge. That is a positioning line. These facts do not show a similarity score, a side-by-side, or a shared formula. Buy Ambery Saffron for the amber-woody notes that are printed, in a 50 ml bottle, or skip it."
         },
         {
-          "heading": "Thirty-nine dollars, movable",
-          "body": "The price hint is $39. About $39 is a recent look at Dossier Ambery Saffron - Inspired by Baccarat Rouge, and the cart can show another number. The inspiration phrase will not become proof if the price looks like a bargain."
+          "heading": "Check the selected version",
+          "body": "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather,. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7793,14 +7738,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The name says inspired by. The listing does not show that the two are the same."
       },
       {
-        "q": "Is $39 fixed?",
-        "a": "No. About $39 is a recent look at Dossier Ambery Saffron - Inspired by Baccarat Rouge, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike saffron, amber wood, or leather",
-      "Check the live page still matches this limit: 1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather,",
-      "About $39 can move before you check out."
+      "Check the live page still matches this limit: 1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather,"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7811,7 +7755,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "victoria-s-secret-victoria-s-secret-body-fragrance",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Victoria's Secret Pure Seduction body fragrance mist is 8.4 fl oz of a fruity floral built from casaba melon, red plum, and freesia. Seventeen dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Victoria's Secret Pure Seduction body fragrance mist is 8.4 fl oz of a fruity floral built from casaba melon, red plum, and freesia.",
       "love": [
         "The fruit and flower notes are named, not just 'fruity'",
         "8.4 fl oz is a standard full mist size for this kind of spray"
@@ -7831,7 +7775,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Melon, red plum, freesia",
-      "dek": "About $17. 8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer mus",
+      "dek": "8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer mus",
       "sections": [
         {
           "heading": "Melon, red plum, freesia",
@@ -7842,8 +7786,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The format is a body fragrance mist, not an eau de parfum in the facts given. 8.4 fl oz is the bottle. Pure Seduction is the scent name those fruits and freesia belong to. If melon-plum is too juicy, the bottle is large enough to make that mistake expensive in space if not in money."
         },
         {
-          "heading": "Seventeen dollars, a snapshot",
-          "body": "The price hint is $17. About $17 is a recent look at Victoria's Secret Body Fragrance Mist, and the cart can show another number. The notes do not get quieter if the price drops."
+          "heading": "Check the selected version",
+          "body": "8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer mus. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7861,14 +7805,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Yes. The name says body fragrance mist."
       },
       {
-        "q": "Is $17 a promise?",
-        "a": "No. About $17 is a recent look at Victoria's Secret Body Fragrance Mist, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike fruity florals",
-      "Check the live page still matches this limit: 8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer mus",
-      "About $17 can move before you check out."
+      "Check the live page still matches this limit: 8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer mus"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7879,18 +7822,17 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "victoria-s-secret-victoria-s-secret-bombshell-summer",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Victoria's Secret Bombshell Summer is an 8.4 fl oz scented mist, and it is wrong for anyone who dislikes fruity floral body mists. Sixty-eight dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Victoria's Secret Bombshell Summer is an 8.4 fl oz scented mist, and it is wrong for anyone who dislikes fruity floral body mists.",
       "love": [
         "The skip rule is clear: fruity floral body mists are the mismatch",
         "8.4 fl oz matches a full mist bottle, with Summer in the name"
       ],
       "caveats": [
-        "The $68 snapshot is high for the facts you are given, which do not add a note pyramid",
-        "Fruity floral is a category warning, not a list of fruits"
+        "Fruity floral is a category warning, not a list of fruits",
+        "Sample the summer edition before assuming it smells like the original."
       ],
       "bestFor": [
-        "Someone who already loves fruity floral body mists and wants Bombshell Summer",
-        "A shopper who knows this 8.4 fl oz scent and is watching whether $68 holds"
+        "Someone who already loves fruity floral body mists and wants Bombshell Summer"
       ],
       "skipIf": [
         "You dislike fruity floral body mists",
@@ -7899,15 +7841,15 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Summer, fruity floral, 8.4 fl oz",
-      "dek": "About $68. 8.4 fl oz, scent Bombshell Summer",
+      "dek": "8.4 fl oz, scent Bombshell Summer",
       "sections": [
         {
           "heading": "Summer, fruity floral, 8.4 fl oz",
           "body": "Victoria's Secret Bombshell Summer Scented Fragrance Mist is 8.4 fl oz. The listing does not unpack melon, plum, or any other note. It does say the mist is wrong for people who dislike fruity floral body mists. That is the whole scent brief: fruity floral, summer, body mist."
         },
         {
-          "heading": "The price hint is the unusual part",
-          "body": "The price hint is $68. About $68 is a recent look at Victoria's Secret Bombshell Summer Scented Fragrance Mist, and the cart can show another number. For an 8.4 fl oz mist with no printed note list, that number is either a moment of scarcity pricing or a reason to wait. The bottle size will not grow to justify it."
+          "heading": "Check the selected version",
+          "body": "8.4 fl oz, scent Bombshell Summer. Match these details to the selected listing before ordering."
         },
         {
           "heading": "Know the category before the name",
@@ -7929,14 +7871,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. The facts stop at Bombshell Summer and fruity floral."
       },
       {
-        "q": "Is $68 what I will pay?",
-        "a": "About $68 is a recent look at Victoria's Secret Bombshell Summer Scented Fragrance Mist, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike fruity floral body mists",
-      "Check the live page still matches this limit: 8.4 fl oz, scent Bombshell Summer",
-      "About $68 can move before you check out."
+      "Check the live page still matches this limit: 8.4 fl oz, scent Bombshell Summer"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -7947,7 +7888,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "dime-beauty-dime-beauty-7-summers-perfume-women",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "DIME Beauty 7 Summers is a 1.7 oz / 50 ml eau de toilette labeled hypoallergenic. Forty-three dollars is a snapshot Amazon can change, not a promise, and no scent notes are printed.",
+      "verdict": "DIME Beauty 7 Summers is a 1.7 oz / 50 ml eau de toilette labeled hypoallergenic.",
       "love": [
         "Eau de toilette and 50 ml are both stated, so the concentration and fill are clear",
         "Hypoallergenic is on the label for shoppers who look for that word"
@@ -7967,7 +7908,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Fifty milliliters of eau de toilette",
-      "dek": "About $43. 1.7 oz / 50 ml, Eau de Toilette (EDT), hypoallergenic",
+      "dek": "1.7 oz / 50 ml, Eau de Toilette (EDT), hypoallergenic",
       "sections": [
         {
           "heading": "Fifty milliliters of eau de toilette",
@@ -7978,8 +7919,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The tagline says hypoallergenic. That is the word on the product, not a clinical trial and not a guarantee against a reaction. No fragrance notes are provided to accept or refuse. If you do not already know 7 Summers, the specs you can check are 50 ml, EDT, and that hypoallergenic line."
         },
         {
-          "heading": "Forty-three dollars, unfixed",
-          "body": "The price hint is $43. About $43 is a recent look at DIME Beauty 7 Summers Perfume for Women, and the cart can show another number. You would still be buying 1.7 oz of an EDT."
+          "heading": "Check the selected version",
+          "body": "1.7 oz / 50 ml, Eau de Toilette (EDT), hypoallergenic. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -7997,14 +7938,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "It is the word on the label. It is not a documented medical result."
       },
       {
-        "q": "Is $43 locked?",
-        "a": "No. About $43 is a recent look at DIME Beauty 7 Summers Perfume for Women, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need a published note list before you buy",
-      "Check the live page still matches this limit: 1.7 oz / 50 ml, Eau de Toilette (EDT), hypoallergenic",
-      "About $43 can move before you check out."
+      "Check the live page still matches this limit: 1.7 oz / 50 ml, Eau de Toilette (EDT), hypoallergenic"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8015,7 +7955,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "dossier-dossier-ambery-vanilla-women-edp",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Dossier Ambery Vanilla, a women's eau de parfum, is 1.7 fl oz (50 ml) and wrong for anyone who dislikes sweet gourmand vanilla. Twenty-three dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Dossier Ambery Vanilla, a women's eau de parfum, is 1.7 fl oz (50 ml) and wrong for anyone who dislikes sweet gourmand vanilla.",
       "love": [
         "Ambery Vanilla is named as sweet gourmand vanilla, in an EDP",
         "50 ml is a clear, small-bottle size at a lower snapshot than many 50 ml perfumes"
@@ -8035,7 +7975,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Ambery vanilla, fifty milliliters, eau de parfum",
-      "dek": "About $23. 1.7 fl oz (50 ml), scent Ambery Vanilla",
+      "dek": "1.7 fl oz (50 ml), scent Ambery Vanilla",
       "sections": [
         {
           "heading": "Ambery vanilla, fifty milliliters, eau de parfum",
@@ -8046,8 +7986,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "If dessert vanilla is the smell you hunt, this 50 ml EDP is aimed at you. If vanilla only works when it is dry, smoky, or barely there, the tagline already disagrees. Women in the name is how the listing files it. The liquid measure is still 1.7 fl oz."
         },
         {
-          "heading": "Twenty-three dollars, a snapshot",
-          "body": "The price hint is $23. About $23 is a recent look at Dossier Ambery Vanilla - Women EDP, and the cart can show another number. A friendly number does not make a sweet vanilla less sweet."
+          "heading": "Check the selected version",
+          "body": "1.7 fl oz (50 ml), scent Ambery Vanilla. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8065,14 +8005,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who dislike sweet gourmand vanilla."
       },
       {
-        "q": "Is $23 guaranteed?",
-        "a": "No. About $23 is a recent look at Dossier Ambery Vanilla - Women EDP, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike sweet gourmand vanilla",
-      "Check the live page still matches this limit: 1.7 fl oz (50 ml), scent Ambery Vanilla",
-      "About $23 can move before you check out."
+      "Check the live page still matches this limit: 1.7 fl oz (50 ml), scent Ambery Vanilla"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8083,7 +8022,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "phlur-phlur-body-mist-discovery-set-of-5",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "PHLUR Body Mist Discovery Set of 5 holds 1 fl oz each of Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk, and Paradise Nectar. Forty-two dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "PHLUR Body Mist Discovery Set of 5 holds 1 fl oz each of Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk, and Paradise Nectar.",
       "love": [
         "Five one-ounce mists let you compare Vanilla Skin, Beach Skin, Heavy Cream, and Matcha Milk",
         "1 fl oz each is a real trial size, not a paper blotter"
@@ -8103,7 +8042,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Five bottles, one ounce each",
-      "dek": "About $42. 1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
+      "dek": "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
       "sections": [
         {
           "heading": "Five bottles, one ounce each",
@@ -8114,8 +8053,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Discovery means several directions at once: a vanilla skin scent, a beach skin scent, heavy cream, and matcha milk. Some of those will be wrong for you. That is the point of a set and also the waste, if you only wanted one."
         },
         {
-          "heading": "Forty-two dollars for the five",
-          "body": "The price hint is $42. About $42 is a recent look at PHLUR Body Mist Discovery Set of 5, and the cart can show another number. It covers the set of five 1 fl oz mists, not a single large bottle."
+          "heading": "Check the selected version",
+          "body": "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8133,14 +8072,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The listing gives 1 fl oz each, in a discovery set."
       },
       {
-        "q": "Is $42 fixed?",
-        "a": "No. About $42 is a recent look at PHLUR Body Mist Discovery Set of 5, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You already know you want one full bottle of a single scent",
-      "Check the live page still matches this limit: 1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
-      "About $42 can move before you check out."
+      "Check the live page still matches this limit: 1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8171,7 +8109,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Fifty milliliters, four minutes, leave it in",
-      "dek": "About $29. 1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemica",
+      "dek": "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemica",
       "sections": [
         {
           "heading": "Fifty milliliters, four minutes, leave it in",
@@ -8182,8 +8120,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "To judge whether the mask earns a place in your routine, keep your other styling products the same. Notice how easily your ends comb through and how they feel once dry. The product name alone cannot tell you how your hair will respond."
         },
         {
-          "heading": "Twenty-nine dollars, a snapshot",
-          "body": "The price hint is $29. About $29 is a recent look at K18 Leave-In Molecular Repair Hair Mask, and the cart can show another number. The 4-minute claim and the 50 ml fill are the stable parts."
+          "heading": "Check the selected version",
+          "body": "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemica. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8201,14 +8139,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "It says it repairs bleach and color, and the line continues into chemical work. That is the product's claim, not a clinical proof."
       },
       {
-        "q": "Is $29 guaranteed?",
-        "a": "No. About $29 is a recent look at K18 Leave-In Molecular Repair Hair Mask, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You wanted a traditional rinse-out mask in a big jar",
-      "Check the live page still matches this limit: 1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemica",
-      "About $29 can move before you check out."
+      "Check the live page still matches this limit: 1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemica"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8219,7 +8156,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "cerave-cerave-gentle-hydrating-shampoo-hyaluronic-acid-hair",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "CeraVe Gentle Hydrating Shampoo with Hyaluronic Acid is a 12 fl oz fragrance-free, unscented shampoo, and it is wrong if you want a scented shampoo. Nine dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "CeraVe Gentle Hydrating Shampoo with Hyaluronic Acid is a 12 fl oz fragrance-free, unscented shampoo, and it is wrong if you want a scented shampoo.",
       "love": [
         "Fragrance-free and unscented are both stated",
         "Hyaluronic acid is in the name on a 12 fl oz gentle hydrating shampoo"
@@ -8239,7 +8176,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Twelve ounces, and no fragrance",
-      "dek": "About $9. 12 fl oz, fragrance-free/unscented formula",
+      "dek": "12 fl oz, fragrance-free/unscented formula",
       "sections": [
         {
           "heading": "Twelve ounces, and no fragrance",
@@ -8247,11 +8184,11 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Unscented is the feature, if you wanted it",
-          "body": "Fragrance-free matters only because the tagline bothers to say it and to warn scent-seekers off. If you like a perfumed wash, this 12 fl oz bottle is a miss even though the price hint looks easy. If you do not, the absence of scent is the spec."
+          "body": "Fragrance-free matters only because the tagline bothers to say it and to warn scent-seekers off. If you like a perfumed wash, this 12 fl oz bottle is a miss. If you do not, the absence of scent is the spec."
         },
         {
-          "heading": "Nine dollars, not a lock",
-          "body": "The price hint is $9. About $9 is a recent look at CeraVe Gentle Hydrating Shampoo with Hyaluronic Acid for, and the cart can show another number. The bottle is still fragrance-free at whatever the cart charges."
+          "heading": "Check the selected version",
+          "body": "12 fl oz, fragrance-free/unscented formula. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8269,14 +8206,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who want a scented shampoo."
       },
       {
-        "q": "Is $9 a promise?",
-        "a": "No. About $9 is a recent look at CeraVe Gentle Hydrating Shampoo with Hyaluronic Acid for, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a scented shampoo",
-      "Check the live page still matches this limit: 12 fl oz, fragrance-free/unscented formula",
-      "About $9 can move before you check out."
+      "Check the live page still matches this limit: 12 fl oz, fragrance-free/unscented formula"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8287,7 +8223,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "herbal-essences-herbal-essences-shampoo-conditioner-set-rose",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Herbal Essences Rose Hips shampoo and conditioner set is 29.2 fl oz each in a 2-pack, and it is wrong for anyone who dislikes a floral rose scent. Twenty-one dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Herbal Essences Rose Hips shampoo and conditioner set is 29.2 fl oz each in a 2-pack, and it is wrong for anyone who dislikes a floral rose scent.",
       "love": [
         "29.2 fl oz each is a large rose-scented pair",
         "The floral rose warning is printed before you own two big bottles"
@@ -8307,7 +8243,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Rose hips, two large bottles",
-      "dek": "About $21. 29.2 fl oz each (2-pack), rose hips scent",
+      "dek": "29.2 fl oz each (2-pack), rose hips scent",
       "sections": [
         {
           "heading": "Rose hips, two large bottles",
@@ -8318,8 +8254,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Rose Hips is not a hidden perfume. Floral rose is the character the warning uses. If that is your shower, the 2-pack is a straightforward stock-up. If rose is the scent you avoid in lotion and in rooms, two large bottles will not get quieter as you use them."
         },
         {
-          "heading": "Twenty-one dollars, movable",
-          "body": "The price hint is $21. About $21 is a recent look at Herbal Essences Shampoo & Conditioner Set, and the cart can show another number. The floral fact remains either way."
+          "heading": "Check the selected version",
+          "body": "29.2 fl oz each (2-pack), rose hips scent. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8337,14 +8273,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who dislike floral rose fragrance."
       },
       {
-        "q": "Is $21 locked in?",
-        "a": "No. About $21 is a recent look at Herbal Essences Shampoo & Conditioner Set, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike floral rose fragrance",
-      "Check the live page still matches this limit: 29.2 fl oz each (2-pack), rose hips scent",
-      "About $21 can move before you check out."
+      "Check the live page still matches this limit: 29.2 fl oz each (2-pack), rose hips scent"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8355,9 +8290,9 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "conair-conair-curling-iron-brush-short-hair-nylon",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Conair Curling Iron Brush for Short Hair is a nylon brush on a 3/4-inch barrel with 25 heat settings, and it is wrong if you want a 1.25-inch barrel for long hair. Sixteen dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Conair Curling Iron Brush for Short Hair is a nylon brush on a 3/4-inch barrel with 25 heat settings, and it is wrong if you want a 1.25-inch barrel for long hair.",
       "love": [
-        "Twenty-five heat settings on a short-hair brush is a wide dial for the price hint",
+        "Twenty-five heat settings on a short-hair brush give you a wide range of settings",
         "The 3/4-inch barrel is tied to short hair in the name"
       ],
       "caveats": [
@@ -8375,7 +8310,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Three-quarter inch, for short hair",
-      "dek": "About $16. ¾-in barrel, 25 heat settings",
+      "dek": "¾-in barrel, 25 heat settings",
       "sections": [
         {
           "heading": "Three-quarter inch, for short hair",
@@ -8386,8 +8321,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Check the brush temperature settings and barrel size against the tool you already use for short layers."
         },
         {
-          "heading": "Sixteen dollars, a snapshot",
-          "body": "The price hint is $16. About $16 is a recent look at Conair Curling Iron Brush for Short Hair, and the cart can show another number. The barrel does not become 1.25 inches if the price looks like a deal."
+          "heading": "Check the selected version",
+          "body": "¾-in barrel, 25 heat settings. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8405,14 +8340,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who want a 1.25-inch barrel for long hair."
       },
       {
-        "q": "Is $16 guaranteed?",
-        "a": "No. About $16 is a recent look at Conair Curling Iron Brush for Short Hair, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a 1.25-inch barrel for long hair",
-      "Check the live page still matches this limit: ¾-in barrel, 25 heat settings",
-      "About $16 can move before you check out."
+      "Check the live page still matches this limit: ¾-in barrel, 25 heat settings"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8423,14 +8357,14 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "salt-stone-salt-stone-hair-body-mist-women",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Salt & Stone Hair & Body Mist is 3.4 fl oz (100 ml) of Saffron & Cedar, described as sweet, ambery, and woody. Forty-five dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Salt & Stone Hair & Body Mist is 3.4 fl oz (100 ml) of Saffron & Cedar, described as sweet, ambery, and woody.",
       "love": [
         "Saffron and cedar are named, with sweet ambery woody as the character",
         "100 ml is a perfume-like fill for a hair and body mist"
       ],
       "caveats": [
         "The sweet amber and wood notes make this a warmer choice than a fresh citrus mist.",
-        "A $45 snapshot on 3.4 fl oz asks you to want that profile"
+        "Check that you want a body mist rather than a more concentrated perfume."
       ],
       "bestFor": [
         "Someone who wants saffron and cedar as a sweet ambery woody mist",
@@ -8443,7 +8377,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Saffron, cedar, one hundred milliliters",
-      "dek": "About $45. 3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
+      "dek": "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
       "sections": [
         {
           "heading": "Saffron, cedar, one hundred milliliters",
@@ -8454,8 +8388,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "A 'wrong for' clause starts and stops. The finished character is sweet, ambery, woody saffron and cedar. If that is the family you avoid, you already have your answer. If it is the family you wear, 100 ml of hair and body mist is the format, not an eau de parfum claim the facts never make."
         },
         {
-          "heading": "Forty-five dollars can move",
-          "body": "The price hint is $45. About $45 is a recent look at Salt & Stone Hair & Body Mist for Women &, and the cart can show another number. The mist stays 3.4 fl oz of Saffron & Cedar."
+          "heading": "Check the selected version",
+          "body": "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8473,14 +8407,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The name says hair and body mist."
       },
       {
-        "q": "Is $45 a promise?",
-        "a": "No. About $45 is a recent look at Salt & Stone Hair & Body Mist for Women &, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "Sweet ambery woody is not your profile",
-      "Check the live page still matches this limit: 3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
-      "About $45 can move before you check out."
+      "Check the live page still matches this limit: 3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8491,7 +8424,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "lattafa-lattafa-angham-eau-de-parfum",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Lattafa Angham Eau de Parfum is a 100 ml unisex EDP, and it is wrong for anyone who dislikes sweet praline and cacao gourmand scents. Twenty-five dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Lattafa Angham Eau de Parfum is a 100 ml unisex EDP, and it is wrong for anyone who dislikes sweet praline and cacao gourmand scents.",
       "love": [
         "Praline and cacao are named, so the gourmand is specific",
         "100 ml unisex EDP is a full bottle, not a mist"
@@ -8511,7 +8444,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Praline and cacao, one hundred milliliters",
-      "dek": "About $25. 100 ml, unisex EDP",
+      "dek": "100 ml, unisex EDP",
       "sections": [
         {
           "heading": "Praline and cacao, one hundred milliliters",
@@ -8522,8 +8455,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Unisex describes who the listing says can wear it. The scent warning is still sweet gourmand. If praline and cacao are the notes you want in an eau de parfum, 100 ml is a standard full bottle. If they are the notes you leave shops to avoid, the gender word will not help."
         },
         {
-          "heading": "Twenty-five dollars, a snapshot",
-          "body": "The price hint is $25. About $25 is a recent look at Lattafa Angham Eau de Parfum, and the cart can show another number. The juice remains a 100 ml praline-and-cacao EDP."
+          "heading": "Check the selected version",
+          "body": "100 ml, unisex EDP. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8541,14 +8474,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Sweet praline and cacao."
       },
       {
-        "q": "Is $25 locked?",
-        "a": "No. About $25 is a recent look at Lattafa Angham Eau de Parfum, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike sweet praline and cacao gourmand scents",
-      "Check the live page still matches this limit: 100 ml, unisex EDP",
-      "About $25 can move before you check out."
+      "Check the live page still matches this limit: 100 ml, unisex EDP"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8559,14 +8491,14 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "lattafa-lattafa-angham-second-song-eau-de-parfum",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Lattafa Angham Second Song is a 100 ml unisex oriental vanilla, and the listing starts a warning for people who dislike the sweet side of it. Forty-one dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Lattafa Angham Second Song is a 100 ml unisex oriental vanilla, and the listing starts a warning for people who dislike the sweet side of it.",
       "love": [
         "Oriental vanilla is the scent name's structure, at the same 100 ml as a standard EDP",
         "Unisex is stated, so the bottle is not filed as a single-gender mist"
       ],
       "caveats": [
         "Try a small size first if you usually reach for dry woods.",
-        "The $41 snapshot sits higher than the other 100 ml Angham without adding ounces"
+        "Match the Second Song name on the box before ordering a 100 mL bottle."
       ],
       "bestFor": [
         "Someone who wants a unisex oriental vanilla at 100 ml",
@@ -8579,7 +8511,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Second Song, oriental vanilla, 100 ml",
-      "dek": "About $41. 100 ml, scent Angham Second Song (unisex oriental vanilla)",
+      "dek": "100 ml, scent Angham Second Song (unisex oriental vanilla)",
       "sections": [
         {
           "heading": "Second Song, oriental vanilla, 100 ml",
@@ -8590,8 +8522,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Vanilla makes this a sweeter fragrance choice. Try a small size first if you usually reach for dry woods."
         },
         {
-          "heading": "Forty-one dollars, not a contract",
-          "body": "The price hint is $41. About $41 is a recent look at Lattafa Angham Second Song Eau de Parfum 100ml, and the cart can show another number. You are still looking at 100 ml, not a larger flacon, if the number feels high."
+          "heading": "Check the selected version",
+          "body": "100 ml, scent Angham Second Song (unisex oriental vanilla). Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8609,14 +8541,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. This listing names Second Song as oriental vanilla."
       },
       {
-        "q": "Is $41 guaranteed?",
-        "a": "No. About $41 is a recent look at Lattafa Angham Second Song Eau de Parfum 100ml, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You avoid sweet vanilla perfumes",
-      "Check the live page still matches this limit: 100 ml, scent Angham Second Song (unisex oriental vanilla)",
-      "About $41 can move before you check out."
+      "Check the live page still matches this limit: 100 ml, scent Angham Second Song (unisex oriental vanilla)"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8627,7 +8558,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "lattafa-lattafa-angham-citrus-spicy-gourmand-musky-perfume",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "This Lattafa Angham is the 250 ml / 8.45 fl oz bottle named citrus, spicy, gourmand, and musky, with sandalwood, coffee and whiskey, and spiced vanilla. Fifteen dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "This Lattafa Angham is the 250 ml / 8.45 fl oz bottle named citrus, spicy, gourmand, and musky, with sandalwood, coffee and whiskey, and spiced vanilla.",
       "love": [
         "8.45 fl oz is a large bottle, with coffee, whiskey, sandalwood, and spiced vanilla named",
         "Citrus, spicy, gourmand, and musky are all in the product name"
@@ -8647,7 +8578,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Two hundred fifty milliliters, and the notes change",
-      "dek": "About $15. 250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo",
+      "dek": "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo",
       "sections": [
         {
           "heading": "Check the size and scent together",
@@ -8658,8 +8589,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Compare the citrus opening with the sweeter finish on skin before committing to a full bottle."
         },
         {
-          "heading": "Fifteen dollars, a snapshot on a big bottle",
-          "body": "The price hint is $15. About $15 is a recent look at Lattafa Angham – Citrus, and the cart can show another number. On 8.45 fl oz, that hint is aggressive, and it can disappear. The juice would still be this Angham."
+          "heading": "Check the selected version",
+          "body": "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8677,14 +8608,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Citrus, spicy, gourmand, and musky."
       },
       {
-        "q": "Is $15 the price I will pay?",
-        "a": "About $15 is a recent look at Lattafa Angham – Citrus, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike boozy vanilla or coffee notes",
-      "Check the live page still matches this limit: 250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo",
-      "About $15 can move before you check out."
+      "Check the live page still matches this limit: 250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8695,7 +8625,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "maybelline-maybelline-instant-age-rewind-eraser-dark-circles",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Maybelline Instant Age Rewind Eraser in shade 110 is 0.2 fl oz, with up to 12 hours of wear and a natural finish, and it is wrong if you want full coverage. Ten dollars is a snapshot Amazon can change, not a promise that circles disappear.",
+      "verdict": "Maybelline Instant Age Rewind Eraser in shade 110 is 0.2 fl oz, with up to 12 hours of wear and a natural finish, and it is wrong if you want full coverage.",
       "love": [
         "Shade 110 and a natural finish are named on a 0.2 fl oz product",
         "The wear line is specific: up to 12 hours"
@@ -8715,7 +8645,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Shade 110, natural, not full coverage",
-      "dek": "About $10. 0.2 fl oz, shade 110, up to 12HR wear natural finish",
+      "dek": "0.2 fl oz, shade 110, up to 12HR wear natural finish",
       "sections": [
         {
           "heading": "Shade 110, natural, not full coverage",
@@ -8726,8 +8656,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Instant Age Rewind and Eraser Dark Circles are product words. They are not a clinical before-and-after, and a concealer-style product does not cure darkness under the eyes. Up to 12 hours is the wear claim printed on the listing. Full coverage is what this shade-110 product is telling you not to expect."
         },
         {
-          "heading": "Ten dollars, able to change",
-          "body": "The price hint is $10. About $10 is a recent look at Maybelline Instant Age Rewind Eraser Dark Circles Multi-Use, and the cart can show another number. Shade 110 stays a natural-finish 0.2 fl oz product if the price moves."
+          "heading": "Check the selected version",
+          "body": "0.2 fl oz, shade 110, up to 12HR wear natural finish. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8751,8 +8681,7 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want full coverage",
-      "Check the live page still matches this limit: 0.2 fl oz, shade 110, up to 12HR wear natural finish",
-      "About $10 can move before you check out."
+      "Check the live page still matches this limit: 0.2 fl oz, shade 110, up to 12HR wear natural finish"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8763,7 +8692,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "maybelline-maybelline-fit-me-matte-poreless-pressed-face",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Maybelline Fit Me Matte + Poreless in shade 120 Classic Ivory is a pressed face powder with a matte poreless finish for normal-to-oily skin. Nine dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Maybelline Fit Me Matte + Poreless in shade 120 Classic Ivory is a pressed face powder with a matte poreless finish for normal-to-oily skin.",
       "love": [
         "Classic Ivory is a real shade name, 120, not a vague fair",
         "Matte and poreless are tied to normal-to-oily skin"
@@ -8783,7 +8712,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "120 Classic Ivory, pressed",
-      "dek": "About $9. Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
+      "dek": "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
       "sections": [
         {
           "heading": "120 Classic Ivory, pressed",
@@ -8794,8 +8723,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Choose Fit Me Matte for a low-shine finish. Check the shade along your jaw in daylight before deciding."
         },
         {
-          "heading": "Nine dollars, a snapshot",
-          "body": "The price hint is $9. About $9 is a recent look at Maybelline Fit Me Matte + Poreless Pressed Face, and the cart can show another number. Classic Ivory does not become your shade because the compact looks inexpensive."
+          "heading": "Check the selected version",
+          "body": "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8813,14 +8742,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. The name says pressed face powder."
       },
       {
-        "q": "Is $9 locked?",
-        "a": "No. About $9 is a recent look at Maybelline Fit Me Matte + Poreless Pressed Face, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "Your skin is dry and you hate a matte finish",
-      "Check the live page still matches this limit: Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
-      "About $9 can move before you check out."
+      "Check the live page still matches this limit: Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8831,7 +8759,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "e-l-f-e-l-f-power-grip",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "e.l.f. Power Grip Primer is 0.811 fl oz of a translucent gel. Eleven dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "e.l.f. Power Grip Primer is 0.811 fl oz of a translucent gel. Pick it for grip under makeup rather than tinted coverage.",
       "love": [
         "Translucent gel is a specific finish, not a tinted primer in disguise",
         "0.811 fl oz is an oddly precise fill, so you know it is a small tube"
@@ -8851,7 +8779,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "A translucent gel, 0.811 fl oz",
-      "dek": "About $11. 0.811 fl oz, translucent gel finish",
+      "dek": "0.811 fl oz, translucent gel finish",
       "sections": [
         {
           "heading": "A translucent gel, 0.811 fl oz",
@@ -8862,8 +8790,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Power Grip is the primer's name. The listing does not give hours of wear, a skin type, or a claim that makeup cannot move. What it gives is a small translucent gel. If you need pigment in the primer step, this tube does not have a color to offer."
         },
         {
-          "heading": "Eleven dollars, unfixed",
-          "body": "The price hint is $11. About $11 is a recent look at e.l.f. Power Grip Primer, and the cart can show another number. The fill remains 0.811 fl oz of translucent gel."
+          "heading": "Check the selected version",
+          "body": "0.811 fl oz, translucent gel finish. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8881,14 +8809,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No shade is listed. It is described as translucent."
       },
       {
-        "q": "Is $11 a promise?",
-        "a": "No. About $11 is a recent look at e.l.f. Power Grip Primer, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You wanted a tinted primer or a moisturizer",
-      "Check the live page still matches this limit: 0.811 fl oz, translucent gel finish",
-      "About $11 can move before you check out."
+      "Check the live page still matches this limit: 0.811 fl oz, translucent gel finish"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8899,14 +8826,14 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "t3-t3-switch-kit-classic-trio-interchangeable-curling",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "T3 Switch Kit Classic Trio is an interchangeable curling iron with 3 ceramic clip barrels and 9 adjustable settings. Three hundred fifty dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "T3 Switch Kit Classic Trio is an interchangeable curling iron with 3 ceramic clip barrels and 9 adjustable settings.",
       "love": [
         "Three ceramic clip barrels in one kit, with nine adjustments",
         "Interchangeable is the point of the Switch Kit, not a single fixed barrel"
       ],
       "caveats": [
         "The listing never prints the three barrel diameters",
-        "A $350 snapshot is a lot of money for a kit whose sizes are unnamed"
+        "Confirm the included barrel shapes before buying extra attachments."
       ],
       "bestFor": [
         "Someone who wants one handle and 3 ceramic clip barrels",
@@ -8919,7 +8846,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Three clip barrels, sizes unstated",
-      "dek": "About $350. 3 ceramic clip barrels, 9 adjustable heat settings",
+      "dek": "3 ceramic clip barrels, 9 adjustable heat settings",
       "sections": [
         {
           "heading": "Three clip barrels, sizes unstated",
@@ -8930,8 +8857,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Nine adjustable settings are the control story. No maximum figure is printed, so none should be invented. You know you can change the setting nine ways, on ceramic clip barrels, and that the kit is built to swap barrels rather than to be one wand."
         },
         {
-          "heading": "Three hundred fifty dollars, a snapshot",
-          "body": "The price hint is $350. About $350 is a recent look at T3 Switch Kit Classic Trio Interchangeable Curling Iron, and the cart can show another number. That is a serious number for three barrels whose diameters are not in the facts. The count of barrels will still be three if the price falls."
+          "heading": "Check the selected version",
+          "body": "3 ceramic clip barrels, 9 adjustable heat settings. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -8949,14 +8876,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "9 adjustable settings."
       },
       {
-        "q": "Is $350 what I will pay?",
-        "a": "About $350 is a recent look at T3 Switch Kit Classic Trio Interchangeable Curling Iron, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need the barrel sizes in writing before you spend this kind of money",
-      "Check the live page still matches this limit: 3 ceramic clip barrels, 9 adjustable heat settings",
-      "About $350 can move before you check out."
+      "Check the live page still matches this limit: 3 ceramic clip barrels, 9 adjustable heat settings"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -8967,7 +8893,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "t3-t3-curlwrap-automatic-rotating-curling-iron-longer",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "T3 CurlWrap is a 1 inch auto-rotating ceramic curling iron with 9 settings and 2 timer settings. One hundred sixty-eight dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "T3 CurlWrap is a 1 inch auto-rotating ceramic curling iron with 9 settings and 2 timer settings.",
       "love": [
         "The barrel turns itself: auto-rotating ceramic, at a stated 1 inch",
         "Nine settings plus two timer settings is a different control layout than a simple on switch"
@@ -8987,7 +8913,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "One inch, and it rotates",
-      "dek": "About $168. 1\\\" barrel, 9 heat settings, 2 timer settings, auto-rotating ceramic barrel",
+      "dek": "1\\\" barrel, 9 heat settings, 2 timer settings, auto-rotating ceramic barrel",
       "sections": [
         {
           "heading": "One inch, and it rotates",
@@ -8998,8 +8924,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Two timer settings sit beside nine adjustments. The listing does not spell the timer lengths or a top temperature. Use the counts, not guesses. Ceramic is the barrel material. Auto-rotating is how the curl is supposed to happen. If you want to hold the hair on the barrel yourself, this is the wrong choreography."
         },
         {
-          "heading": "One hundred sixty-eight dollars can move",
-          "body": "The price hint is $168. About $168 is a recent look at T3 CurlWrap Automatic Rotating Curling Iron with Longer, and the cart can show another number. The barrel stays 1 inch and still rotates on its own."
+          "heading": "Check the selected version",
+          "body": "1\\\" barrel, 9 heat settings, 2 timer settings, auto-rotating ceramic barrel. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9017,14 +8943,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The name includes Longer, but the stated barrel spec is 1 inch. No extra length is printed."
       },
       {
-        "q": "Is $168 fixed?",
-        "a": "No. About $168 is a recent look at T3 CurlWrap Automatic Rotating Curling Iron with Longer, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want several barrel sizes",
-      "Check the live page still matches this limit: 1\\\" barrel, 9 heat settings, 2 timer settings, auto-rotating ceramic barrel",
-      "About $168 can move before you check out."
+      "Check the live page still matches this limit: 1\\\" barrel, 9 heat settings, 2 timer settings, auto-rotating ceramic barrel"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9035,7 +8960,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "hot-tools-hot-tools-professional-1-25-extended",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Hot Tools Professional 1.25 inch Extended Barrel Curling Iron has a 6-inch extended 24K gold barrel and a 450°F maximum. Fifty-four dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Hot Tools Professional 1.25 inch Extended Barrel Curling Iron has a 6-inch extended 24K gold barrel and a 450°F maximum.",
       "love": [
         "1.25 inches of barrel plus a 6-inch extended length is unusually specific",
         "24K gold and a 450°F max are both on the record"
@@ -9055,7 +8980,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "A six-inch extension on a 1.25 inch barrel",
-      "dek": "About $54. 1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
+      "dek": "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
       "sections": [
         {
           "heading": "A six-inch extension on a 1.25 inch barrel",
@@ -9066,8 +8991,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "A 1.25-inch barrel makes a looser bend than a narrow iron. Short layers may be harder to wrap."
         },
         {
-          "heading": "Fifty-four dollars, photographed",
-          "body": "The price hint is $54. About $54 is a recent look at Hot Tools Professional 1.25\\\" Extended Barrel Curling Iron, and the cart can show another number. The extended barrel does not get shorter if the price looks modest."
+          "heading": "Check the selected version",
+          "body": "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9085,14 +9010,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. 450°F is the max given."
       },
       {
-        "q": "Is $54 a promise?",
-        "a": "No. About $54 is a recent look at Hot Tools Professional 1.25\\\" Extended Barrel Curling Iron, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want tight curls from a half-inch barrel",
-      "Check the live page still matches this limit: 1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
-      "About $54 can move before you check out."
+      "Check the live page still matches this limit: 1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9103,7 +9027,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "hot-tools-hot-tools-24k-gold-professional-1",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Hot Tools 24K Gold Professional 1/2 inch Extended Barrel iron is for tight curls, and it is wrong if you want loose waves. Fifty-six dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Hot Tools 24K Gold Professional 1/2 inch Extended Barrel iron is for tight curls, and it is wrong if you want loose waves.",
       "love": [
         "Half an inch is a tight-curl barrel, and the listing says so",
         "24K gold and extended barrel are in the name even without a degree figure"
@@ -9123,7 +9047,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Half an inch means tight",
-      "dek": "About $56. 1/2\\\" barrel, tight curls; wrong for those who want loose waves",
+      "dek": "1/2\\\" barrel, tight curls; wrong for those who want loose waves",
       "sections": [
         {
           "heading": "Half an inch means tight",
@@ -9134,8 +9058,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The listing says it is wrong for people who want loose waves. That is not a subtle preference. A half-inch barrel is the tight tool. If your picture of the style is a loose wave, move to a wider barrel. Gold and the word professional do not widen a 1/2 inch form."
         },
         {
-          "heading": "Fifty-six dollars, not pinned",
-          "body": "The price hint is $56. About $56 is a recent look at Hot Tools 24K Gold Professional 1/2\\\" Extended Barrel Curling, and the cart can show another number. Tight curls remain the brief."
+          "heading": "Check the selected version",
+          "body": "1/2\\\" barrel, tight curls; wrong for those who want loose waves. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9153,14 +9077,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who want loose waves."
       },
       {
-        "q": "Is a maximum temperature listed?",
-        "a": "No. The tagline does not print one. The price hint of $56 is a snapshot Amazon can change, not a promise."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want loose waves",
-      "Check the live page still matches this limit: 1/2\\\" barrel, tight curls; wrong for those who want loose waves",
-      "About $56 can move before you check out."
+      "Check the live page still matches this limit: 1/2\\\" barrel, tight curls; wrong for those who want loose waves"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9171,7 +9094,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "hot-tools-hot-tools-professional-3-4-extended",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Hot Tools Professional 3/4 inch Extended Barrel Curling Iron lists a 450°F maximum and is described as ideal for defined curls, not loose waves. Fifty-six dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Hot Tools Professional 3/4 inch Extended Barrel Curling Iron lists a 450°F maximum and is described as ideal for defined curls, not loose waves.",
       "love": [
         "Three-quarter inch sits between a tight half-inch and a loose 1.25",
         "Defined curls are the stated job, with 450°F as the max"
@@ -9191,7 +9114,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Three quarters of an inch, defined curls",
-      "dek": "About $56. 3/4 inch barrel, 450 °F max heat, ideal for defined curls",
+      "dek": "3/4 inch barrel, 450 °F max heat, ideal for defined curls",
       "sections": [
         {
           "heading": "Three quarters of an inch, defined curls",
@@ -9202,8 +9125,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "450°F is the maximum printed, with a space in the listing's degree mark that does not change the number. Extended barrel is in the name. No extended length, in inches, is given on this particular iron, so do not borrow six inches from a different Hot Tools listing. Diameter, defined curls, and the 450°F max are the specs here."
         },
         {
-          "heading": "Same snapshot band, different barrel",
-          "body": "The price hint is $56. About $56 is a recent look at Hot Tools Professional 3/4\\\" Extended Barrel Curling Iron, and the cart can show another number. You are paying that movable number for a 3/4 inch defined-curl iron, not for a loose-wave tool."
+          "heading": "Check the selected version",
+          "body": "3/4 inch barrel, 450 °F max heat, ideal for defined curls. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9221,14 +9144,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "450°F."
       },
       {
-        "q": "Is $56 guaranteed?",
-        "a": "No. About $56 is a recent look at Hot Tools Professional 3/4\\\" Extended Barrel Curling Iron, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want loose waves",
-      "Check the live page still matches this limit: 3/4 inch barrel, 450 °F max heat, ideal for defined curls",
-      "About $56 can move before you check out."
+      "Check the live page still matches this limit: 3/4 inch barrel, 450 °F max heat, ideal for defined curls"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9239,14 +9161,14 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "ghd-ghd-platinum-styler-1-flat-iron-hair",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "ghd Platinum+ Styler is a 1 inch flat iron locked at 365°F with no dial, and it is wrong if you want adjustable settings. Two hundred twenty-three dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "ghd Platinum+ Styler is a 1 inch flat iron locked at 365°F with no dial, and it is wrong if you want adjustable settings.",
       "love": [
         "One temperature, 365°F, is the whole story, on 1 inch plates",
         "No dial is stated, so the lock is not a hidden menu"
       ],
       "caveats": [
         "People who want adjustable settings are told to skip it",
-        "A $223 snapshot is a high number for a tool you cannot turn down"
+        "The fixed setting may be a poor fit if you regularly change temperatures."
       ],
       "bestFor": [
         "Someone who wants a 1 inch iron that simply runs at 365°F",
@@ -9259,7 +9181,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Locked at 365°F",
-      "dek": "About $223. 1 inch plates, locked at 365°F with no dial",
+      "dek": "1 inch plates, locked at 365°F with no dial",
       "sections": [
         {
           "heading": "Locked at 365°F",
@@ -9270,8 +9192,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The tagline says it is wrong for people who want adjustable settings. If you drop the setting for fine pieces and raise it for dense hair, this iron cannot follow you. Platinum+ is the model name. It does not add a second temperature. The plates are 1 inch, and the lock is the feature and the limit."
         },
         {
-          "heading": "Two hundred twenty-three dollars, a snapshot",
-          "body": "The price hint is $223. About $223 is a recent look at ghd Platinum+ Styler 1\\\" Flat Iron Hair Straightener, and the cart can show another number. You would still be buying a no-dial iron at 365°F."
+          "heading": "Check the selected version",
+          "body": "1 inch plates, locked at 365°F with no dial. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9289,14 +9211,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. The listing says it is wrong for people who want adjustable settings."
       },
       {
-        "q": "Is $223 the price I will pay?",
-        "a": "About $223 is a recent look at ghd Platinum+ Styler 1\\\" Flat Iron Hair Straightener, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want adjustable settings",
-      "Check the live page still matches this limit: 1 inch plates, locked at 365°F with no dial",
-      "About $223 can move before you check out."
+      "Check the live page still matches this limit: 1 inch plates, locked at 365°F with no dial"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9307,7 +9228,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "bio-ionic-bio-ionic-twist-3-in-1",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Bio Ionic Twist 3-in-1 includes a 0.5 inch wand, a 1 inch tapered barrel, and a 1.25 inch clip barrel, with 6 settings up to 430°F. One hundred ninety-nine dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Bio Ionic Twist 3-in-1 includes a 0.5 inch wand, a 1 inch tapered barrel, and a 1.25 inch clip barrel, with 6 settings up to 430°F.",
       "love": [
         "Three named shapes with three named diameters, not a mystery trio",
         "Six settings up to 430°F give a top figure the T3 trio listing never printed"
@@ -9327,7 +9248,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Three barrels, each measured",
-      "dek": "About $199. 0.5\\\" wand, 1\\\" tapered, 1.25\\\" clip barrels; 6 heat settings up to 430°F",
+      "dek": "0.5\\\" wand, 1\\\" tapered, 1.25\\\" clip barrels; 6 heat settings up to 430°F",
       "sections": [
         {
           "heading": "Three barrels, each measured",
@@ -9338,8 +9259,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Check how the Twist switches between styles if you need to move quickly from smoothing to curling."
         },
         {
-          "heading": "One hundred ninety-nine dollars can move",
-          "body": "The price hint is $199. About $199 is a recent look at Bio Ionic Twist 3-in-1 Interchangeable Curling Iron & Wand, and the cart can show another number. The three diameters stay 0.5, 1, and 1.25 inches."
+          "heading": "Check the selected version",
+          "body": "0.5\\\" wand, 1\\\" tapered, 1.25\\\" clip barrels; 6 heat settings up to 430°F. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9357,14 +9278,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. It is a 3-in-1 interchangeable curling iron and wand."
       },
       {
-        "q": "Is $199 locked?",
-        "a": "No. About $199 is a recent look at Bio Ionic Twist 3-in-1 Interchangeable Curling Iron & Wand, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a single 1 inch iron and nothing else",
-      "Check the live page still matches this limit: 0.5\\\" wand, 1\\\" tapered, 1.25\\\" clip barrels; 6 heat settings up to 430°F",
-      "About $199 can move before you check out."
+      "Check the live page still matches this limit: 0.5\\\" wand, 1\\\" tapered, 1.25\\\" clip barrels; 6 heat settings up to 430°F"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9375,10 +9295,10 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "imissiu-imissiu-tourmaline-3-in-1-curling-wand",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "iMissiu Tourmaline 3 in 1 Curling Wand Set has 20–25 mm, 9–19 mm, and 25 mm ceramic barrels and runs from 302–410°F. The listing marks it wrong for someone wanting a single barrel. Twenty-six dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "iMissiu Tourmaline 3 in 1 Curling Wand Set has 20–25 mm, 9–19 mm, and 25 mm ceramic barrels and runs from 302–410°F. The listing marks it wrong for someone wanting a single barrel.",
       "love": [
         "Three ceramic sizes are given in millimeters, including a tapered 9–19 mm",
-        "The band is printed: 302–410°F, on a much lower price hint than the other trios"
+        "The band is printed: 302–410°F"
       ],
       "caveats": [
         "A single-barrel shopper is the person the listing waves off",
@@ -9386,7 +9306,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "bestFor": [
         "Someone who wants three ceramic barrels and will swap them",
-        "A lower snapshot price on a millimeter-sized wand set"
+        "Barrel dimensions listed in millimeters for comparison"
       ],
       "skipIf": [
         "You want a single barrel",
@@ -9395,7 +9315,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Millimeters, three ways",
-      "dek": "About $26. 20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
+      "dek": "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
       "sections": [
         {
           "heading": "Millimeters, three ways",
@@ -9406,8 +9326,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The range runs 302–410°F. That is a band, not one locked number. Tourmaline names the set. It does not add a fourth barrel or a clip the facts do not mention. If you wanted one wand at one size, this kit is the wrong kind of complete."
         },
         {
-          "heading": "Twenty-six dollars, a snapshot",
-          "body": "The price hint is $26. About $26 is a recent look at iMissiu Tourmaline 3 in 1 Curling Wand Set, and the cart can show another number. Three barrels at that hint are still three barrels when the price jumps."
+          "heading": "Check the selected version",
+          "body": "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9425,14 +9345,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Someone who wants a single barrel."
       },
       {
-        "q": "Is $26 guaranteed?",
-        "a": "No. About $26 is a recent look at iMissiu Tourmaline 3 in 1 Curling Wand Set, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a single barrel",
-      "Check the live page still matches this limit: 20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
-      "About $26 can move before you check out."
+      "Check the live page still matches this limit: 20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9443,14 +9362,14 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "dyson-dyson-corrale-hair-straightener",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Dyson Corrale is a 4-piece hair straightener set with a 410°F maximum and cordless use up to 30 minutes. Five hundred forty dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Dyson Corrale is a 4-piece hair straightener set with a 410°F maximum and cordless use up to 30 minutes.",
       "love": [
         "Cordless up to 30 minutes is a concrete limit, not a vague wireless claim",
         "410°F max and a 4-piece set are both stated"
       ],
       "caveats": [
         "Thirty minutes is the cordless ceiling",
-        "A $540 snapshot is the steepest tool number in this group"
+        "Allow room in your travel bag for the charger as well as the iron."
       ],
       "bestFor": [
         "Someone who wants a cordless straightener and accepts a 30-minute run",
@@ -9458,12 +9377,12 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "skipIf": [
         "You need all-day cord-free styling",
-        "You wanted a cheap corded iron and will not go near this price hint"
+        "You prefer a corded iron and have no use for a battery"
       ]
     },
     "blog": {
       "title": "Thirty cordless minutes",
-      "dek": "About $540. 4 Piece Set, 410°F max heat, cordless up to 30 minutes",
+      "dek": "4 Piece Set, 410°F max heat, cordless up to 30 minutes",
       "sections": [
         {
           "heading": "Thirty cordless minutes",
@@ -9474,8 +9393,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "4 Piece Set is the kit line. The listing does not name the other three pieces and does not give a plate width, so those stay unknown. 410°F is the max. Straightener is the tool. Do not turn the unnamed pieces into attachments you hope are included."
         },
         {
-          "heading": "Five hundred forty dollars, still a snapshot",
-          "body": "The price hint is $540. About $540 is a recent look at Dyson Corrale™ Hair Straightener, and the cart can show another number. Even at that height, the cordless figure remains up to 30 minutes."
+          "heading": "Check the selected version",
+          "body": "4 Piece Set, 410°F max heat, cordless up to 30 minutes. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9493,14 +9412,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "A 4-piece set. The other pieces are not named."
       },
       {
-        "q": "Is $540 the price I will pay?",
-        "a": "About $540 is a recent look at Dyson Corrale™ Hair Straightener, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You need all-day cord-free styling",
-      "Check the live page still matches this limit: 4 Piece Set, 410°F max heat, cordless up to 30 minutes",
-      "About $540 can move before you check out."
+      "Check the live page still matches this limit: 4 Piece Set, 410°F max heat, cordless up to 30 minutes"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9511,7 +9429,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "eltamd-eltamd-uv-clear-face-sunscreen-zinc-oxide",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "EltaMD UV Clear Tinted is a 1.7 oz, SPF 46, oil-free and fragrance-free tinted lotion, and it is wrong if you want a matte finish. Forty-six dollars is a snapshot Amazon can change, not a promise of a medical outcome.",
+      "verdict": "EltaMD UV Clear Tinted is a 1.7 oz, SPF 46, oil-free and fragrance-free tinted lotion, and it is wrong if you want a matte finish.",
       "love": [
         "SPF 46, zinc oxide, oil-free, and fragrance-free are all on a 1.7 oz face sunscreen",
         "The matte mismatch is printed"
@@ -9532,7 +9450,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "SPF 46 in 1.7 oz",
-      "dek": "About $46. Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
+      "dek": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
       "sections": [
         {
           "heading": "SPF 46 in 1.7 oz",
@@ -9543,8 +9461,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The listing says it is wrong for people who want a matte finish. Oil-free does not secretly mean matte. Fragrance-free does not describe the look on skin. If a flat, matte sunscreen is the requirement, this 1.7 oz tube is the one the tagline turns away."
         },
         {
-          "heading": "Forty-six dollars, a snapshot",
-          "body": "The price hint is $46. About $46 is a recent look at EltaMD UV Clear Tinted, and the cart can show another number. The SPF stays 46 and the finish warning stays in place."
+          "heading": "Check the selected version",
+          "body": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9562,14 +9480,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The listing says it is wrong for people who want a matte finish."
       },
       {
-        "q": "Is $46 guaranteed?",
-        "a": "No. About $46 is a recent look at EltaMD UV Clear Tinted, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a matte finish",
-      "Check the live page still matches this limit: Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
-      "About $46 can move before you check out."
+      "Check the live page still matches this limit: Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9580,14 +9497,14 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "blue-lizard-blue-lizard-sensitive-mineral-sunscreen-spf",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Blue Lizard Sensitive Mineral Sunscreen SPF 50 is a 5 fl oz fragrance-free lotion with SPF 50 and mineral filters, zinc oxide and titanium dioxide. About $13 was a recent look at this bottle, and the cart can show another number.",
+      "verdict": "Blue Lizard Sensitive Mineral Sunscreen SPF 50 is a 5 fl oz fragrance-free lotion with SPF 50 and mineral filters, zinc oxide and titanium dioxide.",
       "love": [
         "SPF 50 in a 5 fl oz bottle, with the filters named as zinc oxide and titanium dioxide",
         "Fragrance-free is stated, so this is not a scented beach spray"
       ],
       "caveats": [
         "Mineral filters can leave a cast. The listing says this is the wrong bottle if you want a sheer chemical sunscreen",
-        "About $13 can move before checkout"
+        "Verify the bottle size before packing it in a carry-on."
       ],
       "bestFor": [
         "Someone who wants a fragrance-free mineral SPF 50 and accepts that it may not look like a clear chemical lotion",
@@ -9600,7 +9517,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Five ounces of mineral SPF 50",
-      "dek": "About $13. 5 fl oz, SPF 50, mineral filters, fragrance-free.",
+      "dek": "5 fl oz, SPF 50, mineral filters, fragrance-free.",
       "sections": [
         {
           "heading": "Five ounces of mineral SPF 50",
@@ -9611,8 +9528,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The listing is fragrance-free. It also says this is the wrong choice if you want a sheer chemical-sunscreen finish. Mineral filters can sit on the skin differently from a chemical lotion. If a clear, weightless film is the requirement, this 5 fl oz bottle is the one to leave."
         },
         {
-          "heading": "Thirteen dollars is not a contract",
-          "body": "About $13 is a recent look at this Blue Lizard bottle, and the cart can show another number. The 5 fl oz fill, the SPF 50, and the mineral filters stay the facts worth checking on the live page."
+          "heading": "Check the selected version",
+          "body": "5 fl oz, SPF 50, mineral filters, fragrance-free. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9636,8 +9553,7 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "Leave it if you want a sheer chemical sunscreen.",
-      "Confirm 5 fl oz, SPF 50, and zinc oxide with titanium dioxide.",
-      "About $13 can move before you check out."
+      "Confirm 5 fl oz, SPF 50, and zinc oxide with titanium dioxide."
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9648,7 +9564,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "neutrogena-neutrogena-ultra-sheer-dry-touch-sunscreen-lotion",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Neutrogena Ultra Sheer Dry Touch Sunscreen is 3 fl. oz at SPF 70, with a dry-touch matte finish and water resistance up to 80 minutes. Ten dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Neutrogena Ultra Sheer Dry Touch Sunscreen is 3 fl. oz at SPF 70, with a dry-touch matte finish and water resistance up to 80 minutes.",
       "love": [
         "SPF 70 and a dry-touch matte finish are paired in one lotion",
         "Water resistance is given as up to 80 minutes, on 3 fl. oz"
@@ -9668,7 +9584,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "SPF 70, dry to the touch, matte",
-      "dek": "About $10. 3 fl. oz, SPF 70, dry-touch matte finish, water-resistant up to 80 minutes",
+      "dek": "3 fl. oz, SPF 70, dry-touch matte finish, water-resistant up to 80 minutes",
       "sections": [
         {
           "heading": "SPF 70, dry to the touch, matte",
@@ -9679,8 +9595,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Water-resistant up to 80 minutes is the resistance line. It is a limit with a clock, not a claim that the lotion stays put through any swim. SPF 70 is the labeled number. Neither figure is a medical result. When the minutes run out, the listing has already told you the edge."
         },
         {
-          "heading": "Ten dollars, not a contract",
-          "body": "The price hint is $10. About $10 is a recent look at Neutrogena Ultra Sheer Dry Touch Sunscreen Lotion, and the cart can show another number. SPF 70 and the 80-minute line do not shrink or grow with the cart."
+          "heading": "Check the selected version",
+          "body": "3 fl. oz, SPF 70, dry-touch matte finish, water-resistant up to 80 minutes. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9698,14 +9614,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Up to 80 minutes."
       },
       {
-        "q": "Is $10 locked in?",
-        "a": "No. About $10 is a recent look at Neutrogena Ultra Sheer Dry Touch Sunscreen Lotion, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a dewy or heavy cream sunscreen",
-      "Check the live page still matches this limit: 3 fl. oz, SPF 70, dry-touch matte finish, water-resistant up to 80 minutes",
-      "About $10 can move before you check out."
+      "Check the live page still matches this limit: 3 fl. oz, SPF 70, dry-touch matte finish, water-resistant up to 80 minutes"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9716,7 +9631,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "ogx-ogx-renewing-argan-oil-of-morocco-shampoo",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "OGX Renewing + Argan Oil of Morocco Shampoo is 13 fl oz, with a Moroccan Oil scent and sulfate-free surfactants. Five dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "OGX Renewing + Argan Oil of Morocco Shampoo is 13 fl oz, with a Moroccan Oil scent and sulfate-free surfactants.",
       "love": [
         "Sulfate-free surfactants are stated on a 13 fl oz argan shampoo",
         "Moroccan Oil is the named scent, at a very low snapshot"
@@ -9736,7 +9651,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Thirteen ounces of argan shampoo",
-      "dek": "About $5. 13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
+      "dek": "13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
       "sections": [
         {
           "heading": "Thirteen ounces of argan shampoo",
@@ -9747,8 +9662,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "If you avoid argan oil or prefer unscented hair care, choose a different formula."
         },
         {
-          "heading": "Five dollars, a snapshot",
-          "body": "The price hint is $5. About $5 is a recent look at OGX Renewing + Argan Oil of Morocco Shampoo, and the cart can show another number. Sulfate-free surfactants do not become a treatment because the bottle is inexpensive."
+          "heading": "Check the selected version",
+          "body": "13 fl oz, Moroccan Oil scent, sulfate-free surfactants. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9766,14 +9681,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Sulfate-free surfactants."
       },
       {
-        "q": "Is $5 a promise?",
-        "a": "No. About $5 is a recent look at OGX Renewing + Argan Oil of Morocco Shampoo, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike argan or a Moroccan Oil scent",
-      "Check the live page still matches this limit: 13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
-      "About $5 can move before you check out."
+      "Check the live page still matches this limit: 13 fl oz, Moroccan Oil scent, sulfate-free surfactants"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9784,7 +9698,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "nexxus-nexxus-keraphix-repair-shampoo-damaged-hair",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Nexxus KERAPHIX Repair Shampoo for Damaged Hair is 13.5 fl oz and names KRT Keratin Resistance Therapy. Seventeen dollars is a snapshot Amazon can change, not a promise that damage is undone.",
+      "verdict": "Nexxus KERAPHIX Repair Shampoo for Damaged Hair is 13.5 fl oz and names KRT Keratin Resistance Therapy.",
       "love": [
         "13.5 fl oz is a clear single-shampoo size for damaged hair",
         "KRT Keratin Resistance Therapy is the named system, not a blank repair word"
@@ -9804,7 +9718,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "KERAPHIX, 13.5 fl oz, damaged hair",
-      "dek": "About $17. 13.5 fl oz, KRT Keratin Resistance Therapy, for damaged hair",
+      "dek": "13.5 fl oz, KRT Keratin Resistance Therapy, for damaged hair",
       "sections": [
         {
           "heading": "KERAPHIX, 13.5 fl oz, damaged hair",
@@ -9815,8 +9729,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The shampoo is sold as repair for damaged hair. That is labeling. It is not a clinical proof, and it does not mean broken hair is cured. What you can check is 13.5 fl oz, the KERAPHIX name, and KRT. No scent is printed, so none should be invented."
         },
         {
-          "heading": "Seventeen dollars can move",
-          "body": "The price hint is $17. About $17 is a recent look at Nexxus KERAPHIX Repair Shampoo for Damaged Hair, and the cart can show another number. The bottle stays a 13.5 fl oz shampoo for damaged hair."
+          "heading": "Check the selected version",
+          "body": "13.5 fl oz, KRT Keratin Resistance Therapy, for damaged hair. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9834,14 +9748,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Damaged hair, as a repair shampoo. Repair is the product claim, not a clinical result."
       },
       {
-        "q": "Is $17 fixed?",
-        "a": "No. About $17 is a recent look at Nexxus KERAPHIX Repair Shampoo for Damaged Hair, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You wanted a conditioner or a sweet-scented wash",
-      "Check the live page still matches this limit: 13.5 fl oz, KRT Keratin Resistance Therapy, for damaged hair",
-      "About $17 can move before you check out."
+      "Check the live page still matches this limit: 13.5 fl oz, KRT Keratin Resistance Therapy, for damaged hair"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9852,7 +9765,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "luseta-luseta-rosemary-mint-shampoo-conditioner-set-hair",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Luseta Rosemary Mint Shampoo and Conditioner Set is 16.9 oz times two, and it is wrong for anyone who dislikes minty or herbal scents. Twenty-five dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Luseta Rosemary Mint Shampoo and Conditioner Set is 16.9 oz times two, and it is wrong for anyone who dislikes minty or herbal scents.",
       "love": [
         "16.9 oz of each, with rosemary mint named before you buy both",
         "The minty and herbal warning is explicit"
@@ -9872,7 +9785,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Sixteen point nine ounces, twice",
-      "dek": "About $25. 16.9 oz x 2, rosemary mint scent",
+      "dek": "16.9 oz x 2, rosemary mint scent",
       "sections": [
         {
           "heading": "Sixteen point nine ounces, twice",
@@ -9883,8 +9796,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Herbal and minty are not side notes you might miss. They are the skip test. If a cool herb smell is what you want in both bottles, the set is coherent. If you wanted rose, coconut, or nothing at all, both 16.9 oz bottles fail together."
         },
         {
-          "heading": "Twenty-five dollars, a snapshot",
-          "body": "The price hint is $25. About $25 is a recent look at Luseta Rosemary Mint Shampoo and Conditioner Set for, and the cart can show another number. The pair is still 16.9 oz of each."
+          "heading": "Check the selected version",
+          "body": "16.9 oz x 2, rosemary mint scent. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9902,14 +9815,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who dislike minty or herbal scents."
       },
       {
-        "q": "Is $25 guaranteed?",
-        "a": "No. About $25 is a recent look at Luseta Rosemary Mint Shampoo and Conditioner Set for, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike minty or herbal scents",
-      "Check the live page still matches this limit: 16.9 oz x 2, rosemary mint scent",
-      "About $25 can move before you check out."
+      "Check the live page still matches this limit: 16.9 oz x 2, rosemary mint scent"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9920,7 +9832,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "hask-hask-monoi-coconut-oil-nourishing-shampoo",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "HASK Monoi Coconut Oil Nourishing Shampoo is 355 ml in a Coconut/Monoi scent, and it is wrong for anyone who dislikes coconut. Eleven dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "HASK Monoi Coconut Oil Nourishing Shampoo is 355 ml in a Coconut/Monoi scent, and it is wrong for anyone who dislikes coconut.",
       "love": [
         "Coconut and monoi are the scent, on a 355 ml nourishing shampoo",
         "The dislike line is specifically coconut"
@@ -9940,7 +9852,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "355 ml of coconut and monoi",
-      "dek": "About $11. 355 ml, scent Coconut/Monoi",
+      "dek": "355 ml, scent Coconut/Monoi",
       "sections": [
         {
           "heading": "355 ml of coconut and monoi",
@@ -9951,8 +9863,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Nourishing describes the shampoo's title. It does not document a repair or a treatment outcome. There is no conditioner in this listing. If coconut is a scent you like, 355 ml is the bottle. If coconut is a scent you leave in the grocery aisle, the monoi word will not disguise it."
         },
         {
-          "heading": "Eleven dollars can change",
-          "body": "The price hint is $11. About $11 is a recent look at HASK Monoi Coconut Oil Nourishing Shampoo, and the cart can show another number. The shampoo remains 355 ml of Coconut/Monoi."
+          "heading": "Check the selected version",
+          "body": "355 ml, scent Coconut/Monoi. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -9970,14 +9882,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who dislike coconut scents."
       },
       {
-        "q": "Is $11 a promise?",
-        "a": "No. About $11 is a recent look at HASK Monoi Coconut Oil Nourishing Shampoo, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You dislike coconut scents",
-      "Check the live page still matches this limit: 355 ml, scent Coconut/Monoi",
-      "About $11 can move before you check out."
+      "Check the live page still matches this limit: 355 ml, scent Coconut/Monoi"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -9988,7 +9899,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "kitsch-kitsch-rice-water-solid-shampoo-conditioner-set",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Kitsch Rice Water Solid Shampoo and Conditioner Set is 6.5 oz total across 2 bars, rice-water scented, and wrong if you want a liquid shampoo. Twenty-eight dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Kitsch Rice Water Solid Shampoo and Conditioner Set is 6.5 oz total across 2 bars, rice-water scented, and wrong if you want a liquid shampoo.",
       "love": [
         "Two bars, 6.5 oz total, so the solid format is the product",
         "Rice water is the scent and the name, not a bottled wash"
@@ -10008,7 +9919,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Two bars, six and a half ounces together",
-      "dek": "About $28. 6.5 oz total (2 bars), rice water scent",
+      "dek": "6.5 oz total (2 bars), rice water scent",
       "sections": [
         {
           "heading": "Two bars, six and a half ounces together",
@@ -10019,8 +9930,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "The listing says the set is wrong for people who want a liquid shampoo. That is not a small preference. Bars are a different wash. If you want to pour, this set will annoy you even if rice water sounds pleasant. If you want solids, 6.5 oz total is the amount you are bringing home."
         },
         {
-          "heading": "Twenty-eight dollars, a snapshot",
-          "body": "The price hint is $28. About $28 is a recent look at Kitsch Rice Water Solid Shampoo and Conditioner Set, and the cart can show another number. Two bars stay two bars at that movable number."
+          "heading": "Check the selected version",
+          "body": "6.5 oz total (2 bars), rice water scent. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -10038,14 +9949,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who want a liquid shampoo."
       },
       {
-        "q": "Is $28 locked?",
-        "a": "No. About $28 is a recent look at Kitsch Rice Water Solid Shampoo and Conditioner Set, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a liquid shampoo",
-      "Check the live page still matches this limit: 6.5 oz total (2 bars), rice water scent",
-      "About $28 can move before you check out."
+      "Check the live page still matches this limit: 6.5 oz total (2 bars), rice water scent"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -10056,7 +9966,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "grande-cosmetics-grande-cosmetics-grandelash-md-lash-enhanci-2",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "This Grande Cosmetics GrandeLASH-MD listing is the 2 ml tube. The 1 ml starter is a different listing. Thirty-six dollars is a snapshot Amazon can change, not a promise of a lash change.",
+      "verdict": "This Grande Cosmetics GrandeLASH-MD listing is the 2 ml tube. The 1 ml starter is a different listing.",
       "love": [
         "The live listing names a 2 ml tube",
         "The 1 ml starter stays on its own page, so the two sizes are not mixed"
@@ -10076,7 +9986,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "This listing is the 2 ml tube",
-      "dek": "About $36. 2 ml on this listing, and the 1 ml starter is a different page",
+      "dek": "2 ml on this listing, and the 1 ml starter is a different page",
       "sections": [
         {
           "heading": "This listing is the 2 ml tube",
@@ -10087,8 +9997,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Lash enhancing is what the serum is called. Nothing here is a clinical measurement or a cure. The 2 ml fill tells you which tube this page sells. It does not tell you how your lashes will look. If you wanted the 1 ml starter, this is the wrong listing."
         },
         {
-          "heading": "Thirty-six dollars on the 2 ml tube",
-          "body": "The price hint is $36. About $36 is a recent look at Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum, and the cart can show another number. That hint sits on the 2 ml tube, which is the entire offer on this page."
+          "heading": "Check the selected version",
+          "body": "2 ml on this listing, and the 1 ml starter is a different page. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -10106,14 +10016,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "The 1 ml starter. That shorter tube is a different listing."
       },
       {
-        "q": "Does $36 buy a lash change?",
-        "a": "No. It is a snapshot Amazon can change, not a promise, and enhancing is the product name."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want the 1 ml starter",
-      "Check the live page still matches this limit: 2 ml tube on this listing, not the 1 ml starter",
-      "About $36 can move before you check out."
+      "Check the live page still matches this limit: 2 ml tube on this listing, not the 1 ml starter"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -10124,7 +10033,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "julep-julep-eyeshadow-101-cr-me-to-powder",
     "updatedAt": "2026-12-08",
     "reviewSnapshot": {
-      "verdict": "Julep Eyeshadow 101 in Champagne Shimmer is a crème-to-powder stick with a shimmer finish, and it is wrong if you prefer a matte eyeshadow. Twenty dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Julep Eyeshadow 101 in Champagne Shimmer is a crème-to-powder stick with a shimmer finish, and it is wrong if you prefer a matte eyeshadow.",
       "love": [
         "Champagne Shimmer names both the color family and the sparkle",
         "Crème-to-powder stick is a format, not a pan you have to dig into"
@@ -10144,7 +10053,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Champagne, and it shimmers",
-      "dek": "About $20. Champagne Shimmer shade, shimmer finish",
+      "dek": "Champagne Shimmer shade, shimmer finish",
       "sections": [
         {
           "heading": "Champagne, and it shimmers",
@@ -10152,11 +10061,11 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Matte is a different product",
-          "body": "If your eye look depends on flat color, Champagne Shimmer will argue with you. The listing does not offer a matte twin in this note, and it does not print an ounce. The decision is the stick, the champagne color, and the shimmer finish. Twenty dollars cannot turn shimmer into matte."
+          "body": "If your eye look depends on flat color, Champagne Shimmer will argue with you. The listing does not offer a matte twin in this note, and it does not print an ounce. The decision is the stick, the champagne color, and the shimmer finish."
         },
         {
-          "heading": "Twenty dollars, movable",
-          "body": "The price hint is $20. About $20 is a recent look at Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, and the cart can show another number. Champagne Shimmer stays a shimmer stick at any cart price."
+          "heading": "Check the selected version",
+          "body": "Champagne Shimmer shade, shimmer finish. Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -10174,14 +10083,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "People who prefer a matte eyeshadow."
       },
       {
-        "q": "Is $20 fixed?",
-        "a": "No. About $20 is a recent look at Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You prefer a matte eyeshadow",
-      "Check the live page still matches this limit: Champagne Shimmer shade, shimmer finish",
-      "About $20 can move before you check out."
+      "Check the live page still matches this limit: Champagne Shimmer shade, shimmer finish"
     ],
     "researchNotes": [
       "Product listing and package details"
@@ -10192,7 +10100,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "slug": "thrive-causemetics-thrive-causemetics-liquid-lash-extensions-mascara",
     "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "Thrive Causemetics Liquid Lash Extensions Mascara in Brynn, a rich black, is 0.38 oz, and it is wrong if you want a waterproof mascara. Twenty-six dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "Thrive Causemetics Liquid Lash Extensions Mascara in Brynn, a rich black, is 0.38 oz, and it is wrong if you want a waterproof mascara.",
       "love": [
         "Brynn is named as rich black, on a 0.38 oz tube",
         "The waterproof miss is stated up front"
@@ -10212,7 +10120,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Brynn, rich black, 0.38 oz",
-      "dek": "About $26. 0.38 oz, shade Brynn (Rich Black)",
+      "dek": "0.38 oz, shade Brynn (Rich Black)",
       "sections": [
         {
           "heading": "Brynn, rich black, 0.38 oz",
@@ -10223,8 +10131,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Choose Brynn for rich black color. If waterproof wear is essential, look for a mascara explicitly labeled waterproof."
         },
         {
-          "heading": "Twenty-six dollars, a snapshot",
-          "body": "The price hint is $26. About $26 is a recent look at Thrive Causemetics Liquid Lash Extensions Mascara, and the cart can show another number. Rich black Brynn does not become waterproof because the number looks like a prestige tube."
+          "heading": "Check the selected version",
+          "body": "0.38 oz, shade Brynn (Rich Black). Match these details to the selected listing before ordering."
         }
       ]
     },
@@ -10242,14 +10150,13 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "No. The listing says it is wrong for people who want a waterproof mascara."
       },
       {
-        "q": "Is $26 guaranteed?",
-        "a": "No. About $26 is a recent look at Thrive Causemetics Liquid Lash Extensions Mascara, and the cart can show another number."
+        "q": "Where can I check the current price?",
+        "a": "Open the Amazon listing and choose the exact version. Check the seller, quantity and delivery charges before comparing the total."
       }
     ],
     "setupTips": [
       "You want a waterproof mascara",
-      "Check the live page still matches this limit: 0.38 oz, shade Brynn (Rich Black)",
-      "About $26 can move before you check out."
+      "Check the live page still matches this limit: 0.38 oz, shade Brynn (Rich Black)"
     ],
     "researchNotes": [
       "Product listing and package details"

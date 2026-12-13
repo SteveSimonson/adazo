@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import { ArrowLeft, Clock3, ExternalLink, Gift } from 'lucide-react'
-import { formatMoney, getProduct, primaryImage } from '../data/catalog'
+import { getProduct, primaryImage } from '../data/catalog'
 import {
   BUDGET_LABELS,
   getGiftGuide,
@@ -216,7 +216,7 @@ export function GiftGuidePage() {
                             </Link>
                           </h3>
                           <p className="mt-1 text-sm text-muted">
-                            ~{formatMoney(product.priceHint)} on Amazon · varies
+                            See Amazon for current price and availability
                           </p>
                         </div>
                       </div>
