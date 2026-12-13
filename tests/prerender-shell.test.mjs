@@ -126,3 +126,21 @@ test('hub pages link every product, guide, and gift route and metadata meets len
   const homeWords = article.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).length
   assert.ok(homeWords >= 300, `expected >= 300 words on home crawler article, got ${homeWords}`)
 })
+
+test('catalog search snippets are complete, distinct and consistent with product identity', () => {
+  const titles = new Set()
+  const descriptions = new Set()
+  for (const [route, meta] of Object.entries(routeMeta.routes)) {
+    if (!route.startsWith('/product/')) continue
+    const product = meta.jsonLd.find(entry => entry['@type'] === 'Product')
+    assert.equal(meta.title, product.name + ' | Adazo', route)
+    assert.equal(meta.crawler.h1, product.name, route)
+    assert.doesNotMatch(meta.title + meta.description, /…|&#\d+;|\.\.\./, route)
+    assert.match(meta.description, /[.!?]$/, route)
+    assert.ok(!titles.has(meta.title), route)
+    assert.ok(!descriptions.has(meta.description), route)
+    titles.add(meta.title)
+    descriptions.add(meta.description)
+  }
+  assert.ok(titles.size > 0)
+})

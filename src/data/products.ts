@@ -14,7 +14,7 @@ export const products: Product[] = [
     name: 'CeraVe Hydrating Facial Cleanser',
     tagline: 'Gentle cleanse with ceramides — barrier-friendly daily starter.',
     description:
-      'A dermatologist-developed hydrating cleanser for normal to dry skin.',
+      "Choose this fragrance-free cream wash for normal to dry skin if you prefer a soft rinse with ceramides and very little lather.",
     category: 'skincare',
     collection: 'Skincare',
     brand: 'CeraVe',
@@ -53,10 +53,10 @@ export const products: Product[] = [
   {
     id: 'ad-002',
     slug: 'la-roche-posay-toleriane-double-repair',
-    name: 'La Roche-Posay Toleriane Double Repair Face Moisturizer',
+    name: "La Roche-Posay Toleriane Double Repair Moisturizer",
     tagline: 'Ceramide moisturizer for a calm, resilient barrier.',
     description:
-      'Oil-free daily moisturizer with ceramides and niacinamide.',
+      "This light, oil-free face cream pairs ceramides with niacinamide. Choose the separate Toleriane UV version if you want SPF.",
     category: 'skincare',
     collection: 'Skincare',
     brand: 'La Roche-Posay',
@@ -99,7 +99,7 @@ export const products: Product[] = [
     name: 'Neutrogena Hydro Boost Water Gel',
     tagline: 'Hyaluronic hydration that feels like water, not weight.',
     description:
-      'Oil-free hyaluronic acid water gel moisturizer.',
+      "The Water Gel has a light hyaluronic acid texture. If scent matters, check the label carefully against the fragrance-free Gel-Cream.",
     category: 'skincare',
     collection: 'Skincare',
     brand: 'Neutrogena',
@@ -136,10 +136,10 @@ export const products: Product[] = [
   {
     id: 'ad-004',
     slug: 'the-ordinary-niacinamide-10-zinc-1',
-    name: 'The Ordinary Niacinamide 10% + Zinc 1%',
+    name: "The Ordinary Niacinamide 10% + Zinc 1% Serum",
     tagline: 'Targeted serum for oil balance and look of pores.',
     description:
-      'High-strength niacinamide serum for blemish-prone and oily skin concerns.',
+      "A thin layer of this watery serum fits under moisturizer. If your foundation pills, check how much serum you apply beneath it.",
     category: 'skincare',
     collection: 'Skincare',
     brand: 'The Ordinary',
@@ -182,7 +182,7 @@ export const products: Product[] = [
     name: 'e.l.f. Holy Hydration! Makeup Melting Cleansing Balm',
     tagline: 'Melt makeup without stripping — gentle first cleanse.',
     description:
-      'Budget-friendly cleansing balm for dissolving makeup and SPF.',
+      "This scented balm melts into makeup on dry skin. Add water to turn the oil milky before rinsing it away at the end of the day.",
     category: 'skincare',
     collection: 'Skincare',
     brand: 'e.l.f.',
@@ -219,10 +219,10 @@ export const products: Product[] = [
   {
     id: 'ad-006',
     slug: 'olaplex-no3-hair-perfector',
-    name: 'Olaplex No.3 Hair Perfector',
+    name: "Olaplex No. 3 Hair Perfector",
     tagline: 'The pre-shampoo treatment you rinse out.',
     description:
-      'A rinse-out treatment for before shampoo. Olaplex’s current bottle in this step is Nº.3PLUS, which replaces original No.3. This listing has shown both names. It is not the No.7 oil.',
+      "Choose this rinse-out treatment if you have time for a step before shampoo. Check the bottle for No. 3 or No. 3PLUS before ordering.",
     category: 'hair',
     collection: 'Hair',
     brand: 'Olaplex',
@@ -260,10 +260,10 @@ export const products: Product[] = [
   {
     id: 'ad-007',
     slug: 'living-proof-dry-shampoo',
-    name: 'Living Proof Perfect Hair Day Dry Shampoo',
+    name: "Living Proof Perfect Hair Day Dry Shampoo, 9.9 oz",
     tagline: 'The original aerosol, in the 9.9 oz can.',
     description:
-      'Original Perfect Hair Day dry shampoo, an aerosol. This listing is the 9.9 oz. Advanced Clean is a different can. Sheer Clean is a non-aerosol mist.',
+      "The original Perfect Hair Day aerosol refreshes oily roots between washes. Look for the 9.9 oz can if you usually buy the smaller size.",
     category: 'hair',
     collection: 'Hair',
     brand: 'Living Proof',
@@ -300,10 +300,10 @@ export const products: Product[] = [
   {
     id: 'ad-008',
     slug: 'maybelline-lash-sensational-sky-high-mascara',
-    name: 'Maybelline Lash Sensational Sky High Mascara, Cosmic Black',
+    name: "Maybelline Sky High Washable Mascara, Cosmic Black",
     tagline: 'Washable Sky High in Cosmic Black.',
     description:
-      'Washable mascara in Cosmic Black, about 7.2 ml. Waterproof Sky High, Very Black, and Sky Tubes are other products.',
+      "For long lashes with a washable finish, look for Cosmic Black on the tube. Sky High also comes in waterproof and Very Black versions.",
     category: 'makeup',
     collection: 'Makeup',
     brand: 'Maybelline',
@@ -341,10 +341,10 @@ export const products: Product[] = [
   {
     id: 'ad-009',
     slug: 'rare-beauty-soft-pinch-liquid-blush',
-    name: 'Rare Beauty Soft Pinch Liquid Blush, Grace',
+    name: "Rare Beauty Soft Pinch Liquid Blush in Grace",
     tagline: 'Liquid blush in Grace. A dot is enough.',
     description:
-      'Soft Pinch liquid blush in Grace. The US listing describes it as matte. Other shades are other listings.',
+      "Grace brings a matte finish to the Soft Pinch range. Start with a tiny dot of liquid blush on each cheek and blend before adding more.",
     category: 'makeup',
     collection: 'Makeup',
     brand: 'Rare Beauty',
@@ -384,7 +384,7 @@ export const products: Product[] = [
     name: 'eos Shea Better Body Lotion',
     tagline: '24-hour moisture with a soft, non-greasy feel.',
     description:
-      'Shea body lotion for daily softness.',
+      "Pick a scent you enjoy wearing beyond the shower. This shea lotion spreads easily over arms and legs and needs a moment to settle.",
     category: 'body',
     collection: 'Body',
     brand: 'eos',
@@ -421,10 +421,10 @@ export const products: Product[] = [
   {
     id: 'ad-011',
     slug: 'sol-de-janeiro-brazilian-crush-body-mist',
-    name: 'Sol de Janeiro Cheirosa 59 Hair and Body Fragrance Mist',
+    name: "Sol de Janeiro Cheirosa 59 Hair & Body Mist",
     tagline: 'Woody gourmand. Cheirosa 59.',
     description:
-      'Cheirosa 59, a hair and body mist. The listing describes plum, vanilla orchid, and sandalwood. Not Cheirosa 62 or 71. Confirm the ounces.',
+      "Cheirosa 59 pairs plum and vanilla orchid with sandalwood. Try this mist if you like a sweet fragrance with a woody finish.",
     category: 'body',
     collection: 'Body',
     brand: 'Sol de Janeiro',
@@ -460,7 +460,7 @@ export const products: Product[] = [
     name: 'Supergoop! Unseen Sunscreen Stick SPF 40',
     tagline: 'The clear SPF 40 stick, for a swipe over makeup.',
     description:
-      'A clear unscented stick, SPF 40, about 0.7 oz. The Unseen gel is a different product. Supergoop’s current gel page is SPF 50. Follow the drug facts.',
+      "The clear 0.7 oz stick slips into a small bag for touch-ups over makeup. Check the format if you normally use the Unseen gel.",
     category: 'sun-spf',
     collection: 'SPF',
     brand: 'Supergoop!',
@@ -493,10 +493,10 @@ export const products: Product[] = [
   {
     id: 'ad-013',
     slug: 'biore-uv-aqua-rich-watery-essence',
-    name: 'Biore UV Aqua Rich SPF 50',
+    name: "Bioré UV Aqua Rich SPF 50",
     tagline: 'Read the brand on the bottle before you buy the legend.',
     description:
-      'The live listing for this ASIN has shown a hydrating moisturizer SPF 50 under a brand that was not Bioré. The Japanese Watery Essence is a different sunscreen. Confirm the brand and the drug facts.',
+      "Check the brand and bottle before ordering Aqua Rich. The linked listing has also shown an SPF 50 moisturizer under a different name.",
     category: 'sun-spf',
     collection: 'SPF',
     brand: 'Biore',
@@ -527,10 +527,10 @@ export const products: Product[] = [
   {
     id: 'ad-014',
     slug: 'dyson-airwrap-multi-styler',
-    name: 'Dyson Airwrap Co-anda2x Multi-styler, Straight+Wavy',
+    name: "Dyson Airwrap Co-anda2x Straight+Wavy, Ceramic Pink",
     tagline: 'The Co-anda2x for straight and wavy hair.',
     description:
-      'Ceramic Pink Straight+Wavy Co-anda2x. Older Airwrap barrels do not fit. Confirm the attachments in the title.',
+      "This Ceramic Pink Airwrap kit is for straight and wavy hair. Compare the included brushes and barrels with the styles you wear most.",
     category: 'tools',
     collection: 'Tools',
     brand: 'Dyson',
@@ -563,10 +563,10 @@ export const products: Product[] = [
   {
     id: 'ad-015',
     slug: 'revlon-one-step-volumizer-plus',
-    name: 'REVLON One-Step Volumizer Hair Dryer and Hot Air Brush',
+    name: "Revlon One-Step Volumizer Dryer Brush, 2.8 Inch",
     tagline: 'The 2.8-inch fixed-head brush, not the Plus 2.0.',
     description:
-      'The earlier One-Step, with a 2.8-inch fixed oval head. The Plus 2.0 is a smaller detachable brush and a different listing.',
+      "The original One-Step uses a broad, fixed oval brush to shape a blowout. For a smaller detachable head, look at the Plus 2.0.",
     category: 'tools',
     collection: 'Tools',
     brand: 'REVLON',
@@ -599,10 +599,10 @@ export const products: Product[] = [
   {
     id: 'ad-016',
     slug: 'laneige-lip-sleeping-mask',
-    name: 'LANEIGE Lip Sleeping Mask, Berry Duo',
+    name: "Laneige Lip Sleeping Mask Berry Duo",
     tagline: 'Clear Berry mask, a full jar plus a mini.',
     description:
-      'Overnight lip mask in Berry, clear, sold here as a full size plus a mini. Not Vanilla. Not a tinted day balm. Confirm the count and the live price.',
+      "A full jar for the nightstand and a mini for weekends away make this clear Berry pair a practical gift for fans of richer lip masks.",
     category: 'lips',
     collection: 'Lips',
     brand: 'LANEIGE',
@@ -635,10 +635,10 @@ export const products: Product[] = [
   {
     id: 'ad-017',
     slug: 'vital-proteins-collagen-peptides',
-    name: 'Vital Proteins Collagen Peptides',
+    name: "Vital Proteins Unflavored Collagen Peptides",
     tagline: 'Unflavored collagen for coffee, smoothies, and daily routines.',
     description:
-      'Popular collagen peptide powder. Wellness-adjacent pick (verify claims on Amazon).',
+      "This unflavored collagen powder stirs into coffee, tea or a smoothie. Choose it if you prefer to keep the flavor of your usual drink.",
     category: 'wellness',
     collection: 'Wellness',
     brand: 'Vital Proteins',
@@ -675,7 +675,7 @@ export const products: Product[] = [
     name: 'The INKEY List Retinol Eye Cream',
     tagline: 'Approachable retinol eye care for night routines.',
     description:
-      'Budget retinol eye cream for experienced retinol users. Patch test and follow label guidance.',
+      "This nighttime eye cream uses a stabilized retinoid complex. Compare it with a facial serum if you are shopping for a full-face step.",
     category: 'skincare',
     collection: 'Skincare',
     brand: 'The INKEY List',
@@ -712,7 +712,7 @@ export const products: Product[] = [
     name: 'Gisou Honey Infused Hair Oil',
     tagline: 'Shine oil for ends, frizz, and soft-finish styling.',
     description:
-      'Honey-infused hair oil for shine and softness.',
+      "A few drops of this honey-scented oil add shine to the ends of medium or thick hair. Fine hair may find the finish too rich.",
     category: 'hair',
     collection: 'Hair',
     brand: 'Gisou',
@@ -747,7 +747,7 @@ export const products: Product[] = [
     name: 'Tatcha The Dewy Skin Cream',
     tagline: 'Rich, plush cream for dry skin that wants a dewy finish.',
     description:
-      'Prestige moisturizer often sold in Luxury Beauty.',
+      "A plush moisturizer for dry skin that leaves a luminous finish. If you blot shine before applying makeup, consider a lighter cream.",
     category: 'luxury',
     collection: 'Luxury Beauty',
     brand: 'Tatcha',
@@ -784,7 +784,7 @@ export const products: Product[] = [
     name: 'SK-II Facial Treatment Essence',
     tagline: 'Cult prestige essence — signature Pitera step.',
     description:
-      'Iconic luxury essence for the prestige skincare shelf.',
+      "This watery Pitera essence goes on before serum and cream. Choose it if you enjoy layering light textures in your skincare routine.",
     category: 'luxury',
     collection: 'Luxury Beauty',
     brand: 'SK-II',
@@ -820,7 +820,7 @@ export const products: Product[] = [
     name: 'Drunk Elephant Protini Polypeptide Cream',
     tagline: 'Peptide-forward prestige moisturizer.',
     description:
-      'Clean-luxury moisturizer favorite.',
+      "Protini pairs nine signal peptides with a fragrance-free gel-cream texture. Try it if a thick balm feels heavy under makeup.",
     category: 'luxury',
     collection: 'Luxury Beauty',
     brand: 'Drunk Elephant',
@@ -853,10 +853,10 @@ export const products: Product[] = [
   {
     id: 'ad-023',
     slug: 'charlotte-tilbury-pillow-talk-lipstick',
-    name: 'Charlotte Tilbury Matte Revolution Lipstick in Pillow Talk Medium',
+    name: "Charlotte Tilbury Matte Lipstick, Pillow Talk Medium",
     tagline: 'The deeper Pillow Talk, not the original nude-pink.',
     description:
-      'Matte Revolution in Pillow Talk Medium. The original Pillow Talk is a lighter nude-pink and a different lipstick. Confirm Medium on the tube before you gift it.',
+      "Pillow Talk Medium is the deeper berry pink in the Matte Revolution line. Check the shade name if you usually wear the lighter original.",
     category: 'luxury',
     collection: 'Luxury Beauty',
     brand: 'Charlotte Tilbury',
@@ -890,9 +890,9 @@ export const products: Product[] = [
     id: 'ad-024',
     slug: 'la-mer-creme-de-la-mer',
     name: 'La Mer Crème de la Mer Moisturizing Cream',
-    tagline: 'Ultra-prestige cream for the high-ticket skincare cart.',
+    tagline: "A rich cream to warm between your fingertips.",
     description:
-      'Flagship luxury cream.',
+      "Warm this dense cream between your fingers until it turns sheer. The rich finish suits someone who likes a substantial last layer.",
     category: 'luxury',
     collection: 'Luxury Beauty',
     brand: 'La Mer',
@@ -928,7 +928,7 @@ export const products: Product[] = [
     name: 'Yves Saint Laurent Libre Eau de Parfum',
     tagline: 'Modern floral-lavender fragrance with gift energy.',
     description:
-      'Best-selling prestige women\'s fragrance.',
+      "Lavender and orange blossom give the original Libre a bright floral opening over vanilla. Check the bottle if you wear Libre Intense.",
     category: 'fragrance',
     collection: 'Fragrance',
     brand: 'Yves Saint Laurent',
@@ -964,7 +964,7 @@ export const products: Product[] = [
     name: "Viktor&Rolf Flowerbomb Eau de Parfum",
     tagline: 'Explosive floral — perennial fragrance gift.',
     description:
-      'Cult women\'s fragrance with strong Amazon demand.',
+      "Jasmine, rose and vanilla meet a patchouli base in Flowerbomb. Try it if you want a sweet floral perfume with a noticeable trail.",
     category: 'fragrance',
     collection: 'Fragrance',
     brand: 'Viktor&Rolf',
@@ -997,10 +997,10 @@ export const products: Product[] = [
   {
     id: 'ad-027',
     slug: 'chanel-chance-eau-tendre',
-    name: 'CHANEL Chance Eau Tendre Eau de Toilette',
+    name: "Chanel Chance Eau Tendre Eau de Toilette",
     tagline: 'Soft floral-fruity CHANEL classic.',
     description:
-      'Prestige fragrance with brand recognition and gift demand.',
+      "Grapefruit and soft flowers give this eau de toilette a fresh, fruity character. Look for the EDT label when comparing pink bottles.",
     category: 'fragrance',
     collection: 'Fragrance',
     brand: 'CHANEL',
@@ -1032,10 +1032,10 @@ export const products: Product[] = [
   {
     id: 'ad-028',
     slug: 'paco-rabanne-olympea',
-    name: 'Rabanne Olympéa Absolu Intense Eau de Parfum',
+    name: "Rabanne Olympéa Absolu Intense, 80 mL",
     tagline: 'The Absolu Intense, 80 ml. Not the original Olympéa.',
     description:
-      'Olympéa Absolu Intense eau de parfum, 80 ml. The original Olympéa is a different bottle. The house site says Rabanne. The listing may still say Paco Rabanne.',
+      "Look for Absolu Intense and the 80 mL size on the bottle. Fans of the original Olympéa may want to sample this version first.",
     category: 'fragrance',
     collection: 'Fragrance',
     brand: 'Paco Rabanne',
@@ -1069,7 +1069,7 @@ export const products: Product[] = [
     name: 'CeraVe Resurfacing Retinol Serum',
     tagline: 'A face retinol for a first routine — not an eye cream.',
     description:
-      'Encapsulated retinol serum for the face, with ceramides and niacinamide. Fragrance-free. CeraVe does not print a simple percent on the front of the bottle.',
+      "This fragrance-free facial serum combines encapsulated retinol with ceramides. Check the name if you are looking for an eye cream.",
     category: 'skincare',
     collection: 'Skincare',
     brand: 'CeraVe',
@@ -1104,10 +1104,10 @@ export const products: Product[] = [
   {
     id: 'ad-030',
     slug: 'olaplex-no7-bonding-oil',
-    name: 'Olaplex No.7 Bonding Oil',
+    name: "Olaplex No. 7 Bonding Oil",
     tagline: 'A few drops of shine oil, sold as lighter than a scented honey oil.',
     description:
-      'Concentrated bonding oil for mids and ends. The brand says two or three drops.',
+      "Choose No. 7 for a light finishing step on the ends of your hair. Its subtler scent leaves room for a favorite perfume.",
     category: 'hair',
     collection: 'Hair',
     brand: 'Olaplex',
@@ -1142,10 +1142,10 @@ export const products: Product[] = [
   {
     id: 'ad-031',
     slug: 'summer-fridays-lip-butter-balm',
-    name: 'Summer Fridays Lip Butter Balm, Pink Sugar',
+    name: "Summer Fridays Lip Butter Balm in Pink Sugar",
     tagline: 'A thin day balm with a sheer pink — the other lip, not the night jar.',
     description:
-      'Shea and murumuru lip butter balm in Pink Sugar, a sheer pink. Confirm the shade on the listing before you gift it.',
+      "Pink Sugar adds a sheer pink tint in a thin layer. The squeeze tube suits daytime touch-ups if an overnight lip mask feels heavy.",
     category: 'lips',
     collection: 'Lips',
     brand: 'Summer Fridays',
@@ -1179,10 +1179,10 @@ export const products: Product[] = [
   {
     id: 'ad-032',
     slug: 'cerave-moisturizing-cream',
-    name: 'CeraVe Moisturizing Cream',
+    name: "CeraVe Moisturizing Cream, 19 oz",
     tagline: 'The unscented tub for winter legs when a scented lotion is the problem.',
     description:
-      'Fragrance-free ceramide cream for face and body. The 19 oz tub is the size that makes sense on legs.',
+      "The 19 oz tub makes sense for daily use on arms and legs. Pick this fragrance-free ceramide cream if scented lotions compete with perfume.",
     category: 'body',
     collection: 'Body',
     brand: 'CeraVe',
@@ -1217,10 +1217,10 @@ export const products: Product[] = [
   {
     id: 'ad-jew-01',
     slug: 'dazzlingrock-necklace-lk8m',
-    name: 'Dazzlingrock Collection 18K Solid White Gold Marquise with Pear & Round White Diamond Festoo…',
-    tagline: 'Fine necklace — big-ticket polish.',
+    name: "Dazzlingrock 18K White Gold Diamond Necklace",
+    tagline: "Marquise, pear and round stones in white gold.",
     description:
-      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
+      "Marquise, pear and round diamonds create a varied line across the neckline. Compare the shape with a single pendant before choosing.",
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Dazzlingrock',
@@ -1254,10 +1254,10 @@ export const products: Product[] = [
   {
     id: 'ad-jew-02',
     slug: 'affy-necklace-dzs3',
-    name: 'AFFY Rose-Cut Antique-Cut Diamond Chain Necklace IN 18k Solid Gold (16.29 cttw) - 27&#34; L',
-    tagline: 'Fine necklace — big-ticket polish.',
+    name: "AFFY 18K Gold Diamond Chain, 16.29 cttw, 27 Inch",
+    tagline: "A long chain with rose-cut and antique-cut diamonds.",
     description:
-      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
+      "Rose-cut and antique-cut diamonds run along a 27-inch gold chain. Measure the drop over your favorite neckline to judge where it sits.",
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'AFFY',
@@ -1291,10 +1291,10 @@ export const products: Product[] = [
   {
     id: 'ad-jew-03',
     slug: 'chow-sang-sang-necklace-29s8',
-    name: 'CHOW SANG SANG 999.9 24K Pure Gold Cultural Blessings Diamond Steed Atop Hollow Clouds Neckl…',
-    tagline: 'Fine necklace — big-ticket polish.',
+    name: "Chow Sang Sang 24K Gold Diamond Steed Necklace",
+    tagline: "A steed and cloud motif in 24K gold.",
     description:
-      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
+      "A diamond steed above hollow clouds gives this 999.9 gold necklace its distinctive motif. Soft 24K gold needs care around harder jewelry.",
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'CHOW SANG SANG',
@@ -1328,10 +1328,10 @@ export const products: Product[] = [
   {
     id: 'ad-jew-04',
     slug: 'houston-diamond-tennis-bracelet-9g2k',
-    name: 'Houston Diamond District 2 to 50 CT Lab Grown Diamond Tennis Bracelet | 14K White Gold Round…',
-    tagline: 'Fine tennis bracelet — big-ticket polish.',
+    name: "Houston Diamond District 14K Lab Diamond Bracelet",
+    tagline: "A white gold setting for a line of lab-grown diamonds.",
     description:
-      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
+      "Compare the total diamond weight and bracelet length together. The same carat weight can look different on a longer strand.",
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Houston Diamond',
@@ -1365,10 +1365,10 @@ export const products: Product[] = [
   {
     id: 'ad-jew-05',
     slug: 'fine-jewelry-necklace-jzkd',
-    name: 'IGI Certified 1/4 to 4 Carat Round Lab Grown Diamond Solitaire Pendant Necklace for Women in…',
-    tagline: 'Fine necklace — big-ticket polish.',
+    name: "IGI Round Lab-Grown Diamond Solitaire Pendant",
+    tagline: "A single round stone on a fine chain.",
     description:
-      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
+      "A round solitaire lets the stone set the scale. Compare the selected diamond with its IGI report across the 0.25 to 4 carat range.",
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Fine Jewelry',
@@ -1402,10 +1402,10 @@ export const products: Product[] = [
   {
     id: 'ad-jew-06',
     slug: 'fine-jewelry-tennis-bracelet-5cxp',
-    name: 'IGI Certified 3.00-10.00 Carat Lab Grown Diamond Tennis Bracelet for Women 14K / 18K Solid W…',
-    tagline: 'Fine tennis bracelet — big-ticket polish.',
+    name: "IGI Lab-Grown Diamond Tennis Bracelet, 3 to 10 ct",
+    tagline: "Compare the total carat weight and the gold setting.",
     description:
-      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
+      "Check the IGI report against your chosen bracelet. The range includes both 14K and 18K gold and several total diamond weights.",
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Fine Jewelry',
@@ -1439,10 +1439,10 @@ export const products: Product[] = [
   {
     id: 'ad-jew-07',
     slug: 'le-vian-bracelet-2r3q',
-    name: 'LE VIAN 2 or 3 Carat Chocolate Diamond Bolo Bracelet for Women I 14k Gold Bracelet for Her (…',
-    tagline: 'Fine bracelet — big-ticket polish.',
+    name: "Le Vian 14K Gold Chocolate Diamond Bolo Bracelet",
+    tagline: "An adjustable bolo with brown diamonds.",
     description:
-      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
+      "A sliding bolo closure adjusts the fit of this brown diamond bracelet. Compare the two and three carat versions against your wrist.",
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'LE VIAN',
@@ -1476,10 +1476,10 @@ export const products: Product[] = [
   {
     id: 'ad-jew-08',
     slug: 'jewels-by-lux-tennis-bracelet-wqkb',
-    name: 'Jewels By Lux 14K Yellow Or White Gold 3 Ctw Round Natural Gem Multi Color Sapphire Tennis B…',
-    tagline: 'Fine tennis bracelet — big-ticket polish.',
+    name: "Jewels By Lux 14K Multicolor Sapphire Bracelet",
+    tagline: "A line of multicolored sapphires.",
     description:
-      'Elevated fine jewelry from Amazon luxury selection. Verify metal, carat, and seller details on Amazon.',
+      "Round natural sapphires bring three carats of color to this tennis bracelet. Choose yellow or white gold to match your usual stack.",
     category: 'jewelry',
     collection: 'Luxury Jewelry',
     brand: 'Jewels By Lux',
@@ -1511,10 +1511,10 @@ export const products: Product[] = [
   {
     id: 'ad-bag-01',
     slug: 'louis-vuitton-pochette-4blf',
-    name: 'Louis Vuitton Women\'s Pre-Loved Monogram Pochette Accessoires',
-    tagline: 'Designer pochette — authenticated pre-loved luxury.',
+    name: "Preloved Louis Vuitton Monogram Pochette Accessoires",
+    tagline: "Pre-loved monogram pouch with a zip closure.",
     description:
-      'Elevated designer handbag from Amazon\'s luxury fashion selection. Pre-loved pieces vary by condition — verify details on Amazon.',
+      "Measure your phone against the zip opening of this compact monogram pouch. Ask for close-ups of the removable strap and its clips.",
     category: 'handbags',
     collection: 'Luxury Handbags',
     brand: 'Louis Vuitton',
@@ -1548,10 +1548,10 @@ export const products: Product[] = [
   {
     id: 'ad-bag-02',
     slug: 'gucci-tote-kfwh',
-    name: 'Gucci Women\'s Pre-Loved Supreme Tote Bag',
-    tagline: 'Designer tote — authenticated pre-loved luxury.',
+    name: "Pre-Loved Gucci GG Supreme Canvas Tote",
+    tagline: "Pre-loved canvas tote with the GG motif.",
     description:
-      'Elevated designer handbag from Amazon\'s luxury fashion selection. Pre-loved pieces vary by condition — verify details on Amazon.',
+      "Check the depth and closure of this GG coated-canvas tote before planning a work bag. Look closely at the handles for signs of wear.",
     category: 'handbags',
     collection: 'Luxury Handbags',
     brand: 'Gucci',
@@ -1585,10 +1585,10 @@ export const products: Product[] = [
   {
     id: 'ad-bag-03',
     slug: 'louis-vuitton-tote-k56m',
-    name: 'Louis Vuitton Women\'s Pre-Loved Luco Monogram Tote Bag',
-    tagline: 'Designer tote — authenticated pre-loved luxury.',
+    name: "Pre-Loved Louis Vuitton Luco Monogram Tote",
+    tagline: "Pre-loved monogram tote with flat straps.",
     description:
-      'Elevated designer handbag from Amazon\'s luxury fashion selection. Pre-loved pieces vary by condition — verify details on Amazon.',
+      "Flat vachetta straps and a zip top define the Luco. Compare the base depth with your laptop sleeve before relying on it for work.",
     category: 'handbags',
     collection: 'Luxury Handbags',
     brand: 'Louis Vuitton',
@@ -1622,10 +1622,10 @@ export const products: Product[] = [
   {
     id: 'ad-bag-04',
     slug: 'prada-tote-hpwg',
-    name: 'Prada Women\'s Black Nylon Shopping Tote 1BG189',
-    tagline: 'Designer tote — statement luxury finish.',
+    name: "Prada Black Nylon Shopping Tote 1BG189",
+    tagline: "Soft black nylon with room for daily essentials.",
     description:
-      'Elevated designer handbag from Amazon\'s luxury fashion selection. Verify authenticity, size, and seller details on Amazon.',
+      "Soft black nylon relaxes when the tote is empty. Confirm the handle drop and whether the seller includes a longer strap for shoulder carry.",
     category: 'handbags',
     collection: 'Luxury Handbags',
     brand: 'Prada',
@@ -1659,10 +1659,10 @@ export const products: Product[] = [
   {
     id: 'ad-bag-05',
     slug: 'prada-crossbody-ctjd',
-    name: 'Prada Midnight Black Tessuto Nylon & Saffian Leather Designer Crossbody Messenger Trave…',
-    tagline: 'Designer crossbody — statement luxury finish.',
+    name: "Prada Midnight Black Nylon & Saffiano Crossbody",
+    tagline: "Nylon and leather for hands-free travel.",
     description:
-      'Elevated designer handbag from Amazon\'s luxury fashion selection. Verify authenticity, size, and seller details on Amazon.',
+      "Midnight black nylon meets textured leather trim on this Prada crossbody. Check the pocket layout against your phone and travel wallet.",
     category: 'handbags',
     collection: 'Luxury Handbags',
     brand: 'Prada',
@@ -1696,10 +1696,10 @@ export const products: Product[] = [
   {
     id: 'ad-bag-06',
     slug: 'prada-crossbody-pggj',
-    name: 'Prada Blue Black Glace Leather Studded Trim Crossbody Handbag 1BD147',
-    tagline: 'Designer crossbody — statement luxury finish.',
+    name: "Prada Blue-Black Studded Glacé Crossbody 1BD147",
+    tagline: "A studded flap in blue-black leather.",
     description:
-      'Elevated designer handbag from Amazon\'s luxury fashion selection. Verify authenticity, size, and seller details on Amazon.',
+      "Studded trim frames smooth blue-black leather on the 1BD147. Ask for close-ups of the corners and flap to check for surface marks.",
     category: 'handbags',
     collection: 'Luxury Handbags',
     brand: 'Prada',
@@ -1733,10 +1733,10 @@ export const products: Product[] = [
   {
     id: 'ad-bag-07',
     slug: 'gucci-belt-bag-76kr',
-    name: 'Gucci Women\'s Pre-Loved GG Canvas Belt Bag, Brown, One Size',
-    tagline: 'Designer belt bag — authenticated pre-loved luxury.',
+    name: "Pre-Loved Gucci Brown GG Canvas Belt Bag, One Size",
+    tagline: "A pre-loved belt bag in brown GG canvas.",
     description:
-      'Elevated designer handbag from Amazon\'s luxury fashion selection. Pre-loved pieces vary by condition — verify details on Amazon.',
+      "Measure the adjustable strap against where you plan to wear this slim brown bag. Check the canvas folds for creasing around the hip.",
     category: 'handbags',
     collection: 'Luxury Handbags',
     brand: 'Gucci',
@@ -1770,10 +1770,10 @@ export const products: Product[] = [
   {
     id: 'ad-bag-08',
     slug: 'jacquemus-handbag-sx9c',
-    name: 'Jacquemus Women\'s The Bambimou Bag',
-    tagline: 'Designer handbag — statement luxury finish.',
+    name: "Jacquemus The Bambimou Shoulder Bag",
+    tagline: "A soft shoulder bag with a padded silhouette.",
     description:
-      'Elevated designer handbag from Amazon\'s luxury fashion selection. Verify authenticity, size, and seller details on Amazon.',
+      "The Bambimou comes in several sizes. Compare the opening and interior depth with your phone, cardholder and keys before choosing.",
     category: 'handbags',
     collection: 'Luxury Handbags',
     brand: 'Jacquemus',
@@ -1807,10 +1807,10 @@ export const products: Product[] = [
   {
     id: 'ad-bag-09',
     slug: 'prada-top-handle-g1d4',
-    name: 'Prada Bianco White Saffiano Leather Monochrome Top Handle Handbag Purse New | Detachabl…',
-    tagline: 'Designer top handle — statement luxury finish.',
+    name: "Prada Bianco Saffiano Leather Top Handle Bag",
+    tagline: "White Saffiano leather with a structured handle.",
     description:
-      'Elevated designer handbag from Amazon\'s luxury fashion selection. Verify authenticity, size, and seller details on Amazon.',
+      "White Saffiano leather gives this Prada bag a crisp, monochrome look. Ask to see the matching strap if you plan to carry it hands-free.",
     category: 'handbags',
     collection: 'Luxury Handbags',
     brand: 'Prada',
@@ -1844,10 +1844,10 @@ export const products: Product[] = [
   {
     id: 'ad-bag-10',
     slug: 'louis-vuitton-handbag-qvp3',
-    name: 'Louis Vuitton Women\'s Pre-Loved Babylone, Monogram',
-    tagline: 'Designer handbag — authenticated pre-loved luxury.',
+    name: "Louis Vuitton Babylone Monogram Bag, Pre-Loved",
+    tagline: "A pre-loved bag in classic monogram canvas.",
     description:
-      'Elevated designer handbag from Amazon\'s luxury fashion selection. Pre-loved pieces vary by condition — verify details on Amazon.',
+      "The monogram Babylone has a wide profile and shallow sides. Compare the depth with your daily essentials and inspect the corners for wear.",
     category: 'handbags',
     collection: 'Luxury Handbags',
     brand: 'Louis Vuitton',
@@ -1881,10 +1881,10 @@ export const products: Product[] = [
   {
     id: 'ad-watch-01',
     slug: 'rado-quartz-watch-8pg4',
-    name: 'Rado - Florence - Women\'s Quartz Swiss Watch - 30mm White Dial with Date - Silver & Rose Gol…',
-    tagline: 'Quartz watch — luxury timepiece.',
+    name: "Rado Florence Quartz 30 mm, White Dial",
+    tagline: "Quartz movement with a white dial and date window.",
     description:
-      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
+      "A white dial with a date window keeps this two-tone Florence easy to read. Silver and rose gold tones pair with mixed-metal jewelry.",
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Rado',
@@ -1916,10 +1916,10 @@ export const products: Product[] = [
   {
     id: 'ad-watch-02',
     slug: 'tissot-automatic-watch-dfk5',
-    name: 'Tissot Ballade Powermatic 48 COSC 30mm, Swiss Automatic Watch for Women, Stainless Steel Cas…',
-    tagline: 'Automatic watch — luxury timepiece.',
+    name: "Tissot Ballade Powermatic 48 COSC 30 mm",
+    tagline: "Automatic movement in a 30 mm case.",
     description:
-      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
+      "Looking for a small automatic watch? The 30 mm Ballade has a steel case. Match the Powermatic 48 reference when comparing versions.",
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Tissot',
@@ -1952,10 +1952,10 @@ export const products: Product[] = [
   {
     id: 'ad-watch-03',
     slug: 'versace-chronograph-g8ck',
-    name: 'Versace Classic Round Chrono Bracelet Watch',
-    tagline: 'Chronograph — luxury timepiece.',
+    name: "Versace Classic Round Chronograph Bracelet Watch",
+    tagline: "A round chronograph on a bracelet.",
     description:
-      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
+      "Choose the round Versace chronograph for a metal bracelet and stopwatch function. Ask for the case diameter to judge the fit on your wrist.",
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Versace',
@@ -1988,10 +1988,10 @@ export const products: Product[] = [
   {
     id: 'ad-watch-04',
     slug: 'rado-automatic-watch-z2m1',
-    name: 'Rado - Centrix - Women\'s Automatic Swiss Watch - 30mm Silver-White Dial with Date - White & …',
-    tagline: 'Automatic watch — luxury timepiece.',
+    name: "Rado Centrix Automatic 30 mm, Silver-White Dial",
+    tagline: "A silver-white dial with a date window.",
     description:
-      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
+      "This 30 mm Centrix has an automatic movement and a date window on its silver-white dial. Match the reference to confirm bracelet materials.",
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Rado',
@@ -2024,10 +2024,10 @@ export const products: Product[] = [
   {
     id: 'ad-watch-05',
     slug: 'versace-luxury-watch-m7s1',
-    name: 'Versace Antlia Leather Watch',
-    tagline: 'Luxury watch — luxury timepiece.',
+    name: "Versace Antlia Leather Strap Watch",
+    tagline: "A leather strap for a softer fit at the wrist.",
     description:
-      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
+      "The leather strap gives this Antlia a different fit from the bracelet version. Check the length and buckle position against a watch you own.",
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Versace',
@@ -2060,10 +2060,10 @@ export const products: Product[] = [
   {
     id: 'ad-watch-06',
     slug: 'rado-automatic-watch-341n',
-    name: 'Rado - DiaStar Original Open Heart - Women\'s Automatic Swiss Watch - 30mm Oval Yellow Dial -…',
-    tagline: 'Automatic watch — luxury timepiece.',
+    name: "Rado DiaStar Original Open Heart 30 mm, Yellow Dial",
+    tagline: "A yellow dial in an oval case.",
     description:
-      'Elevated luxury watch from Amazon. Verify authenticity, size, and seller details on Amazon.',
+      "A yellow dial frames a glimpse of the automatic movement. Choose this 30 mm oval DiaStar if you want color and a view of the mechanics.",
     category: 'watches',
     collection: 'Luxury Watches',
     brand: 'Rado',
@@ -2095,10 +2095,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-01',
     slug: '18k-gold-chain-necklace-2l6g',
-    name: 'Real 18k Gold Heart Necklace for Women, Fine Cubic Zirconia Love Jewelry Gifts for Her (18kt…',
-    tagline: '18K gold chain necklace — solid gold polish.',
+    name: "18K Gold Heart Necklace with Cubic Zirconia",
+    tagline: "A cubic zirconia heart in 18K gold.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "Cubic zirconia adds sparkle to an 18K gold heart. Check the chain length against a favorite neckline before choosing this as a gift.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2132,10 +2132,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-02',
     slug: '18k-rope-chain-1g9x',
-    name: 'Nuragold 18k Real Yellow Gold Rope Chain Diamond Cut Italian Necklace - 3mm',
-    tagline: '18K rope chain — solid gold polish.',
+    name: "Nuragold 18K Yellow Gold Diamond-Cut Rope, 3 mm",
+    tagline: "A 3 mm rope chain with diamond-cut facets.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "The diamond-cut facets catch light along the twisted gold links. Pick the 3 mm rope for a bolder outline than the finer 2 mm version.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2169,10 +2169,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-03',
     slug: '14k-box-chain-fvcq',
-    name: 'Jewelry Affairs 14k Yellow Gold Round Box Chain Necklace, 3.4mm',
-    tagline: '14K box chain — solid gold polish.',
+    name: "Jewelry Affairs 14K Yellow Gold Round Box, 3.4 mm",
+    tagline: "A 3.4 mm round box chain in yellow gold.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "Rounded box links give this yellow gold chain a substantial profile. For a pendant, measure the opening against both the chain and its clasp.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2206,10 +2206,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-04',
     slug: '14k-herringbone-chain-lf26',
-    name: 'Jewelry Affairs 14k Yellow Solid Gold Imperial Herringbone Chain Necklace, 4.7mm',
-    tagline: '14K herringbone chain — solid gold polish.',
+    name: "Jewelry Affairs 14K Imperial Herringbone, 4.7 mm",
+    tagline: "A flat 4.7 mm chain for an open neckline.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "A flat ribbon of solid yellow gold sits between the slim 3 mm and broad 6 mm styles. Choose 4.7 mm for a distinct line along the collarbone.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2243,10 +2243,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-05',
     slug: '18k-rope-chain-7g3j',
-    name: 'Nuragold 18k Real Yellow Gold Rope Chain Diamond Cut Italian Necklace - 2mm',
-    tagline: '18K rope chain — solid gold polish.',
+    name: "Nuragold 18K Yellow Gold Diamond-Cut Rope, 2 mm",
+    tagline: "A slim 2 mm rope with a diamond-cut finish.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "The finer 2 mm rope adds a glint of yellow gold to a layered look. Compare the drop with your other necklaces to keep the twists visible.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2280,10 +2280,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-06',
     slug: '14k-herringbone-chain-gmpg',
-    name: 'Jewelry Affairs 14k Yellow Solid Gold Imperial Herringbone Chain Necklace, 6.0mm',
-    tagline: '14K herringbone chain — solid gold polish.',
+    name: "Jewelry Affairs 14K Imperial Herringbone, 6 mm",
+    tagline: "A wide 6 mm ribbon of yellow gold.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "The wide 6 mm herringbone lays a bold band of solid yellow gold across the neckline. Wear it alone to show off the flat, closely set links.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2317,10 +2317,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-07',
     slug: '18k-cuban-link-chain-3gdl',
-    name: 'Nuragold 18K Real Yellow Gold Solid Miami Cuban Link Chain Italian Necklace',
-    tagline: '18K cuban link chain — solid gold polish.',
+    name: "Nuragold 18K Solid Yellow Gold Miami Cuban Chain",
+    tagline: "Interlocking Miami Cuban links in yellow gold.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "Interlocking Miami Cuban links give solid yellow gold a broad profile. Compare width and length together to judge how it will sit over a collar.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2354,10 +2354,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-08',
     slug: '14k-herringbone-chain-ffhw',
-    name: 'Jewelry Affairs 14k Yellow Solid Gold Imperial Herringbone Chain Necklace, 3.0mm',
-    tagline: '14K herringbone chain — solid gold polish.',
+    name: "Jewelry Affairs 14K Imperial Herringbone, 3 mm",
+    tagline: "A slim 3 mm herringbone for layering.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "For a narrow ribbon of solid yellow gold, choose the 3 mm Imperial herringbone. Its flat links give a smoother outline than a twisted rope.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2391,10 +2391,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-09',
     slug: '10k-wedding-band-y5tz',
-    name: '10k Yellow Gold 10mm Half Round Wedding Band for Men or Unisex - Wide Solid Gold Ring with S…',
-    tagline: '10K wedding band — solid gold polish.',
+    name: "10K Yellow Gold Half-Round Wedding Band, 10 mm",
+    tagline: "A wide band with a curved outer face.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "A half-round profile softens the outline of this wide gold band. Try a 10 mm ring sizer to check comfort when you bend your fingers.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2428,10 +2428,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-10',
     slug: '14k-wedding-band-g5z2',
-    name: 'Womens 14k White Gold Rolling Ring Three Interlocking Polished Bands Russian Style Wedding B…',
-    tagline: '14K wedding band — solid gold polish.',
+    name: "14K White Gold Rolling Ring, Three Bands",
+    tagline: "Three polished bands that roll together.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "Three polished white gold bands roll over one another as you move. Check the combined width if you plan to stack this ring with another.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2464,10 +2464,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-11',
     slug: '14k-gold-pendant-fpww',
-    name: 'Houston Diamond District 0.5 to 10 CT Lab Grown Diamond Solitaire Pendant | 14K White Gold R…',
-    tagline: '14K gold pendant — solid gold polish.',
+    name: "Houston Diamond District 14K Lab Diamond Pendant",
+    tagline: "A lab-grown solitaire in white gold.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "One lab-grown diamond sits in 14K white gold. Compare the stone diameter for your selected carat size to see how large it will look.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2501,10 +2501,10 @@ export const products: Product[] = [
   {
     id: 'ad-gold-12',
     slug: '14k-box-chain-2aaa',
-    name: 'Jewelry Affairs 14k Yellow Real Gold Adjustable Box Chain Necklace, 1.15mm, 22&#34;',
-    tagline: '14K box chain — solid gold polish.',
+    name: "Jewelry Affairs 14K Adjustable Box Chain, 22 in",
+    tagline: "Adjustable length for different necklines.",
     description:
-      'Elevated solid-gold jewelry from Amazon. Verify karat, weight, and seller details on Amazon.',
+      "The 1.15 mm yellow gold box chain adjusts up to 22 inches. Shorten it for a higher neckline or leave more space below a second necklace.",
     category: 'gold',
     collection: 'Gold',
     brand: 'Fine Gold',
@@ -2538,9 +2538,9 @@ export const products: Product[] = [
 {
   "id": "ad-101",
   "slug": "medicube-medicube-capsule-cream-salmon-dna-pdrn",
-  "name": "medicube Capsule Cream with Salmon DNA PDRN",
+  "name": "medicube Salmon DNA PDRN Capsule Cream, 55 g",
   "tagline": "1.94 oz (55 g); all skin types",
-  "description": "medicube Capsule Cream with Salmon DNA PDRN. 1.94 oz (55 g); all skin types",
+  "description": "Looking for the capsule texture in medicube’s PDRN range? Choose the 55 g cream jar and compare its ingredient list with the jelly formula.",
   "category": "skincare",
   "collection": "Skincare",
   "brand": "medicube",
@@ -2578,9 +2578,9 @@ export const products: Product[] = [
 {
   "id": "ad-102",
   "slug": "revlon-revlon-colorstay-overtime-lipcolor-350-bare-maximum",
-  "name": "Revlon ColorStay Overtime Lipcolor, 350 Bare Maximum",
+  "name": "Revlon ColorStay Overtime Lipcolor 350 Bare Maximum",
   "tagline": "0.07 fl oz (2 ml); available in 30 shades",
-  "description": "Revlon ColorStay Overtime Lipcolor, 350 Bare Maximum. 0.07 fl oz (2 ml); available in 30 shades",
+  "description": "Bare Maximum is shade 350 in the ColorStay Overtime range. Match the number on your current tube when replacing this 2 mL lip color.",
   "category": "lips",
   "collection": "Lips",
   "brand": "Revlon",
@@ -2618,9 +2618,9 @@ export const products: Product[] = [
 {
   "id": "ad-103",
   "slug": "vanicream-vanicream-daily-facial-moisturizer-lightweight-non-greasy",
-  "name": "Vanicream Daily Facial Moisturizer, Lightweight, Non-Greasy, 3 Fl",
+  "name": "Vanicream Daily Facial Moisturizer, 3 fl oz",
   "tagline": "3 fl oz; fragrance-free formula for sensitive skin",
-  "description": "Vanicream Daily Facial Moisturizer, Lightweight, Non-Greasy, 3 Fl. 3 fl oz; fragrance-free formula for sensitive skin",
+  "description": "For sensitive skin and a light finish, Vanicream’s fragrance-free facial moisturizer comes in a 3 fl oz bottle with a non-greasy formula.",
   "category": "skincare",
   "collection": "Skincare",
   "brand": "Vanicream",
@@ -2658,9 +2658,9 @@ export const products: Product[] = [
 {
   "id": "ad-104",
   "slug": "olay-olay-face-moisturizer-regenerist-micro-sculpting-cream",
-  "name": "Olay Face Moisturizer, Regenerist Micro-Sculpting Cream for Women,",
+  "name": "Olay Regenerist Micro-Sculpting Cream Fragrance-Free",
   "tagline": "1.7 oz, fragrance-free",
-  "description": "Olay Face Moisturizer, Regenerist Micro-Sculpting Cream for Women,. 1.7 oz, fragrance-free",
+  "description": "Choose the fragrance-free 1.7 oz jar of Olay Regenerist Micro-Sculpting Cream if you prefer to leave scent out of your daily face routine.",
   "category": "skincare",
   "collection": "Skincare",
   "brand": "Olay",
@@ -2698,9 +2698,9 @@ export const products: Product[] = [
 {
   "id": "ad-105",
   "slug": "medicube-medicube-jelly-cream-hyaluronic-acid-long-lasting",
-  "name": "medicube Jelly Cream with Hyaluronic Acid for Long-lasting",
-  "tagline": "medicube Jelly Cream with Hyaluronic Acid for Long-lasting — 1.69 fl.oz (50 ml)",
-  "description": "medicube Jelly Cream with Hyaluronic Acid for Long-lasting. 1.69 fl.oz (50 ml)",
+  "name": "medicube Hyaluronic Acid Jelly Cream, 50 mL",
+  "tagline": "50 mL jar with a jelly texture.",
+  "description": "Prefer a jelly texture over a traditional face cream? This 50 mL medicube formula pairs that distinctive consistency with hyaluronic acid.",
   "category": "skincare",
   "collection": "Skincare",
   "brand": "medicube",
@@ -2738,9 +2738,9 @@ export const products: Product[] = [
 {
   "id": "ad-106",
   "slug": "aestura-aestura-atobarrier365-cream-ceramides-80-ml",
-  "name": "AESTURA ATOBARRIER365 Cream with Ceramides, 80 ML",
-  "tagline": "AESTURA ATOBARRIER365 Cream with Ceramides, 80 ML — 80 mL / 2.70 fl oz",
-  "description": "AESTURA ATOBARRIER365 Cream with Ceramides, 80 ML. 80 mL / 2.70 fl oz",
+  "name": "AESTURA ATOBARRIER365 Ceramide Cream, 80 mL",
+  "tagline": "80 mL ceramide cream.",
+  "description": "The 80 mL ATOBARRIER365 cream is a generous size for a daily routine. Look for the ceramide cream label when comparing AESTURA formulas.",
   "category": "skincare",
   "collection": "Skincare",
   "brand": "AESTURA",
@@ -2778,22 +2778,22 @@ export const products: Product[] = [
 {
   "id": "ad-107",
   "slug": "revlon-revlon-colorstay-pencil-waterproof-eyeliner-202-black",
-  "name": "Revlon ColorStay Pencil Waterproof Eyeliner, 202 Black Brown",
-  "tagline": "0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shades",
-  "description": "Revlon ColorStay Pencil Waterproof Eyeliner, 202 Black Brown. 0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shades",
+  "name": "Revlon ColorStay Waterproof Pencil 202 Black Brown",
+  "tagline": "Waterproof pencil in Black Brown.",
+  "description": "Black Brown gives a softer line than jet black. Choose shade 202 in Revlon’s waterproof, smudge-proof pencil for a dark brown finish.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Revlon",
   "material": "Formula",
   "features": [
-    "0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shades",
+    "Waterproof pencil in Black Brown.",
     "Revlon makeup",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
       "label": "Details",
-      "value": "0.01 oz (0.28 ml) pencil; waterproof, smudge-proof formula, available in 13 shad"
+      "value": "Waterproof pencil in Black Brown."
     },
     {
       "label": "Brand",
@@ -2818,9 +2818,9 @@ export const products: Product[] = [
 {
   "id": "ad-108",
   "slug": "l-oreal-paris-l-oreal-paris-revitalift-triple",
-  "name": "L'Oreal Paris Revitalift Triple Power Anti-Aging Face Moisturizer, Pro",
+  "name": "L’Oréal Paris Revitalift Triple Power Cream, 50 mL",
   "tagline": "1.7 oz / 50 ml jar; scented (fragrance) formula",
-  "description": "L'Oreal Paris Revitalift Triple Power Anti-Aging Face Moisturizer, Pro. 1.7 oz / 50 ml jar; scented (fragrance) formula",
+  "description": "This 50 mL Revitalift Triple Power face cream contains fragrance. Check the jar label if you prefer to skip scent in your daily routine.",
   "category": "skincare",
   "collection": "Skincare",
   "brand": "L'Oreal Paris",
@@ -2858,9 +2858,9 @@ export const products: Product[] = [
 {
   "id": "ad-109",
   "slug": "purito-purito-oat-calming-gel-cream-sensitive-skin",
-  "name": "PURITO Oat Calming Gel Cream for Sensitive Skin,",
-  "tagline": "PURITO Oat Calming Gel Cream for Sensitive Skin, — 100 ml / 3.38 fl.oz",
-  "description": "PURITO Oat Calming Gel Cream for Sensitive Skin,. 100 ml / 3.38 fl.oz",
+  "name": "PURITO Oat Calming Gel Cream, 100 mL",
+  "tagline": "100 mL oat gel cream.",
+  "description": "PURITO pairs oat with a gel-cream texture in this 100 mL moisturizer for sensitive skin. Consider it if dense creams feel too heavy.",
   "category": "skincare",
   "collection": "Skincare",
   "brand": "PURITO",
@@ -2898,9 +2898,9 @@ export const products: Product[] = [
 {
   "id": "ad-110",
   "slug": "terra-lotus-terra-lotus-organic-grass-fed-beef",
-  "name": "Terra Lotus Organic Grass-Fed Beef Tallow Balm with Raw",
+  "name": "Terra Lotus Unscented Beef Tallow Balm, 2 oz",
   "tagline": "2 Oz (56 g), Unscented",
-  "description": "Terra Lotus Organic Grass-Fed Beef Tallow Balm with Raw. 2 Oz (56 g), Unscented",
+  "description": "This unscented balm uses grass-fed beef tallow and comes in a 2 oz jar. Choose a plant-based alternative if you avoid animal ingredients.",
   "category": "skincare",
   "collection": "Skincare",
   "brand": "Terra Lotus",
@@ -2938,9 +2938,9 @@ export const products: Product[] = [
 {
   "id": "ad-111",
   "slug": "maybelline-maybelline-color-sensational-lipstick-lip-makeup-cream",
-  "name": "Maybelline Color Sensational Lipstick, Lip Makeup, Cream Finish,",
+  "name": "Maybelline Color Sensational Pink Wink Lipstick",
   "tagline": "0.15 oz; 22-shade range (Pink Wink is a cool-toned medium pink)",
-  "description": "Maybelline Color Sensational Lipstick, Lip Makeup, Cream Finish,. 0.15 oz; 22-shade range (Pink Wink is a cool-toned medium pink)",
+  "description": "Pink Wink gives a cool, medium pink in a cream finish. Compare the shade in daylight if you usually reach for warmer peach or coral tones.",
   "category": "lips",
   "collection": "Lips",
   "brand": "Maybelline",
@@ -2978,9 +2978,9 @@ export const products: Product[] = [
 {
   "id": "ad-112",
   "slug": "covergirl-covergirl-outlast-all-day-lip-color-moisturizing",
-  "name": "COVERGIRL Outlast All-Day Lip Color with Moisturizing Topcoat,",
+  "name": "COVERGIRL Outlast All-Day Lip Color 140 Good Mauve",
   "tagline": "New Neutrals Shade Collection (7 shades); shade Good Mauve 140",
-  "description": "COVERGIRL Outlast All-Day Lip Color with Moisturizing Topcoat,. New Neutrals Shade Collection (7 shades); shade Good Mauve 140",
+  "description": "Pick Good Mauve 140 from the New Neutrals range if you like mauve lip color with a separate moisturizing topcoat for touch-ups.",
   "category": "lips",
   "collection": "Lips",
   "brand": "COVERGIRL",
@@ -3018,9 +3018,9 @@ export const products: Product[] = [
 {
   "id": "ad-113",
   "slug": "maybelline-maybelline-serum-lipstick-hydrating-lip-makeup-8hrs",
-  "name": "Maybelline Serum Lipstick, Hydrating Lip Makeup with 8HRs",
+  "name": "Maybelline Serum Lipstick, 0.12 oz",
   "tagline": "0.12 oz; 16 shades total (8 matte, 8 satin)",
-  "description": "Maybelline Serum Lipstick, Hydrating Lip Makeup with 8HRs. 0.12 oz; 16 shades total (8 matte, 8 satin)",
+  "description": "Decide between a matte finish and a satin sheen before picking a color. Maybelline’s serum lipstick range has eight shades in each finish.",
   "category": "lips",
   "collection": "Lips",
   "brand": "Maybelline",
@@ -3058,9 +3058,9 @@ export const products: Product[] = [
 {
   "id": "ad-114",
   "slug": "evpct-evpct-3pcs-dark-red-purple-plum-matte",
-  "name": "evpct 3Pcs Dark Red Purple Plum Matte Liquid",
+  "name": "evpct Matte Liquid Lipstick Trio, Red to Plum",
   "tagline": "3 x 0.21 fl oz (0.63 fl oz total)",
-  "description": "evpct 3Pcs Dark Red Purple Plum Matte Liquid. 3 x 0.21 fl oz (0.63 fl oz total)",
+  "description": "Compare deep red, purple and plum in a single matte lip set. Each of the three liquid colors comes in its own 0.21 fl oz tube.",
   "category": "lips",
   "collection": "Lips",
   "brand": "evpct",
@@ -3098,9 +3098,9 @@ export const products: Product[] = [
 {
   "id": "ad-115",
   "slug": "lip-bar-lip-bar-nonstop-liquid-matte-lipstick",
-  "name": "The Lip Bar Nonstop Liquid Matte Lipstick, Bawse Lady",
+  "name": "The Lip Bar Bawse Lady Liquid Matte Lipstick",
   "tagline": "0.24 fl oz liquid matte lipstick; full-coverage, cool deep-red shade",
-  "description": "The Lip Bar Nonstop Liquid Matte Lipstick, Bawse Lady. 0.24 fl oz liquid matte lipstick; full-coverage, cool deep-red shade",
+  "description": "Bawse Lady is a cool deep red with full coverage and a matte finish. Pick this liquid lipstick when you want bold color in place of a sheer tint.",
   "category": "lips",
   "collection": "Lips",
   "brand": "The Lip Bar",
@@ -3138,9 +3138,9 @@ export const products: Product[] = [
 {
   "id": "ad-116",
   "slug": "marc-anthony-marc-anthony-grow-long-detangling-leave",
-  "name": "Marc Anthony Grow Long, Detangling Leave-In Hair Conditioner Spray",
+  "name": "Marc Anthony Grow Long Leave-In Spray, 250 mL",
   "tagline": "8.4 fl oz / 250 ml bottle; sulfate-free leave-in spray for dry, damaged hair",
-  "description": "Marc Anthony Grow Long, Detangling Leave-In Hair Conditioner Spray. 8.4 fl oz / 250 ml bottle; sulfate-free leave-in spray for dry, damaged hair",
+  "description": "Add a detangling step after washing with this sulfate-free leave-in conditioner. The 250 mL spray is designed for dry or damaged hair.",
   "category": "hair",
   "collection": "Hair",
   "brand": "Marc Anthony",
@@ -3178,9 +3178,9 @@ export const products: Product[] = [
 {
   "id": "ad-117",
   "slug": "essence-essence-lash-princess-false-lash-effect-mascara",
-  "name": "essence Lash Princess False Lash Effect Mascara",
+  "name": "essence Lash Princess False Lash Effect Black",
   "tagline": "0.4 fl oz, shade Black",
-  "description": "essence Lash Princess False Lash Effect Mascara. 0.4 fl oz, shade Black",
+  "description": "Choose the 0.4 fl oz Black tube for the original False Lash Effect look. If you need waterproof wear, check for that label before ordering.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "essence",
@@ -3220,7 +3220,7 @@ export const products: Product[] = [
   "slug": "native-native-coconut-vanilla-shampoo-conditioner",
   "name": "Native Coconut & Vanilla Shampoo and Conditioner",
   "tagline": "16.5 fl oz each (2-pack), scent Coconut & Vanilla",
-  "description": "Native Coconut & Vanilla Shampoo and Conditioner. 16.5 fl oz each (2-pack), scent Coconut & Vanilla",
+  "description": "Both 16.5 fl oz bottles carry the sweet coconut and vanilla scent. Choose this matching shampoo and conditioner if you enjoy a scented wash.",
   "category": "hair",
   "collection": "Hair",
   "brand": "Native",
@@ -3258,9 +3258,9 @@ export const products: Product[] = [
 {
   "id": "ad-119",
   "slug": "wavytalk-wavytalk-thermal-brush-1-5-heated-round",
-  "name": "Wavytalk Thermal Brush 1.5″ Heated Round Brush for",
+  "name": "Wavytalk Thermal Round Brush, 1.5 in",
   "tagline": "1.5 inch barrel, 5 heat settings (300-420°F), dry hair only",
-  "description": "Wavytalk Thermal Brush 1.5″ Heated Round Brush for. 1.5 inch barrel, 5 heat settings (300-420°F), dry hair only",
+  "description": "Use this heated round brush on dry hair to shape the ends. Its 1.5-inch barrel and five heat settings suit styling after blow-drying.",
   "category": "tools",
   "collection": "Tools",
   "brand": "Wavytalk",
@@ -3298,9 +3298,9 @@ export const products: Product[] = [
 {
   "id": "ad-120",
   "slug": "tresemm-tresemm-rich-moisture-shampoo-conditioner-set",
-  "name": "TRESemmé Rich Moisture Shampoo & Conditioner Set",
+  "name": "TRESemmé Rich Moisture Shampoo and Conditioner",
   "tagline": "16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
-  "description": "TRESemmé Rich Moisture Shampoo & Conditioner Set. 16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
+  "description": "The Rich Moisture duo pairs a scented shampoo and conditioner with hyaluronic acid. Each bottle holds 16.5 oz for a matching wash routine.",
   "category": "hair",
   "collection": "Hair",
   "brand": "TRESemmé",
@@ -3338,9 +3338,9 @@ export const products: Product[] = [
 {
   "id": "ad-121",
   "slug": "pantene-pantene-shampoo-conditioner-set-daily-moisture-renewal",
-  "name": "Pantene Shampoo & Conditioner Set, Daily Moisture Renewal",
+  "name": "Pantene Daily Moisture Renewal Wash Duo",
   "tagline": "52.8 fl oz total, for dry, color-treated, straight-to-curly hair",
-  "description": "Pantene Shampoo & Conditioner Set, Daily Moisture Renewal. 52.8 fl oz total, for dry, color-treated, straight-to-curly hair",
+  "description": "For dry or color-treated hair, Pantene pairs shampoo and conditioner in a 52.8 fl oz set. The total covers both bottles together.",
   "category": "hair",
   "collection": "Hair",
   "brand": "Pantene",
@@ -3378,9 +3378,9 @@ export const products: Product[] = [
 {
   "id": "ad-122",
   "slug": "e-l-f-e-l-f-instant-lift",
-  "name": "e.l.f. Instant Lift Brow Pencil",
+  "name": "e.l.f. Instant Lift Brow Pencil in Blonde",
   "tagline": "0.01 oz, shade Blonde",
-  "description": "e.l.f. Instant Lift Brow Pencil. 0.01 oz, shade Blonde",
+  "description": "The Blonde shade suits lighter brows and a subtle outline. Check the pencil color against your brow hairs if your roots are darker.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "e.l.f.",
@@ -3418,9 +3418,9 @@ export const products: Product[] = [
 {
   "id": "ad-123",
   "slug": "l-oreal-paris-l-oreal-paris-elvive-hyaluron",
-  "name": "L'Oreal Paris Elvive Hyaluron Plump Shampoo and Conditioner Set",
+  "name": "L’Oréal Paris Elvive Hyaluron Plump Wash Duo",
   "tagline": "53 Fl Oz, for dry/dehydrated hair",
-  "description": "L'Oreal Paris Elvive Hyaluron Plump Shampoo and Conditioner Set. 53 Fl Oz, for dry/dehydrated hair",
+  "description": "This shampoo and conditioner set for dry hair totals 53 fl oz. Compare that combined volume with your usual bottles before stocking up.",
   "category": "hair",
   "collection": "Hair",
   "brand": "L'Oreal Paris",
@@ -3458,9 +3458,9 @@ export const products: Product[] = [
 {
   "id": "ad-124",
   "slug": "l-or-al-paris-l-or-al-paris",
-  "name": "L'Oréal Paris Voluminous Original Mascara",
+  "name": "L’Oréal Voluminous Original Mascara, Blackest Black",
   "tagline": "0.28 fl. oz., Blackest Black shade",
-  "description": "L'Oréal Paris Voluminous Original Mascara. 0.28 fl. oz., Blackest Black shade",
+  "description": "Blackest Black is the shade to look for when you want a dark lash line. This 0.28 fl oz tube is the Voluminous Original formula.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "L'Oréal Paris",
@@ -3498,9 +3498,9 @@ export const products: Product[] = [
 {
   "id": "ad-125",
   "slug": "l-oreal-paris-l-oreal-paris-everpure-moisture",
-  "name": "L'Oreal Paris EverPure Moisture Shampoo and Conditioner Set",
+  "name": "L’Oréal Paris EverPure Moisture Wash Duo",
   "tagline": "17 fl oz set, rosemary botanicals scent",
-  "description": "L'Oreal Paris EverPure Moisture Shampoo and Conditioner Set. 17 fl oz set, rosemary botanicals scent",
+  "description": "A rosemary scent runs through this EverPure Moisture shampoo and conditioner set. Choose the 17 fl oz pair if you enjoy herbal notes.",
   "category": "hair",
   "collection": "Hair",
   "brand": "L'Oreal Paris",
@@ -3540,7 +3540,7 @@ export const products: Product[] = [
   "slug": "ouai-ouai-fine-hair-shampoo-conditioner-set",
   "name": "OUAI Fine Hair Shampoo and Conditioner Set",
   "tagline": "10 oz, Fine Hair (volumizing) formula, sulfate-free",
-  "description": "OUAI Fine Hair Shampoo and Conditioner Set. 10 oz, Fine Hair (volumizing) formula, sulfate-free",
+  "description": "OUAI’s sulfate-free Fine Hair duo focuses on volume. Choose this shampoo and conditioner pairing if heavier formulas leave your roots flat.",
   "category": "hair",
   "collection": "Hair",
   "brand": "OUAI",
@@ -3578,9 +3578,9 @@ export const products: Product[] = [
 {
   "id": "ad-127",
   "slug": "grande-cosmetics-grande-cosmetics-grandelash-md-lash-enhancing",
-  "name": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum",
+  "name": "GrandeLASH-MD Lash Serum, 1 mL Starter",
   "tagline": "1 mL, 6-week starter supply",
-  "description": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum. 1 mL, 6-week starter supply",
+  "description": "The 1 mL GrandeLASH-MD starter contains a six-week supply. Check the size before ordering if you usually buy the three-month serum.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Grande Cosmetics",
@@ -3614,9 +3614,9 @@ export const products: Product[] = [
 {
   "id": "ad-128",
   "slug": "wet-n-wild-wet-n-wild-mega-last",
-  "name": "wet n wild Mega Last Breakup Proof Waterproof Retractable Gel",
+  "name": "wet n wild Breakup Proof Gel Liner in Blackest Black",
   "tagline": "Blackest Black shade, 16-hour wear, waterproof satin gel finish",
-  "description": "wet n wild Mega Last Breakup Proof Waterproof Retractable Gel. Blackest Black shade, 16-hour wear, waterproof satin gel finish",
+  "description": "The retractable Mega Last gel eyeliner leaves a satin edge along the lashes. Choose Blackest Black for a deep waterproof line.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "wet n wild",
@@ -3655,21 +3655,21 @@ export const products: Product[] = [
   "id": "ad-129",
   "slug": "dyson-dyson-supersonic-origin-hair-dryer",
   "name": "Dyson Supersonic Origin Hair Dryer",
-  "tagline": "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wron",
-  "description": "Dyson Supersonic Origin Hair Dryer. 1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment",
+  "tagline": "1600 W dryer with four heat settings and a styling concentrator.",
+  "description": "The 1,600-watt Supersonic Origin pairs four heat settings with one styling concentrator. Check the kit if you also use a diffuser.",
   "category": "tools",
   "collection": "Tools",
   "brand": "Dyson",
   "material": "Formula",
   "features": [
-    "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attachment, wr",
+    "1600 W dryer with four heat settings and a styling concentrator.",
     "Dyson tools",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
       "label": "Details",
-      "value": "1600 W, 4 heat settings up to 212°F, includes only 1 styling concentrator attach"
+      "value": "1600 W dryer with four heat settings and a styling concentrator."
     },
     {
       "label": "Brand",
@@ -3694,9 +3694,9 @@ export const products: Product[] = [
 {
   "id": "ad-130",
   "slug": "mielle-organics-mielle-organics-rosemary-mint-hair-oil",
-  "name": "Mielle Organics Rosemary Mint Hair Oil with Biotin",
+  "name": "Mielle Rosemary Mint Hair Oil with Biotin, 2 oz",
   "tagline": "2 oz, rosemary mint scent",
-  "description": "Mielle Organics Rosemary Mint Hair Oil with Biotin. 2 oz, rosemary mint scent",
+  "description": "Rosemary and mint give this Mielle Organics hair oil an herbal scent. The 2 oz bottle suits anyone who enjoys a minty finish.",
   "category": "hair",
   "collection": "Hair",
   "brand": "Mielle Organics",
@@ -3734,9 +3734,9 @@ export const products: Product[] = [
 {
   "id": "ad-131",
   "slug": "chi-chi-original-1-ceramic-hair-straightener-flat",
-  "name": "CHI Original 1\" Ceramic Hair Straightener Flat Iron",
+  "name": "CHI Original 1-Inch Ceramic Flat Iron",
   "tagline": "1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
-  "description": "CHI Original 1\" Ceramic Hair Straightener Flat Iron. 1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
+  "description": "The CHI Original has floating ceramic plates and a simple on-off switch. Its fixed temperature leaves no room to dial down the heat.",
   "category": "tools",
   "collection": "Tools",
   "brand": "CHI",
@@ -3749,7 +3749,7 @@ export const products: Product[] = [
   "specs": [
     {
       "label": "Details",
-      "value": "1 inch ceramic floating plates, fixed heat setting with analog on/off switch, wr"
+      "value": "1 inch ceramic floating plates, fixed heat setting with analog on/off switch"
     },
     {
       "label": "Brand",
@@ -3774,9 +3774,9 @@ export const products: Product[] = [
 {
   "id": "ad-132",
   "slug": "babylisspro-babylisspro-nano-titanium-mini-flat-iron-hair",
-  "name": "BaBylissPRO Nano Titanium Mini Flat Iron Hair Straightener",
+  "name": "BaBylissPRO Nano Titanium Mini Flat Iron",
   "tagline": "0.5-inch plates, single 430°F heat setting",
-  "description": "BaBylissPRO Nano Titanium Mini Flat Iron Hair Straightener. 0.5-inch plates, single 430°F heat setting",
+  "description": "Half-inch plates let you work on small sections around a fringe. The BaBylissPRO Nano Titanium Mini reaches up to 430°F.",
   "category": "tools",
   "collection": "Tools",
   "brand": "BaBylissPRO",
@@ -3814,9 +3814,9 @@ export const products: Product[] = [
 {
   "id": "ad-133",
   "slug": "eos-eos-cashmere-body-mist-vanilla",
-  "name": "eos Cashmere Body Mist- Vanilla",
+  "name": "eos Vanilla Cashmere Body Mist, 6 fl oz",
   "tagline": "6 fl oz, Vanilla Cashmere scent",
-  "description": "eos Cashmere Body Mist- Vanilla. 6 fl oz, Vanilla Cashmere scent",
+  "description": "If you already wear sweet vanilla lotion, this eos mist keeps the scent consistent. The 6 fl oz bottle holds a gourmand vanilla blend.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "eos",
@@ -3854,9 +3854,9 @@ export const products: Product[] = [
 {
   "id": "ad-134",
   "slug": "sol-de-janeiro-sol-de-janeiro-cheirosa-40",
-  "name": "Sol de Janeiro Cheirosa 40 Hair & Body Fragrance Mist",
+  "name": "Sol de Janeiro Cheirosa 40 Hair and Body Mist",
   "tagline": "240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
-  "description": "Sol de Janeiro Cheirosa 40 Hair & Body Fragrance Mist. 240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
+  "description": "Amber plum, jasmine and vanilla give Cheirosa 40 a sweet floral profile. This 240 mL bottle holds 8.1 fl oz of hair and body mist.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Sol de Janeiro",
@@ -3894,9 +3894,9 @@ export const products: Product[] = [
 {
   "id": "ad-135",
   "slug": "bella-vita-luxury-bellavita-luxury-honey-oud-eau",
-  "name": "Bella Vita Luxury Bellavita Luxury Honey Oud Eau de Parfum",
+  "name": "Bella Vita Luxury Honey Oud Eau de Parfum",
   "tagline": "100 ml (3.4 fl oz), scent Honey Oud",
-  "description": "Bella Vita Luxury Bellavita Luxury Honey Oud Eau de Parfum. 100 ml (3.4 fl oz), scent Honey Oud",
+  "description": "Honey Oud pairs a sweet gourmand character with oud. Try a sample first if you usually wear dry woods before committing to 100 mL.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Bella Vita Luxury",
@@ -3934,9 +3934,9 @@ export const products: Product[] = [
 {
   "id": "ad-136",
   "slug": "bodycology-bodycology-long-lasting-fragrance-body-mist-cherry",
-  "name": "Bodycology Long-Lasting Fragrance Body Mist, Cherry Blossom, 8",
+  "name": "Bodycology Cherry Blossom Body Mist, 8 fl oz",
   "tagline": "8 fl oz, Cherry Blossom floral scent",
-  "description": "Bodycology Long-Lasting Fragrance Body Mist, Cherry Blossom, 8. 8 fl oz, Cherry Blossom floral scent",
+  "description": "Bodycology Cherry Blossom leans sweet and floral. The 8 fl oz mist makes sense for someone who already enjoys soft blossom scents.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Bodycology",
@@ -3974,22 +3974,22 @@ export const products: Product[] = [
 {
   "id": "ad-137",
   "slug": "dossier-dossier-ambery-saffron-inspired-by-baccarat-rouge",
-  "name": "Dossier Ambery Saffron - Inspired by Baccarat Rouge",
-  "tagline": "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather,",
-  "description": "Dossier Ambery Saffron - Inspired by Baccarat Rouge. 1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leather, warm vanilla)",
+  "name": "Dossier Ambery Saffron, 50 mL",
+  "tagline": "50 mL amber fragrance with saffron and woody notes.",
+  "description": "Dossier pairs saffron with cedarwood and amber in this warm fragrance. Try a sample first if you usually reach for airy florals.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Dossier",
   "material": "Formula",
   "features": [
-    "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood, leathe",
+    "50 mL amber fragrance with saffron and woody notes.",
     "Dossier fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
       "label": "Details",
-      "value": "1.7 fl oz (50 ml), scent Ambery Saffron, unisex amber-woody (saffron, amber wood"
+      "value": "50 mL amber fragrance with saffron and woody notes."
     },
     {
       "label": "Brand",
@@ -4012,22 +4012,22 @@ export const products: Product[] = [
 {
   "id": "ad-138",
   "slug": "victoria-s-secret-victoria-s-secret-body-fragrance",
-  "name": "Victoria's Secret Body Fragrance Mist, Pure Seduction",
-  "tagline": "8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer mus",
-  "description": "Victoria's Secret Body Fragrance Mist, Pure Seduction. 8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer musk)",
+  "name": "Victoria’s Secret Pure Seduction Body Mist",
+  "tagline": "8.4 fl oz fruity floral mist with plum and freesia.",
+  "description": "Pure Seduction brings red plum and casaba melon together with freesia. This 8.4 fl oz body mist suits a taste for fruity florals.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Victoria's Secret",
   "material": "Formula",
   "features": [
-    "8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia, sheer m",
+    "8.4 fl oz fruity floral mist with plum and freesia.",
     "Victoria's Secret fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
       "label": "Details",
-      "value": "8.4 fl oz, scent Pure Seduction (fruity floral: casaba melon, red plum, freesia,"
+      "value": "8.4 fl oz fruity floral mist with plum and freesia."
     },
     {
       "label": "Brand",
@@ -4050,9 +4050,9 @@ export const products: Product[] = [
 {
   "id": "ad-139",
   "slug": "victoria-s-secret-victoria-s-secret-bombshell-summer",
-  "name": "Victoria's Secret Bombshell Summer Scented Fragrance Mist",
+  "name": "Victoria’s Secret Bombshell Summer Mist",
   "tagline": "8.4 fl oz, scent Bombshell Summer",
-  "description": "Victoria's Secret Bombshell Summer Scented Fragrance Mist. 8.4 fl oz, scent Bombshell Summer",
+  "description": "Look for “Summer” on the bottle if you want this fruity floral edition of Bombshell. This is the 8.4 fl oz fragrance mist.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Victoria's Secret",
@@ -4086,9 +4086,9 @@ export const products: Product[] = [
 {
   "id": "ad-140",
   "slug": "dime-beauty-dime-beauty-7-summers-perfume-women",
-  "name": "DIME Beauty 7 Summers Perfume for Women",
+  "name": "DIME Beauty 7 Summers Eau de Toilette, 50 mL",
   "tagline": "1.7 oz / 50 ml, Eau de Toilette (EDT), hypoallergenic",
-  "description": "DIME Beauty 7 Summers Perfume for Women. 1.7 oz / 50 ml, Eau de Toilette (EDT), hypoallergenic",
+  "description": "Check the concentration when comparing bottles of 7 Summers. This DIME Beauty fragrance comes as a 50 mL eau de toilette.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "DIME Beauty",
@@ -4126,9 +4126,9 @@ export const products: Product[] = [
 {
   "id": "ad-141",
   "slug": "dossier-dossier-ambery-vanilla-women-edp",
-  "name": "Dossier Ambery Vanilla - Women EDP",
+  "name": "Dossier Ambery Vanilla Eau de Parfum, 50 mL",
   "tagline": "1.7 fl oz (50 ml), scent Ambery Vanilla",
-  "description": "Dossier Ambery Vanilla - Women EDP. 1.7 fl oz (50 ml), scent Ambery Vanilla",
+  "description": "Dossier Ambery Vanilla is a sweet gourmand perfume for anyone who likes dessert scents. This bottle holds 50 mL of eau de parfum.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Dossier",
@@ -4166,9 +4166,9 @@ export const products: Product[] = [
 {
   "id": "ad-142",
   "slug": "phlur-phlur-body-mist-discovery-set-of-5",
-  "name": "PHLUR Body Mist Discovery Set of 5",
+  "name": "PHLUR Body Mist Discovery Set of Five",
   "tagline": "1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
-  "description": "PHLUR Body Mist Discovery Set of 5. 1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
+  "description": "Compare Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk and Paradise Nectar in five 1 fl oz mists before choosing a full bottle.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "PHLUR",
@@ -4206,22 +4206,22 @@ export const products: Product[] = [
 {
   "id": "ad-143",
   "slug": "k18-k18-leave-in-molecular-repair-hair-mask",
-  "name": "K18 Leave-In Molecular Repair Hair Mask",
-  "tagline": "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemica",
-  "description": "K18 Leave-In Molecular Repair Hair Mask. 1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemical and heat damage",
+  "name": "K18 Leave-In Molecular Repair Hair Mask, 50 mL",
+  "tagline": "50 mL leave-in treatment with a four-minute wait.",
+  "description": "K18’s peptide mask adds a four-minute pause to wash day. The leave-in format suits bleached or color-treated hair routines.",
   "category": "hair",
   "collection": "Hair",
   "brand": "K18",
   "material": "Formula",
   "features": [
-    "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, color, chemi",
+    "50 mL leave-in treatment with a four-minute wait.",
     "K18 hair",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
       "label": "Details",
-      "value": "1.7 Fl Oz (50 ml), 4-minute leave-in peptide treatment that repairs bleach, colo"
+      "value": "50 mL leave-in treatment with a four-minute wait."
     },
     {
       "label": "Brand",
@@ -4242,9 +4242,9 @@ export const products: Product[] = [
 {
   "id": "ad-144",
   "slug": "cerave-cerave-gentle-hydrating-shampoo-hyaluronic-acid-hair",
-  "name": "CeraVe Gentle Hydrating Shampoo with Hyaluronic Acid for",
+  "name": "CeraVe Gentle Hydrating Shampoo, 12 fl oz",
   "tagline": "12 fl oz, fragrance-free/unscented formula",
-  "description": "CeraVe Gentle Hydrating Shampoo with Hyaluronic Acid for. 12 fl oz, fragrance-free/unscented formula",
+  "description": "CeraVe pairs hyaluronic acid with a fragrance-free shampoo formula. Pick the 12 fl oz bottle if you prefer an unscented wash.",
   "category": "hair",
   "collection": "Hair",
   "brand": "CeraVe",
@@ -4282,9 +4282,9 @@ export const products: Product[] = [
 {
   "id": "ad-145",
   "slug": "herbal-essences-herbal-essences-shampoo-conditioner-set-rose",
-  "name": "Herbal Essences Shampoo & Conditioner Set, Rose Hips -",
+  "name": "Herbal Essences Rose Hips Shampoo and Conditioner",
   "tagline": "29.2 fl oz each (2-pack), rose hips scent",
-  "description": "Herbal Essences Shampoo & Conditioner Set, Rose Hips -. 29.2 fl oz each (2-pack), rose hips scent",
+  "description": "This rose-scented set includes two 29.2 fl oz bottles, one each of shampoo and conditioner. Allow space for both on the shower shelf.",
   "category": "hair",
   "collection": "Hair",
   "brand": "Herbal Essences",
@@ -4322,9 +4322,9 @@ export const products: Product[] = [
 {
   "id": "ad-146",
   "slug": "conair-conair-curling-iron-brush-short-hair-nylon",
-  "name": "Conair Curling Iron Brush for Short Hair, Nylon",
+  "name": "Conair ¾-Inch Curling Brush for Short Hair",
   "tagline": "¾-in barrel, 25 heat settings",
-  "description": "Conair Curling Iron Brush for Short Hair, Nylon. ¾-in barrel, 25 heat settings",
+  "description": "A narrow barrel wrapped in nylon bristles helps catch shorter layers. This Conair curling brush gives you 25 heat settings to choose from.",
   "category": "tools",
   "collection": "Tools",
   "brand": "Conair",
@@ -4362,9 +4362,9 @@ export const products: Product[] = [
 {
   "id": "ad-147",
   "slug": "salt-stone-salt-stone-hair-body-mist-women",
-  "name": "Salt & Stone Hair & Body Mist for Women &",
+  "name": "Salt & Stone Saffron & Cedar Hair and Body Mist",
   "tagline": "3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
-  "description": "Salt & Stone Hair & Body Mist for Women &. 3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
+  "description": "Saffron & Cedar brings a sweet amber note to a woody fragrance. One 100 mL Salt & Stone mist covers both hair and body.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Salt & Stone",
@@ -4402,9 +4402,9 @@ export const products: Product[] = [
 {
   "id": "ad-148",
   "slug": "lattafa-lattafa-angham-eau-de-parfum",
-  "name": "Lattafa Angham Eau de Parfum",
+  "name": "Lattafa Angham Eau de Parfum, 100 mL",
   "tagline": "100 ml, unisex EDP",
-  "description": "Lattafa Angham Eau de Parfum. 100 ml, unisex EDP",
+  "description": "Praline and cacao give the original Angham a dessert-like sweetness. Choose this 100 mL unisex perfume if you enjoy gourmand scents.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Lattafa",
@@ -4442,9 +4442,9 @@ export const products: Product[] = [
 {
   "id": "ad-149",
   "slug": "lattafa-lattafa-angham-second-song-eau-de-parfum",
-  "name": "Lattafa Angham Second Song Eau de Parfum 100ml",
+  "name": "Lattafa Angham Second Song Eau de Parfum",
   "tagline": "100 ml, scent Angham Second Song (unisex oriental vanilla)",
-  "description": "Lattafa Angham Second Song Eau de Parfum 100ml. 100 ml, scent Angham Second Song (unisex oriental vanilla)",
+  "description": "Look for Second Song on the box when shopping for this vanilla-led edition of Angham. The unisex eau de parfum comes in a 100 mL bottle.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Lattafa",
@@ -4482,22 +4482,22 @@ export const products: Product[] = [
 {
   "id": "ad-150",
   "slug": "lattafa-lattafa-angham-citrus-spicy-gourmand-musky-perfume",
-  "name": "Lattafa Angham – Citrus, Spicy, Gourmand, Musky –",
-  "tagline": "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong fo",
-  "description": "Lattafa Angham – Citrus, Spicy, Gourmand, Musky –. 250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla)",
+  "name": "Lattafa Angham Perfume Mist, 250 mL",
+  "tagline": "Check the bottle size and fragrance format before ordering.",
+  "description": "Choose the 250 mL Angham perfume mist for a sweet blend of praline and vanilla. Check the label to distinguish it from the 100 mL eau de parfum.",
   "category": "fragrance",
   "collection": "Fragrance",
   "brand": "Lattafa",
   "material": "Formula",
   "features": [
-    "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla), wrong ",
+    "Check the bottle size and fragrance format before ordering.",
     "Lattafa fragrance",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
       "label": "Details",
-      "value": "250 ml / 8.45 fl oz, scent Angham (sandalwood, coffee & whiskey, spiced vanilla)"
+      "value": "250 mL perfume mist"
     },
     {
       "label": "Brand",
@@ -4506,7 +4506,7 @@ export const products: Product[] = [
   ],
   "priceHint": 15,
   "asin": "B0FHBRTBFK",
-  "searchKeywords": "Lattafa Lattafa Angham – Citrus, Spicy, Gourmand, Musky –",
+  "searchKeywords": "Lattafa Angham Perfume Mist 250 mL",
   "badge": "New",
   "images": [
     "https://m.media-amazon.com/images/I/61MP+H2Y0BL._AC_SL1500_.jpg",
@@ -4519,9 +4519,9 @@ export const products: Product[] = [
 {
   "id": "ad-151",
   "slug": "maybelline-maybelline-instant-age-rewind-eraser-dark-circles",
-  "name": "Maybelline Instant Age Rewind Eraser Dark Circles Multi-Use",
+  "name": "Maybelline Instant Age Rewind Eraser Concealer 110",
   "tagline": "0.2 fl oz, shade 110, up to 12HR wear natural finish",
-  "description": "Maybelline Instant Age Rewind Eraser Dark Circles Multi-Use. 0.2 fl oz, shade 110, up to 12HR wear natural finish",
+  "description": "Shade 110 of Instant Age Rewind has a natural finish. Choose this 0.2 fl oz concealer for targeted coverage around the eyes.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Maybelline",
@@ -4559,9 +4559,9 @@ export const products: Product[] = [
 {
   "id": "ad-152",
   "slug": "maybelline-maybelline-fit-me-matte-poreless-pressed-face",
-  "name": "Maybelline Fit Me Matte + Poreless Pressed Face",
+  "name": "Maybelline Fit Me Matte + Poreless Powder 120",
   "tagline": "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
-  "description": "Maybelline Fit Me Matte + Poreless Pressed Face. Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
+  "description": "Classic Ivory is shade 120 in this pressed powder. Fit Me Matte + Poreless suits normal to oily skin when you want a low-shine finish.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Maybelline",
@@ -4574,7 +4574,7 @@ export const products: Product[] = [
   "specs": [
     {
       "label": "Details",
-      "value": "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin, wrong fo"
+      "value": "Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin"
     },
     {
       "label": "Brand",
@@ -4599,9 +4599,9 @@ export const products: Product[] = [
 {
   "id": "ad-153",
   "slug": "e-l-f-e-l-f-power-grip",
-  "name": "e.l.f. Power Grip Primer",
+  "name": "e.l.f. Power Grip Primer, Translucent Gel",
   "tagline": "0.811 fl oz, translucent gel finish",
-  "description": "e.l.f. Power Grip Primer. 0.811 fl oz, translucent gel finish",
+  "description": "The translucent e.l.f. primer feels tacky as it sets. Try a thin layer if you want foundation to stay in place without adding another tint.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "e.l.f.",
@@ -4639,9 +4639,9 @@ export const products: Product[] = [
 {
   "id": "ad-154",
   "slug": "t3-t3-switch-kit-classic-trio-interchangeable-curling",
-  "name": "T3 Switch Kit Classic Trio Interchangeable Curling Iron",
+  "name": "T3 Switch Kit Classic Trio Curling Iron",
   "tagline": "3 ceramic clip barrels, 9 adjustable heat settings",
-  "description": "T3 Switch Kit Classic Trio Interchangeable Curling Iron. 3 ceramic clip barrels, 9 adjustable heat settings",
+  "description": "Three ceramic clip barrels let you change curl size with one handle. The T3 Switch Kit Classic Trio has nine heat settings.",
   "category": "tools",
   "collection": "Tools",
   "brand": "T3",
@@ -4679,9 +4679,9 @@ export const products: Product[] = [
 {
   "id": "ad-155",
   "slug": "t3-t3-curlwrap-automatic-rotating-curling-iron-longer",
-  "name": "T3 CurlWrap Automatic Rotating Curling Iron with Longer",
+  "name": "T3 CurlWrap 1-Inch Automatic Curling Iron",
   "tagline": "1\" barrel, 9 heat settings, 2 timer settings, auto-rotating ceramic barrel",
-  "description": "T3 CurlWrap Automatic Rotating Curling Iron with Longer. 1\" barrel, 9 heat settings, 2 timer settings, auto-rotating ceramic barrel",
+  "description": "The ceramic barrel rotates for you on this 1-inch T3 curling iron. Two timer options and nine heat settings let you adjust each curl.",
   "category": "tools",
   "collection": "Tools",
   "brand": "T3",
@@ -4719,9 +4719,9 @@ export const products: Product[] = [
 {
   "id": "ad-156",
   "slug": "hot-tools-hot-tools-professional-1-25-extended",
-  "name": "Hot Tools Professional 1.25\" Extended Barrel Curling Iron",
+  "name": "Hot Tools 1¼-Inch Extended Barrel Curling Iron",
   "tagline": "1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
-  "description": "Hot Tools Professional 1.25\" Extended Barrel Curling Iron. 1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
+  "description": "A 6-inch gold barrel gives long sections room to wrap. Choose the 1¼-inch Hot Tools iron for a wider bend and looser curls.",
   "category": "tools",
   "collection": "Tools",
   "brand": "Hot Tools",
@@ -4756,9 +4756,9 @@ export const products: Product[] = [
 {
   "id": "ad-157",
   "slug": "hot-tools-hot-tools-24k-gold-professional-1",
-  "name": "Hot Tools 24K Gold Professional 1/2\" Extended Barrel Curling",
+  "name": "Hot Tools 24K Gold ½-Inch Extended Curling Iron",
   "tagline": "1/2\" barrel, tight curls; wrong for those who want loose waves",
-  "description": "Hot Tools 24K Gold Professional 1/2\" Extended Barrel Curling. 1/2\" barrel, tight curls; wrong for those who want loose waves",
+  "description": "The slim half-inch barrel shapes tight curls and fits shorter layers. Choose a wider Hot Tools barrel if you prefer loose waves.",
   "category": "tools",
   "collection": "Tools",
   "brand": "Hot Tools",
@@ -4792,9 +4792,9 @@ export const products: Product[] = [
 {
   "id": "ad-158",
   "slug": "hot-tools-hot-tools-professional-3-4-extended",
-  "name": "Hot Tools Professional 3/4\" Extended Barrel Curling Iron",
+  "name": "Hot Tools ¾-Inch Extended Barrel Curling Iron",
   "tagline": "3/4 inch barrel, 450 °F max heat, ideal for defined curls",
-  "description": "Hot Tools Professional 3/4\" Extended Barrel Curling Iron. 3/4 inch barrel, 450 °F max heat, ideal for defined curls",
+  "description": "The ¾-inch Hot Tools barrel gives a more defined curl than a wide iron. Its extended length leaves extra room for longer sections.",
   "category": "tools",
   "collection": "Tools",
   "brand": "Hot Tools",
@@ -4828,9 +4828,9 @@ export const products: Product[] = [
 {
   "id": "ad-159",
   "slug": "ghd-ghd-platinum-styler-1-flat-iron-hair",
-  "name": "ghd Platinum+ Styler 1\" Flat Iron Hair Straightener,",
+  "name": "ghd Platinum+ 1-Inch Flat Iron",
   "tagline": "1 inch plates, locked at 365°F with no dial",
-  "description": "ghd Platinum+ Styler 1\" Flat Iron Hair Straightener,. 1 inch plates, locked at 365°F with no dial",
+  "description": "The ghd Platinum+ keeps its 1-inch plates at 365°F. It suits a simple styling routine if you prefer to skip temperature adjustments.",
   "category": "tools",
   "collection": "Tools",
   "brand": "ghd",
@@ -4868,9 +4868,9 @@ export const products: Product[] = [
 {
   "id": "ad-160",
   "slug": "bio-ionic-bio-ionic-twist-3-in-1",
-  "name": "Bio Ionic Twist 3-in-1 Interchangeable Curling Iron & Wand",
+  "name": "Bio Ionic Twist 3-in-1 Curling Iron and Wand",
   "tagline": "0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F",
-  "description": "Bio Ionic Twist 3-in-1 Interchangeable Curling Iron & Wand. 0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F",
+  "description": "Switch from a half-inch wand to a 1-inch tapered barrel or a 1¼-inch clip iron. The Bio Ionic Twist offers six heat settings.",
   "category": "tools",
   "collection": "Tools",
   "brand": "Bio Ionic",
@@ -4883,7 +4883,7 @@ export const products: Product[] = [
   "specs": [
     {
       "label": "Details",
-      "value": "0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F, wrong fo"
+      "value": "0.5\" wand, 1\" tapered, 1.25\" clip barrels; 6 heat settings up to 430°F"
     },
     {
       "label": "Brand",
@@ -4908,9 +4908,9 @@ export const products: Product[] = [
 {
   "id": "ad-161",
   "slug": "imissiu-imissiu-tourmaline-3-in-1-curling-wand",
-  "name": "iMissiu Tourmaline 3 in 1 Curling Wand Set",
+  "name": "iMissiu Tourmaline 3-in-1 Curling Wand Set",
   "tagline": "20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
-  "description": "iMissiu Tourmaline 3 in 1 Curling Wand Set. 20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
+  "description": "Two tapered ceramic barrels and a 25 mm barrel let you vary curl size. This iMissiu set ranges from 302°F to 410°F.",
   "category": "tools",
   "collection": "Tools",
   "brand": "iMissiu",
@@ -4948,9 +4948,9 @@ export const products: Product[] = [
 {
   "id": "ad-162",
   "slug": "dyson-dyson-corrale-hair-straightener",
-  "name": "Dyson Corrale™ Hair Straightener",
+  "name": "Dyson Corrale Cordless Straightener Set",
   "tagline": "4 Piece Set, 410°F max heat, cordless up to 30 minutes",
-  "description": "Dyson Corrale™ Hair Straightener. 4 Piece Set, 410°F max heat, cordless up to 30 minutes",
+  "description": "The four-piece Dyson Corrale set offers up to 30 minutes of cordless styling. Compare that window with your usual straightening time.",
   "category": "tools",
   "collection": "Tools",
   "brand": "Dyson",
@@ -4988,9 +4988,9 @@ export const products: Product[] = [
 {
   "id": "ad-163",
   "slug": "eltamd-eltamd-uv-clear-face-sunscreen-zinc-oxide",
-  "name": "EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide",
+  "name": "EltaMD UV Clear Tinted Face Sunscreen SPF 46",
   "tagline": "Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
-  "description": "EltaMD UV Clear Tinted Face Sunscreen with Zinc Oxide. Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
+  "description": "EltaMD UV Clear Tinted combines SPF 46 with a hint of color. The 1.7 oz zinc oxide face lotion is oil-free and fragrance-free.",
   "category": "sun-spf",
   "collection": "Sun Spf",
   "brand": "EltaMD",
@@ -5028,22 +5028,22 @@ export const products: Product[] = [
 {
   "id": "ad-164",
   "slug": "blue-lizard-blue-lizard-sensitive-mineral-sunscreen-spf",
-  "name": "Blue Lizard Sensitive Mineral Sunscreen SPF 50 Sunscreen Lotion",
-  "tagline": "5 fl oz, SPF 50, 100% mineral actives (zinc oxide/titanium dioxide), fragrance-free, wrong",
-  "description": "Blue Lizard Sensitive Mineral Sunscreen SPF 50 Sunscreen Lotion. 5 fl oz, SPF 50, 100% mineral actives (zinc oxide/titanium dioxide), fragrance-free",
+  "name": "Blue Lizard Sensitive Mineral Sunscreen SPF 50",
+  "tagline": "5 fl oz fragrance-free lotion with zinc oxide and titanium dioxide.",
+  "description": "Blue Lizard Sensitive uses zinc oxide and titanium dioxide as its mineral filters. This fragrance-free SPF 50 lotion comes in a 5 fl oz size.",
   "category": "sun-spf",
   "collection": "Sun Spf",
   "brand": "Blue Lizard",
   "material": "Formula",
   "features": [
-    "5 fl oz, SPF 50, 100% mineral actives (zinc oxide/titanium dioxide), fragrance-free, wro",
+    "5 fl oz fragrance-free lotion with zinc oxide and titanium dioxide.",
     "Blue Lizard sun spf",
     "Confirm the live Amazon page before you buy"
   ],
   "specs": [
     {
       "label": "Details",
-      "value": "5 fl oz, SPF 50, 100% mineral actives (zinc oxide/titanium dioxide), fragrance-f"
+      "value": "5 fl oz fragrance-free lotion with zinc oxide and titanium dioxide."
     },
     {
       "label": "Brand",
@@ -5063,9 +5063,9 @@ export const products: Product[] = [
 {
   "id": "ad-165",
   "slug": "neutrogena-neutrogena-ultra-sheer-dry-touch-sunscreen-lotion",
-  "name": "Neutrogena Ultra Sheer Dry Touch Sunscreen Lotion, SPF",
+  "name": "Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 70",
   "tagline": "3 fl. oz, SPF 70, dry-touch matte finish, water-resistant up to 80 minutes",
-  "description": "Neutrogena Ultra Sheer Dry Touch Sunscreen Lotion, SPF. 3 fl. oz, SPF 70, dry-touch matte finish, water-resistant up to 80 minutes",
+  "description": "Choose Ultra Sheer Dry-Touch for a matte finish. This 3 fl oz SPF 70 lotion lists up to 80 minutes of water resistance.",
   "category": "sun-spf",
   "collection": "Sun Spf",
   "brand": "Neutrogena",
@@ -5103,9 +5103,9 @@ export const products: Product[] = [
 {
   "id": "ad-166",
   "slug": "ogx-ogx-renewing-argan-oil-of-morocco-shampoo",
-  "name": "OGX Renewing + Argan Oil of Morocco Shampoo",
+  "name": "OGX Renewing Argan Oil of Morocco Shampoo",
   "tagline": "13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
-  "description": "OGX Renewing + Argan Oil of Morocco Shampoo. 13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
+  "description": "A Moroccan oil scent is part of this OGX wash. Choose the 13 fl oz shampoo if you like fragranced hair care with sulfate-free surfactants.",
   "category": "hair",
   "collection": "Hair",
   "brand": "OGX",
@@ -5143,9 +5143,9 @@ export const products: Product[] = [
 {
   "id": "ad-167",
   "slug": "nexxus-nexxus-keraphix-repair-shampoo-damaged-hair",
-  "name": "Nexxus KERAPHIX Repair Shampoo for Damaged Hair",
+  "name": "Nexxus Keraphix Repair Shampoo for Damaged Hair",
   "tagline": "13.5 fl oz, KRT Keratin Resistance Therapy, for damaged hair",
-  "description": "Nexxus KERAPHIX Repair Shampoo for Damaged Hair. 13.5 fl oz, KRT Keratin Resistance Therapy, for damaged hair",
+  "description": "The 13.5 fl oz Keraphix shampoo is the cleansing step in the Nexxus Keratin Resistance Therapy range for damaged hair.",
   "category": "hair",
   "collection": "Hair",
   "brand": "Nexxus",
@@ -5183,9 +5183,9 @@ export const products: Product[] = [
 {
   "id": "ad-168",
   "slug": "luseta-luseta-rosemary-mint-shampoo-conditioner-set-hair",
-  "name": "Luseta Rosemary Mint Shampoo and Conditioner Set for",
+  "name": "Luseta Rosemary Mint Shampoo and Conditioner",
   "tagline": "16.9 oz x 2, rosemary mint scent",
-  "description": "Luseta Rosemary Mint Shampoo and Conditioner Set for. 16.9 oz x 2, rosemary mint scent",
+  "description": "The Luseta duo carries an herbal mint scent through both wash steps. Each bottle holds 16.9 oz of shampoo or conditioner.",
   "category": "hair",
   "collection": "Hair",
   "brand": "Luseta",
@@ -5225,7 +5225,7 @@ export const products: Product[] = [
   "slug": "hask-hask-monoi-coconut-oil-nourishing-shampoo",
   "name": "HASK Monoi Coconut Oil Nourishing Shampoo",
   "tagline": "355 ml, scent Coconut/Monoi",
-  "description": "HASK Monoi Coconut Oil Nourishing Shampoo. 355 ml, scent Coconut/Monoi",
+  "description": "Coconut and monoi give this HASK shampoo a tropical scent. The 355 mL bottle suits anyone who likes fragrance in their wash routine.",
   "category": "hair",
   "collection": "Hair",
   "brand": "HASK",
@@ -5263,9 +5263,9 @@ export const products: Product[] = [
 {
   "id": "ad-170",
   "slug": "kitsch-kitsch-rice-water-solid-shampoo-conditioner-set",
-  "name": "Kitsch Rice Water Solid Shampoo and Conditioner Set",
+  "name": "Kitsch Rice Water Shampoo and Conditioner Bars",
   "tagline": "6.5 oz total (2 bars), rice water scent",
-  "description": "Kitsch Rice Water Solid Shampoo and Conditioner Set. 6.5 oz total (2 bars), rice water scent",
+  "description": "Two rice water bars replace liquid shampoo and conditioner in your travel kit. Together they weigh 6.5 oz, so pack a case for each.",
   "category": "hair",
   "collection": "Hair",
   "brand": "Kitsch",
@@ -5303,9 +5303,9 @@ export const products: Product[] = [
 {
   "id": "ad-171",
   "slug": "grande-cosmetics-grande-cosmetics-grandelash-md-lash-enhanci-2",
-  "name": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum",
+  "name": "Grande Cosmetics GrandeLASH-MD Lash Serum, 2 mL",
   "tagline": "2 ml tube on this listing, not the 1 ml starter",
-  "description": "Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum. 2 ml tube on this listing, not the 1 ml starter",
+  "description": "The 2 mL GrandeLASH-MD lash serum holds twice the volume of the 1 mL starter. Check the tube size when comparing refills.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Grande Cosmetics",
@@ -5339,9 +5339,9 @@ export const products: Product[] = [
 {
   "id": "ad-172",
   "slug": "julep-julep-eyeshadow-101-cr-me-to-powder",
-  "name": "Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer",
+  "name": "Julep Eyeshadow 101 Stick in Champagne Shimmer",
   "tagline": "Champagne Shimmer shade, shimmer finish",
-  "description": "Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer. Champagne Shimmer shade, shimmer finish",
+  "description": "Champagne Shimmer catches light on the lids. This Julep shadow starts as a cream and settles into a powder finish with visible sparkle.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Julep",
@@ -5379,9 +5379,9 @@ export const products: Product[] = [
 {
   "id": "ad-173",
   "slug": "thrive-causemetics-thrive-causemetics-liquid-lash-extensions-mascara",
-  "name": "Thrive Causemetics Liquid Lash Extensions Mascara",
+  "name": "Thrive Liquid Lash Extensions Mascara in Brynn",
   "tagline": "0.38 oz, shade Brynn (Rich Black)",
-  "description": "Thrive Causemetics Liquid Lash Extensions Mascara. 0.38 oz, shade Brynn (Rich Black)",
+  "description": "Brynn is the rich black shade in this 0.38 oz Thrive Causemetics mascara. Choose a waterproof formula instead for swimming.",
   "category": "makeup",
   "collection": "Makeup",
   "brand": "Thrive Causemetics",
