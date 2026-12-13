@@ -27,6 +27,7 @@ import { AffiliateNote } from '../components/AffiliateNote'
 import { StarRating } from '../components/StarRating'
 import { Seo } from '../components/Seo'
 import { getProductEnrichment } from '../data/productEnrichments'
+import { buyerGuidesForProduct } from '../data/buyerGuides'
 import { guidesForProduct } from '../data/giftGuides'
 import { affiliateUrl } from '../lib/amazon'
 import { trackAmazonClick, trackViewItem } from '../lib/analytics'
@@ -105,6 +106,7 @@ export function ProductPage() {
   // Local alias so nested handlers keep the narrowed product type
   const p = product
   const enrichment = getProductEnrichment(p.slug)
+  const onBuyerGuides = buyerGuidesForProduct(p.slug)
   const onGiftGuides = guidesForProduct(p.slug)
   const shopUrl = affiliateUrl({
     asin: p.asin,
@@ -322,6 +324,25 @@ export function ProductPage() {
                 </li>
               ))}
             </ul>
+
+            {onBuyerGuides.length > 0 && (
+              <div className="rounded-xl border border-line bg-card/80 px-4 py-3">
+                <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-muted mb-2">
+                  Compare in our buyer guides
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {onBuyerGuides.map((g) => (
+                    <Link
+                      key={g.slug}
+                      to={`/guides/${g.slug}`}
+                      className="rounded-full border border-bamboo/25 bg-bamboo/5 px-3 py-1 text-xs font-semibold text-bamboo hover:border-bamboo/50 transition"
+                    >
+                      {g.title}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {onGiftGuides.length > 0 && (
               <div className="rounded-xl border border-line bg-card/80 px-4 py-3">

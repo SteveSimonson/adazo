@@ -27,6 +27,7 @@
       "bucket_name": "adazo-media"
     }
   ],
+  "analytics_engine_datasets": [{ "binding": "EVENTS", "dataset": "adazo_events" }],
   "observability": {
     "enabled": true
   }

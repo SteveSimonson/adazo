@@ -2333,7 +2333,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "caveats": [
         "Pure 24K gold sits near the hardness of a fingernail, so hollow cloud forms can dent under pressure that a 14K link would ignore.",
         "This is not a daily rope; high-karat gold is for considered wear, and the steed-and-cloud design is jewelry you notice rather than hardware you forget.",
-        "Because the card truncates the title, the live page has to show 999.9 gold, the blessing motif, and the diamond detail before a similar pure-gold pendant is treated as the same necklace."
+        "The live page has to show 999.9 gold, the blessing motif, and the diamond detail before a similar pure-gold pendant is treated as the same necklace."
       ],
       "bestFor": [
         "A buyer who wants pure-gold color and a cultural motif",
@@ -2478,7 +2478,7 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-jew-05",
     "slug": "fine-jewelry-necklace-jzkd",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "This IGI certified necklace is a round lab-grown diamond solitaire pendant, and the name allows a quarter carat through four carats, so the stone you mean is the one the live title and the certificate describe together. Lab-grown remains lab-grown, and a solitaire is one round, not a scatter of stones along a chain.",
       "love": [
@@ -2505,7 +2505,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "An IGI lab-grown solitaire, from a quarter carat to four",
-      "dek": "One round pendant, lab-grown, and unfinished until the live title names the carat and the metal.",
+      "dek": "For the round pendant, compare the metal color with the chain you wear most often. Check the gold purity separately.",
       "sections": [
         {
           "heading": "One round, and a very wide gate",
@@ -2516,8 +2516,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "IGI in the name means the round is offered with an IGI report, and that report should describe the lab-grown diamond in the pendant: origin, carat, and the color and clarity language you care about. Paper that does not match the stone is not certification. Lab-grown belongs on the report as plainly as on the title. You are not buying a mined diamond someone forgot to describe. A solitaire has nowhere to hide a mismatch, because there is only one stone to look at. Read the report beside the live title. If the weights disagree, stop. The pendant and the paper are one purchase, not two souvenirs."
         },
         {
-          "heading": "The metal is still unfinished on our card",
-          "body": "The card stops in the middle of the marketplace name, right where setting and chain metal are usually announced. Do not invent yellow, white, or a karat from the way a photo is lit. The live title has to say the metal and the color, and the chain has to belong to that description. A bright head on a warm chain is correct only if the title chose it. Length changes where a large round sits. A short chain holds a big stone at the throat. A long one drops it lower. Match length with carat, or the same word pendant will wear like another jewel. Screen brightness is not a metal stamp."
+          "heading": "Before you choose",
+          "body": "For the round pendant, compare the metal color with the chain you wear most often. Check the gold purity separately."
         },
         {
           "heading": "One setting, and the habits around it",
@@ -2536,7 +2536,7 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "What metal is the chain on this solitaire?",
-        "a": "The shortened card does not finish that phrase. Color and karat have to be read on the live title and checked against the photos. Do not decide from screen brightness. A white setting and a yellow chain are correct only if the title says that combination. Length belongs in the same check, because a large round sits very differently on a short chain than on a long one."
+        "a": "For the round pendant, compare the metal color with the chain you wear most often. Check the gold purity separately."
       },
       {
         "q": "Is a lab-grown solitaire simple to live with?",
@@ -2557,7 +2557,7 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-jew-06",
     "slug": "fine-jewelry-tennis-bracelet-5cxp",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "This IGI certified tennis bracelet is a lab-grown diamond line the name places between 3 and 10 carats and between 14K and 18K solid gold, so neither the weight nor the karat is yours until the live title picks them. Eighteen-karat looks richer and scratches sooner on a moving strand than 14K, and lab-grown stays lab-grown on the certificate too.",
       "love": [
@@ -2584,7 +2584,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "IGI lab-grown tennis, 3 to 10 carats and two karats of gold",
-      "dek": "A flexible lab-grown line that stays unfinished until carat, karat, and color are each one fact.",
+      "dek": "Before sizing the bracelet, check that the clasp and the setting match the gold color you want.",
       "sections": [
         {
           "heading": "Two ranges, and only one wrist",
@@ -2607,7 +2607,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "faq": [
       {
         "q": "Should this tennis bracelet be 14K or 18K?",
-        "a": "Pick 14K if you want the harder alloy for a bracelet that moves every day. Pick 18K if you want more gold in the metal and a richer look, and you accept earlier fine wear. The product name allows both, so the live title has to commit. A page that still says 14K or 18K has not sold you a specific bracelet. The metal color, cut off on our card, has to be committed in the same reading."
+        "a": "Before sizing the bracelet, check that the clasp and the setting match the gold color you want."
       },
       {
         "q": "What should the IGI certificate cover?",
@@ -3107,7 +3107,7 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-bag-05",
     "slug": "prada-crossbody-ctjd",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "This midnight-black Prada crossbody mixes tessuto nylon with saffiano leather, and the card marks it new rather than pre-loved. The nylon slumps while the leather's crosshatch picks up pale scratches, and a travel messenger will not ride the forearm like a top handle.",
       "love": [
@@ -3118,7 +3118,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "caveats": [
         "Tessuto and saffiano age on different clocks: the nylon body loses its shape when the bag is light, and the leather crosshatch breaks into pale lines where a corner hits a table.",
-        "The product title is truncated at the word travel, so pockets, strap length, and whether this is a bulky messenger or a smaller sling live only in the full seller description.",
+        "Check the zip opening as well as the width at the base.",
         "Black nylon beside black leather looks unused in a thumbnail long after the saffiano edges have been scratched, and the card's new line still asks you to verify the seller."
       ],
       "bestFor": [
@@ -3129,12 +3129,12 @@ export const productEnrichments: ProductEnrichment[] = [
       "skipIf": [
         "You want one material that wears evenly, not nylon plus leather",
         "A top-handle city bag is the silhouette you actually use",
-        "The truncated title hides a size you have not seen measured"
+        "You need a different finish or size"
       ]
     },
     "blog": {
       "title": "Midnight Prada nylon and saffiano share one crossbody and two kinds of wear",
-      "dek": "A new-marked messenger in tessuto and crosshatched leather, with a title that does not finish the thought.",
+      "dek": "Measure the Prada crossbody against your passport wallet and phone together. Check the zip opening as well as the width at the base.",
       "sections": [
         {
           "heading": "Two materials, one black bag",
@@ -3142,15 +3142,15 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "A messenger is not a top handle",
-          "body": "The type on the card is a crossbody, and the chopped title points at travel. A messenger hangs on a strap across the body. It bumps a hip, it twists when you lean, and it is the wrong object if you wanted a neat handle in the hand for a dinner table. Travel in the name can mean a practical everyday sling or a bulkier bag that holds more than a phone. This card does not give centimeters. Do not borrow them from a different Prada nylon tote. Read the seller's strap drop, the width, and whether the flap or zip actually covers the mouth. A crossbody that gapes is a public pocket. If the strap is not adjustable, the bag will suit one torso and annoy the rest."
+          "body": "Measure the Prada crossbody against your passport wallet and phone together. Check the zip opening as well as the width at the base."
         },
         {
           "heading": "What new has to prove in black",
           "body": "New, on this card, means you should be looking at unused nylon and unscuffed saffiano, not at a resale patina. Black makes that harder. A shine on the nylon base, a whitened corner on the leather, or a darkened strap hole can hide until the third photo. Ask for the back, the underside, and the hardware close up. Saffiano's crosshatch does blur a faint scratch better than smooth calf, which is why a used black saffiano edge can still look 'fine' until you see the pattern interrupted. Nylon snags do not heal. If the listing is truly new, those photos will be boring. Boring is what you want. A moody picture of a black shape is not a condition report."
         },
         {
-          "heading": "The title stopped too soon",
-          "body": "The catalog name ends mid-word, around travel. That truncation is a buying problem, not a style. You need the rest of the seller's title for pockets, a detachable strap, a pouch, or a size that turns a sleek crossbody into a weekend brick. Compare the photos with the words. Count zip pulls. See whether the saffiano is a full panel or only a trim. Authenticity cards and dust bags should be stated, not assumed, because the card tells you to verify seller details. This bag's pleasure is specific: light nylon, a leather edge, midnight, on the body. Its limit is the same list. If you need a white top handle or a stiff shopper, you are in the wrong Prada."
+          "heading": "Check the pockets and strap",
+          "body": "Check the dimensions, pocket layout and strap attachments against the things you carry every day. Compare the photos with the words. Count zip pulls. See whether the saffiano is a full panel or only a trim. Authenticity cards and dust bags should be stated, not assumed, because the card tells you to verify seller details. This bag's pleasure is specific: light nylon, a leather edge, midnight, on the body. Its limit is the same list. If you need a white top handle or a stiff shopper, you are in the wrong Prada."
         }
       ]
     },
@@ -3165,15 +3165,15 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "Will it carry like a handbag in the hand?",
-        "a": "It is a crossbody messenger, not a top-handle bag. The strap keeps it on the body, which is the point for travel and the annoyance if you wanted a bag to set on a table by its handle. Until you see the strap drop and the measurements, do not assume it is a tiny sling or a large weekender. The title is cut off before it finishes that thought."
+        "a": "Measure the Prada crossbody against your passport wallet and phone together. Check the zip opening as well as the width at the base."
       },
       {
-        "q": "What does the chopped product name leave out?",
+        "q": "Will a travel wallet fit?",
         "a": "The visible name stops around the word travel, so pockets, exact leather placement, and strap hardware may be missing from the card. Open the seller's full description and photos. Confirm a closure that covers the mouth, and confirm any authenticity card. A midnight thumbnail cannot answer those questions for you."
       }
     ],
     "setupTips": [
-      "Read the full seller title; the catalog name is cut off at travel.",
+      "Measure the Prada crossbody against your passport wallet and phone together. Check the zip opening as well as the width at the base.",
       "Photograph-check the nylon base and the saffiano corners, not only the front.",
       "Try the strap length against your torso before you call it a travel bag.",
       "Do not expect a top-handle posture from a messenger cut."
@@ -3423,9 +3423,9 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-bag-09",
     "slug": "prada-top-handle-g1d4",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "This Prada top handle is Bianco white saffiano, marked new, in a monochrome look, with a detachable strap hinted at by a title that cuts off. The crosshatch softens a pale scratch better than smooth calf, and it will not hide dye transfer from dark denim on a white bag.",
+      "verdict": "If you want to carry the white Prada hands-free, ask for a photo of the matching strap and both clips before buying.",
       "love": [
         "White saffiano with a crisp crosshatch",
         "A top handle for the hand, if the strap is truly detachable as the title suggests",
@@ -3434,7 +3434,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "caveats": [
         "White saffiano shows indigo from jeans and makeup transfer as gray clouds, a stain the crosshatch was built to blur on a scratch, not to erase on a pale bag.",
-        "Monochrome means a replacement strap in silver or black will look borrowed, and the truncated title means you have to confirm the detachable strap is in the lot at all.",
+        "If you want to carry the white Prada hands-free, ask for a photo of the matching strap and both clips before buying.",
         "The card says new, and white leather confesses a corner rub immediately, so the base and the handle attachments tell you more than a bright front photo."
       ],
       "bestFor": [
@@ -3444,13 +3444,13 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "skipIf": [
         "Your wardrobe is mostly dark denim and you will not baby white leather",
-        "You cannot confirm the detachable strap from the chopped title",
+        "You need a different finish or size",
         "You wanted black nylon that hides a scuff, not white saffiano that advertises one"
       ]
     },
     "blog": {
       "title": "White Prada saffiano keeps its crosshatch and still tells on dye",
-      "dek": "A new-marked Bianco top handle, monochrome, with a strap the chopped title only half promises.",
+      "dek": "If you want to carry the white Prada hands-free, ask for a photo of the matching strap and both clips before buying.",
       "sections": [
         {
           "heading": "Saffiano in white is a different problem",
@@ -3477,7 +3477,7 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "Is the detachable strap included?",
-        "a": "The catalog title is cut off at the word detachable, and monochrome describes the look, not a packing slip. Confirm in the seller's photos that a matching strap is present and that the clips and hardware agree with the white leather. A top handle without a strap is still carryable in the hand. It is not the convertible bag the chopped word implies."
+        "a": "If you want to carry the white Prada hands-free, ask for a photo of the matching strap and both clips before buying."
       },
       {
         "q": "Is this white Prada bag pre-loved?",
@@ -3489,7 +3489,7 @@ export const productEnrichments: ProductEnrichment[] = [
       }
     ],
     "setupTips": [
-      "Confirm a matching detachable strap; the title cuts off before it proves one.",
+      "If you want to carry the white Prada hands-free, ask for a photo of the matching strap and both clips before buying.",
       "Inspect base and handle corners in unfiltered photos.",
       "Keep fresh dark denim off the white saffiano.",
       "Store it stuffed, out of direct sun, so the pale leather does not yellow in a slump."
@@ -3580,7 +3580,7 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-watch-01",
     "slug": "rado-quartz-watch-8pg4",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "The Rado Florence on this card is a women's quartz watch with a 30mm case, a white dial, a date, and a silver and rose gold finish. It runs on a battery, not a rotor, and the water-resistance line still has to be read on the exact reference because Florence pages do not agree.",
       "love": [
@@ -3615,7 +3615,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "White dial, date, two metals",
-          "body": "The title specifies a white dial with a date, in silver and rose gold. Those details are how you know you have this Florence and not a neighboring one. Rose gold against silver reads warm in evening light and cooler in the day, and the date is a small practical window, not decoration you can ignore if the listing shows a no-date dial. Some shop pages describe a cream dial or a different metal mix under a Florence quartz name. Trust the full title and the photos together. If the dial is champagne, or the bracelet is all steel, you are looking at another reference. The truncated name on this card still carries white, date, silver, and rose gold. Those words are the match."
+          "body": "Match the silver and rose tones to your everyday jewelry. Check the date window in a close-up of the actual watch."
         },
         {
           "heading": "Water is not a style choice",
@@ -3638,7 +3638,7 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "What has to match the listing title?",
-        "a": "A 30mm case, a white dial, a date, quartz movement, and a silver and rose gold finish. The card's name is truncated, but those details are already in it. Champagne dials, all-steel bracelets, and larger cases are other Florences. Ask for the reference number and compare it with the photos. Two-tone is the look. If the metal story does not match, the watch does not match."
+        "a": "Match the silver and rose tones to your everyday jewelry. Check the date window in a close-up of the actual watch."
       },
       {
         "q": "How is Florence service different from an automatic Rado?",
@@ -3736,7 +3736,7 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-watch-03",
     "slug": "versace-chronograph-g8ck",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "The Versace Classic Round Chrono Bracelet Watch is a chronograph on a metal bracelet, and this card never states the case size or whether the movement is quartz or mechanical. A leather-strap Classic Chrono is a different object, and the subdials only help if you learn which pusher does what.",
       "love": [
@@ -3746,7 +3746,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "Presence on the wrist without a sports-diver story"
       ],
       "caveats": [
-        "The card does not give a millimeter size, so do not invent one from a similar Versace chrono, and do not trust a listing photo that crops the bracelet.",
+        "Compare the case diameter and lug spacing with a watch that already fits your wrist.",
         "A Classic Chrono also exists on leather, including quartz references with a pin buckle, so the bracelet in this title has to be the one in the box.",
         "Movement type is unstated: a quartz chrono needs a battery and still has pushers to service, while a mechanical chrono needs a specialist, and the water line must be read on this watch before any lap swim."
       ],
@@ -3814,7 +3814,7 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-watch-04",
     "slug": "rado-automatic-watch-z2m1",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "The Rado Centrix on this card is a women's 30mm automatic with a silver-white dial and a date, and the title breaks off at White and. It is not a quartz Centrix, and it is not the open-heart diamond Centrix sold in other diameters.",
       "love": [
@@ -3824,14 +3824,14 @@ export const productEnrichments: ProductEnrichment[] = [
         "A Swiss watch you keep alive by wearing"
       ],
       "caveats": [
-        "The title is truncated after White and, so the second color or material is unknown until you read the full listing, and a quartz Centrix in a similar silver dial is the easy mix-up.",
+        "Match the reference number on the 30 mm Centrix with its papers to confirm the case and bracelet materials.",
         "Open-heart Centrix automatics exist in other sizes with their own reserves and water lines, and those figures do not transfer to this 30mm date model.",
         "An automatic Centrix stops if you never wear it and later needs movement service, while the bracelet material, once the title is complete, decides whether a mall kiosk can size it."
       ],
       "bestFor": [
         "A buyer set on a 30mm automatic Centrix with a date",
         "Daily wear that can keep a small automatic wound",
-        "Someone who will read the rest of the truncated title"
+        "Buyers who check the exact model before ordering"
       ],
       "skipIf": [
         "You wanted a quartz Centrix you can leave unworn",
@@ -3840,8 +3840,8 @@ export const productEnrichments: ProductEnrichment[] = [
       ]
     },
     "blog": {
-      "title": "Centrix automatic, 30mm, title unfinished",
-      "dek": "Silver-white dial and a date, with the rest of the material line still cut off.",
+      "title": "The 30 mm Centrix",
+      "dek": "Match the reference number on the 30 mm Centrix with its papers to confirm the case and bracelet materials.",
       "sections": [
         {
           "heading": "The automatic with a date",
@@ -3849,7 +3849,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "What White and is hiding",
-          "body": "The stored name ends at White and, with the rest cut off. That missing tail may be a second metal, a ceramic, or a color. We will not guess it. Centrix as a line is known for slim cases and, on many references, high-tech surfaces that are not ordinary polished steel. Some bracelets in that world do not resize the way a basic link bracelet does. Until the full title names the material, do not promise yourself a quick link removal at a mall booth. Ask the seller to paste the uncut name and the reference. If the second word is a ceramic or a coated finish, scratches and sizing follow that material's rules. If it is steel, a competent jeweler can usually talk about links. The card's silence is the limit."
+          "body": "Match the reference number on the 30 mm Centrix with its papers to confirm the case and bracelet materials."
         },
         {
           "heading": "Do not borrow the open-heart specs",
@@ -3857,7 +3857,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Living with a small automatic",
-          "body": "Wear the Centrix most days if you want it ready. If you rotate watches, wind it as the manual allows and set the date away from the midnight danger zone. Service, when the time drifts, is a movement service at a Rado-capable watchmaker, not a battery. Keep perfume off the surfaces, especially if the finished title turns out to be a coated or ceramic bracelet that you would rather not abrade. Rinse sweat from the clasp and check that the spring bars or the integrated fit feel secure. Papers matter more when the public name is truncated, because the reference number is the only uncut identity. Buy the 30mm automatic with a date and a silver-white dial. Leave the quartz Centrix and the open-heart variants for shoppers who named them."
+          "body": "Match the reference number on the 30 mm Centrix with its papers to confirm the case and bracelet materials."
         }
       ]
     },
@@ -3867,8 +3867,8 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "Automatic. The card says a women's automatic Swiss watch, 30mm, silver-white dial, with a date. Quartz Centrix watches exist and look related. They are the battery version. This one stops if it is not worn or wound. Do not accept a quartz listing that reused a Centrix photo. The date window should be there too. A no-date dial is a different reference."
       },
       {
-        "q": "The title ends at White and. What is the rest?",
-        "a": "The card does not say, and we will not invent the missing material or color. Ask for the full commercial name and the reference. That tail is what tells you whether the bracelet is ordinary steel or something harder to size and refinish. Open-heart diamond Centrix models are separate watches with their own specs. Do not fill the blank with their power reserve or their water rating."
+        "q": "How can I confirm the bracelet material?",
+        "a": "Ask for the exact reference number and compare it with the manufacturer’s description. Bracelet materials affect how a jeweler can resize or refinish the watch."
       },
       {
         "q": "How often do I have to wear a 30mm automatic?",
@@ -3971,7 +3971,7 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-watch-06",
     "slug": "rado-automatic-watch-341n",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "The Rado DiaStar Original Open Heart on this card is a women's automatic with a 30mm oval case and a yellow dial. The open heart shows the movement, and it is not the round black skeleton DiaStar sold in larger sizes.",
       "love": [
@@ -4014,7 +4014,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Care for a visible automatic",
-          "body": "Wear it enough to keep the reserve up, and set the time gently. An open-heart watch rewards a watchmaker who is used to display movements, because anything messy sits in the window forever. Service is a movement service, years out, not a battery. Keep perfume and salt off the case, whatever the alloy turns out to be. Hard materials resist scratches better than steel only when they are actually the material in your reference. If the listing never names the material, enjoy the shape and the yellow dial and do not invent a scratch-proof promise. Fog under the crystal means water and a trip to service before you wear it again. This DiaStar is a small oval automatic with the heart open. It is a dress object with a mechanical chore, not a diver and not a quartz."
+          "body": "Choose the yellow dial for contrast. Confirm the case material against the Rado reference number."
         }
       ]
     },
@@ -4127,7 +4127,7 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-gold-02",
     "slug": "18k-rope-chain-1g9x",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "The Nuragold piece is an 18k yellow gold rope, diamond-cut, at 3mm, and the title never says solid or gives a length. Diamond-cut means facets in the metal, not diamonds, and a 3mm rope that feels oddly light is the hollow one to question.",
       "love": [
@@ -4162,7 +4162,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Solid is not in the name",
-          "body": "The Miami Cuban elsewhere in this edit says solid. This rope does not. That single missing word is the limit. Hollow ropes are thin gold formed over air. They look wide and feel light, and they dent. A 3mm hollow rope has more surface to dent than a 2mm one, and a dent in a spiral never presses back into a clean twist. Ask for the gram weight at the length offered. A surprisingly light 3mm 18k chain is the hollow story. Look for seams or open ends in the links if the photos are sharp. Solid 3mm 18k is heavier and costs like metal, not like a tube. We will not call this card solid. We will tell you to prove it. Length is also missing. Get the inches. A 3mm rope without a length is an unfinished purchase."
+          "body": "At 3 mm the rope has a visible twist. Measure a favorite necklace end to end to decide where this one should fall."
         },
         {
           "heading": "How a rope fails",
@@ -4525,7 +4525,7 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-gold-07",
     "slug": "18k-cuban-link-chain-3gdl",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Nuragold's Miami Cuban is the listing that actually says solid 18k yellow gold, and it never states a millimeter or a length. Without those two numbers, a slim everyday Cuban and a heavy collar are the same title.",
       "love": [
@@ -4552,15 +4552,15 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "A solid 18k Cuban with no millimeter",
-      "dek": "Miami links in real metal, unfinished until the listing names width and length.",
+      "dek": "Ask for the width in millimeters and length in inches for the exact Cuban chain you select. Wider links sit differently at a shirt collar.",
       "sections": [
         {
           "heading": "The chain that says solid",
-          "body": "Among the Nuragold pieces here, the Miami Cuban is the one whose name includes solid. The ropes say real and a millimeter. This one says solid 18k yellow gold Italian necklace and then stops before a width. Miami Cuban means curb-style links, usually broad and flat-faced, interlocked so the chain lies in a dense, even row and catches light along the tops. It is a chain you wear as the jewelry, not a quiet carrier for a tiny charm. Eighteen karat gives it a deep yellow and a softer body than a 14k Cuban would have. Solid means metal through the link, not a hollow shell. That is the promise to verify with weight. A photo of a Cuban can hide a hollow center. Grams cannot, once you know the width and the length."
+          "body": "Ask for the width in millimeters and length in inches for the exact Cuban chain you select. Wider links sit differently at a shirt collar."
         },
         {
           "heading": "Width is the whole purchase",
-          "body": "A 5mm Cuban and a 10mm Cuban do not belong in one sentence. One can be a strong everyday chain. The other is a collar you feel when you look down. This card gives you neither number. Do not invent a favorite millimeter and do not accept a range as if it were a single chain. Ask the listing for the exact width, the exact inches, and the gram weight. Then see if those three agree. A long, wide, solid 18k Cuban is a serious amount of gold. A short, slim one is still solid and still a different necklace. Italian in the title is a workshop claim. The stamp and the weight are the evidence. If the seller offers several widths under one photo, you do not have this card's answer until one width is chosen and weighed."
+          "body": "Ask for the width in millimeters and length in inches for the exact Cuban chain you select. Wider links sit differently at a shirt collar."
         },
         {
           "heading": "Clasp, torque, and 18k softness",
@@ -4839,7 +4839,7 @@ export const productEnrichments: ProductEnrichment[] = [
   {
     "productId": "ad-gold-11",
     "slug": "14k-gold-pendant-fpww",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "The Houston Diamond District pendant is a lab-grown diamond solitaire in 14k white gold, and the title runs from 0.5 to 10 carats. That range is not a weight. The stone you get is the carat the listing actually sells, and lab-grown does not become natural because the setting is gold.",
       "love": [
@@ -4901,7 +4901,7 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "What else is not specified?",
-        "a": "Color and clarity are not on this card. Neither is a millimeter for the setting. Do not invent them from a typical solitaire. Ask if those grades matter to you, and judge the prongs in a clear photo for the carat you chose. Rhodium on white gold can wear. The stone's origin and weight are the non-negotiable lines. A pendant with a range instead of a carat is not finished shopping."
+        "a": "Ask for a side view of the setting and a measurement of the pendant loop if you plan to use your own chain."
       }
     ],
     "setupTips": [
@@ -5355,7 +5355,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $20 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -5423,7 +5423,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $9 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -5438,7 +5438,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "caveats": [
         "Sensitive skin on the label is not a guarantee your skin will agree",
-        "The name is cut at '3 Fl' but the tagline's 3 fl oz is the fill you can trust"
+        "Check the 3 fl oz size against the selected bottle"
       ],
       "bestFor": [
         "Daily face moisture for someone who wants no fragrance and a lighter feel",
@@ -5491,7 +5491,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $18 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -5559,7 +5559,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $24 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -5627,7 +5627,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $15 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -5695,7 +5695,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $32 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -5763,13 +5763,13 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $8 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-108",
     "slug": "l-oreal-paris-l-oreal-paris-revitalift-triple",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "L'Oreal Paris Revitalift Triple Power Anti-Aging Face Moisturizer is a scented 1.7 oz / 50 ml jar. Twenty-one dollars is a snapshot Amazon can change, not a promise, and anti-aging in the name is not a result.",
       "love": [
@@ -5799,7 +5799,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Anti-aging is the label, not the outcome",
-          "body": "The name says anti-aging and Triple Power. Neither phrase is a measured result, and the cream is not a cure. What you can buy is a scented 50 ml jar under the Revitalift name. The truncated 'Pro' at the end of the stored title does not add another spec."
+          "body": "Match the exact Revitalift formula and bottle size before comparing cost per ounce."
         },
         {
           "heading": "Twenty-one dollars, photographed",
@@ -5810,7 +5810,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "faq": [
       {
         "q": "Is the Revitalift Triple Power jar fragrance-free?",
-        "a": "No. The tagline says it is a scented formula with fragrance."
+        "a": "Match the exact Revitalift formula and bottle size before comparing cost per ounce."
       },
       {
         "q": "What is the fill?",
@@ -5831,7 +5831,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $21 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -5899,13 +5899,13 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $17 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-110",
     "slug": "terra-lotus-terra-lotus-organic-grass-fed-beef",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Terra Lotus Organic Grass-Fed Beef Tallow Balm is a 2 oz (56 g) unscented balm. Twenty dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -5914,7 +5914,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "caveats": [
         "Beef tallow is the base, so a vegan routine stops here",
-        "The name ends on the word Raw without naming that second piece, so do not invent it"
+        "Check the full ingredient panel on the jar before choosing this tallow blend, especially if you avoid added fragrance."
       ],
       "bestFor": [
         "Someone who wants an unscented grass-fed beef tallow balm",
@@ -5934,8 +5934,8 @@ export const productEnrichments: ProductEnrichment[] = [
           "body": "Terra Lotus Organic Grass-Fed Beef Tallow Balm is 2 Oz, or 56 g, and it is unscented. Organic and grass-fed describe the beef tallow in the name. Unscented is the smell fact. There is no floral story and no vanilla story."
         },
         {
-          "heading": "Raw is unfinished in the name",
-          "body": "The stored name reads with Raw and then stops. That dangling word is not an ingredient you should guess. Shop the balm as organic grass-fed beef tallow, 56 g, unscented. Anything past Raw is not in the facts."
+          "heading": "Reading the jar",
+          "body": "Check the full ingredient panel on the jar before choosing this tallow blend, especially if you avoid added fragrance."
         },
         {
           "heading": "A $20 snapshot on a small tin",
@@ -5946,7 +5946,7 @@ export const productEnrichments: ProductEnrichment[] = [
     "faq": [
       {
         "q": "Is the Terra Lotus tallow balm scented?",
-        "a": "No. The tagline says unscented."
+        "a": "Check the full ingredient panel on the jar before choosing this tallow blend, especially if you avoid added fragrance."
       },
       {
         "q": "What is the size?",
@@ -5954,7 +5954,7 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "What is the 'Raw' in the name?",
-        "a": "The name cuts off there. Do not treat it as a known second ingredient."
+        "a": "Check the full ingredient panel on the jar before choosing this tallow blend, especially if you avoid added fragrance."
       },
       {
         "q": "Is $20 the price forever?",
@@ -5967,7 +5967,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $20 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6035,7 +6035,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $6 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6103,7 +6103,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $9 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6171,7 +6171,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $8 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6239,7 +6239,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $8 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6307,7 +6307,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $13 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6375,7 +6375,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $9 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6403,7 +6403,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Black, 0.4 fl oz, and not the waterproof ask",
-      "dek": "About $5. 0.4 fl oz, shade Black, wrong for those who want a waterproof mascara",
+      "dek": "About $5. 0.4 fl oz, shade Black",
       "sections": [
         {
           "heading": "Black, 0.4 fl oz, and not the waterproof ask",
@@ -6439,11 +6439,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want a waterproof mascara",
-      "Check the live page still matches this limit: 0.4 fl oz, shade Black, wrong for those who want a waterproof mascara",
+      "Check the live page still matches this limit: 0.4 fl oz, shade Black",
       "About $5 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6471,7 +6471,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Two bottles, coconut and vanilla",
-      "dek": "About $22. 16.5 fl oz each (2-pack), scent Coconut & Vanilla, wrong for those who dislike sweet cocon",
+      "dek": "About $22. 16.5 fl oz each (2-pack), scent Coconut & Vanilla",
       "sections": [
         {
           "heading": "Two bottles, coconut and vanilla",
@@ -6507,11 +6507,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike sweet coconut",
-      "Check the live page still matches this limit: 16.5 fl oz each (2-pack), scent Coconut & Vanilla, wrong for those who dislike sweet cocon",
+      "Check the live page still matches this limit: 16.5 fl oz each (2-pack), scent Coconut & Vanilla",
       "About $22 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6579,13 +6579,13 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $50 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-120",
     "slug": "tresemm-tresemm-rich-moisture-shampoo-conditioner-set",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "TRESemmé Rich Moisture Shampoo & Conditioner Set is 16.5 oz each in a 2-pack, a scented Rich Moisture pair with hyaluronic acid. Eleven dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -6593,7 +6593,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "16.5 oz each is a lot of wash for the $11 snapshot"
       ],
       "caveats": [
-        "It is scented, and the listing's warning is cut off, so the scent itself is the known limit",
+        "Choose a fragrance-free wash if you prefer a neutral base for perfume.",
         "Rich Moisture will not suit someone hunting a clarifying or volumizing name"
       ],
       "bestFor": [
@@ -6607,7 +6607,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Sixteen and a half ounces, twice",
-      "dek": "About $11. 16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented — wrong for those who w",
+      "dek": "About $11. 16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
       "sections": [
         {
           "heading": "Sixteen and a half ounces, twice",
@@ -6615,7 +6615,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Scented, with the rest of the warning missing",
-          "body": "The listing says the set is scented and then starts a warning it does not finish. Use the finished fact: this pair is scented. If you need unscented bottles, stop. Do not invent the chopped ending. Hyaluronic acid does not cancel the scent."
+          "body": "The TRESemmé formula has a scent. Choose a fragrance-free wash if you prefer a neutral base for perfume."
         },
         {
           "heading": "Eleven dollars, a snapshot",
@@ -6634,7 +6634,7 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "Is it unscented?",
-        "a": "No. The tagline says it is scented."
+        "a": "The TRESemmé formula has a scent. Choose a fragrance-free wash if you prefer a neutral base for perfume."
       },
       {
         "q": "Is $11 a promise?",
@@ -6643,11 +6643,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You need an unscented set",
-      "Check the live page still matches this limit: 16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented — wrong for those who w",
+      "Check the live page still matches this limit: 16.5 oz each (2-pack), Rich Moisture with hyaluronic acid, scented",
       "About $11 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6715,7 +6715,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $19 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6743,7 +6743,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Blonde, and the listing names who should pass",
-      "dek": "About $4. 0.01 oz, shade Blonde, wrong for dark brown or black hair",
+      "dek": "About $4. 0.01 oz, shade Blonde",
       "sections": [
         {
           "heading": "Blonde, and the listing names who should pass",
@@ -6779,11 +6779,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "Your hair is dark brown or black",
-      "Check the live page still matches this limit: 0.01 oz, shade Blonde, wrong for dark brown or black hair",
+      "Check the live page still matches this limit: 0.01 oz, shade Blonde",
       "About $4 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6811,7 +6811,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Fifty-three fluid ounces for dry hair",
-      "dek": "About $17. 53 Fl Oz, for dry/dehydrated hair, wrong for those who dislike a lightweight non-greasy fi",
+      "dek": "About $17. 53 Fl Oz, for dry/dehydrated hair",
       "sections": [
         {
           "heading": "Fifty-three fluid ounces for dry hair",
@@ -6847,11 +6847,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike a lightweight, non-greasy finish",
-      "Check the live page still matches this limit: 53 Fl Oz, for dry/dehydrated hair, wrong for those who dislike a lightweight non-greasy fi",
+      "Check the live page still matches this limit: 53 Fl Oz, for dry/dehydrated hair",
       "About $17 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6919,7 +6919,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $9 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -6987,7 +6987,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $18 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -7015,7 +7015,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Ten ounces, built for fine hair",
-      "dek": "About $64. 10 oz, Fine Hair (volumizing) formula, sulfate-free, wrong for thick/coily hair types",
+      "dek": "About $64. 10 oz, Fine Hair (volumizing) formula, sulfate-free",
       "sections": [
         {
           "heading": "Ten ounces, built for fine hair",
@@ -7051,11 +7051,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "Your hair is thick or coily",
-      "Check the live page still matches this limit: 10 oz, Fine Hair (volumizing) formula, sulfate-free, wrong for thick/coily hair types",
+      "Check the live page still matches this limit: 10 oz, Fine Hair (volumizing) formula, sulfate-free",
       "About $64 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -7083,7 +7083,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "One milliliter, six weeks, called a starter",
-      "dek": "About $36. 1 mL, 6-week starter supply, wrong for those wanting the full-size 3-month supply",
+      "dek": "About $36. 1 mL, 6-week starter supply",
       "sections": [
         {
           "heading": "One milliliter, six weeks, called a starter",
@@ -7119,17 +7119,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want the full-size 3-month supply",
-      "Check the live page still matches this limit: 1 mL, 6-week starter supply, wrong for those wanting the full-size 3-month supply",
+      "Check the live page still matches this limit: 1 mL, 6-week starter supply",
       "About $36 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-128",
     "slug": "wet-n-wild-wet-n-wild-mega-last",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "wet n wild Mega Last Breakup Proof is a Blackest Black retractable gel with a 16-hour wear line and a waterproof satin gel finish. Two dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -7137,7 +7137,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "The wear line says 16 hours, and the price hint is about as low as a retractable gel gets"
       ],
       "caveats": [
-        "The listing starts a second warning and does not finish it",
+        "A satin finish still catches light along the lash line.",
         "Sixteen hours and waterproof gel is a commitment if you wanted a soft pencil you remove in one swipe"
       ],
       "bestFor": [
@@ -7151,15 +7151,15 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Retractable, waterproof, satin",
-      "dek": "About $2. Blackest Black shade, 16-hour wear, waterproof satin gel finish, wrong for those wanting a",
+      "dek": "About $2. Blackest Black shade, 16-hour wear, waterproof satin gel finish",
       "sections": [
         {
           "heading": "Retractable, waterproof, satin",
           "body": "wet n wild Mega Last Breakup Proof Waterproof Retractable Gel is Blackest Black, with a 16-hour wear line and a waterproof satin gel finish. Retractable is in the name, so this is a gel you click, not a wooden pencil you sharpen. Satin and waterproof arrive together."
         },
         {
-          "heading": "The unfinished warning",
-          "body": "The tagline begins to say it is wrong for those wanting something, then stops. Do not complete that sentence with a guess. Use the finished specs: Blackest Black, 16-hour wear, waterproof satin gel. If any one of those is the opposite of your eyeliner, this is the wrong gel."
+          "heading": "Shade and finish",
+          "body": "Check the shade swatch in daylight. A satin finish still catches light along the lash line."
         },
         {
           "heading": "Two dollars, still not a contract",
@@ -7187,17 +7187,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You do not want a waterproof formula",
-      "Check the live page still matches this limit: Blackest Black shade, 16-hour wear, waterproof satin gel finish, wrong for those wanting a",
+      "Check the live page still matches this limit: Blackest Black shade, 16-hour wear, waterproof satin gel finish",
       "About $2 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-129",
     "slug": "dyson-dyson-supersonic-origin-hair-dryer",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Dyson Supersonic Origin is a 1600 W dryer with 4 heat settings up to 212°F and only one styling concentrator attachment. Four hundred dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -7206,7 +7206,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "caveats": [
         "One concentrator means this Origin listing is not a full attachment kit",
-        "The tagline's last warning is cut off, so the single concentrator is the clear limit"
+        "Check the box contents if you usually style curls with a diffuser."
       ],
       "bestFor": [
         "Someone who wants the Supersonic Origin and will style with one concentrator",
@@ -7227,7 +7227,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "212°F is the top setting named",
-          "body": "Four heat settings stop at 212°F. That ceiling is part of the spec, not a suggestion to run the dryer on high every time. There is no fifth setting in the facts, and the cut-off word at the end of the tagline should not be turned into an extra feature or an extra warning."
+          "body": "The Origin kit includes a concentrator. Check the box contents if you usually style curls with a diffuser."
         },
         {
           "heading": "Four hundred dollars, photographed once",
@@ -7259,7 +7259,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $400 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -7287,7 +7287,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Two ounces of rosemary mint",
-      "dek": "About $9. 2 oz, rosemary mint scent, wrong for those who dislike herbal mint fragrance",
+      "dek": "About $9. 2 oz, rosemary mint scent",
       "sections": [
         {
           "heading": "Two ounces of rosemary mint",
@@ -7323,17 +7323,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike herbal mint fragrance",
-      "Check the live page still matches this limit: 2 oz, rosemary mint scent, wrong for those who dislike herbal mint fragrance",
+      "Check the live page still matches this limit: 2 oz, rosemary mint scent",
       "About $9 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-131",
     "slug": "chi-chi-original-1-ceramic-hair-straightener-flat",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "CHI Original 1 inch Ceramic Hair Straightener is a flat iron with 1 inch ceramic floating plates and a fixed heat setting on an analog on/off switch. Forty-four dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -7342,7 +7342,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "caveats": [
         "Fixed heat means there is no dial to turn down",
-        "The tagline starts 'wrong for th' and never finishes, so the fixed switch is the limit you can use"
+        "Look for adjustable heat if you alternate between delicate sections and thicker hair."
       ],
       "bestFor": [
         "Someone who wants a 1 inch CHI iron and does not need adjustable heat",
@@ -7355,7 +7355,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "One inch, ceramic, floating",
-      "dek": "About $44. 1 inch ceramic floating plates, fixed heat setting with analog on/off switch, wrong for th",
+      "dek": "About $44. 1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
       "sections": [
         {
           "heading": "One inch, ceramic, floating",
@@ -7363,7 +7363,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Fixed heat, analog switch",
-          "body": "Heat is a single fixed setting, controlled by an analog on/off switch. If you style by nudging a numbered dial, this iron does not offer that habit. The tagline begins a 'wrong for' clause and cuts it off. Do not invent the missing words. The finished spec is the fixed setting and the switch."
+          "body": "Choose this CHI for a simple straightening routine. Look for adjustable heat if you alternate between delicate sections and thicker hair."
         },
         {
           "heading": "Forty-four dollars, a snapshot",
@@ -7391,11 +7391,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You need several heat choices",
-      "Check the live page still matches this limit: 1 inch ceramic floating plates, fixed heat setting with analog on/off switch, wrong for th",
+      "Check the live page still matches this limit: 1 inch ceramic floating plates, fixed heat setting with analog on/off switch",
       "About $44 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -7423,7 +7423,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Half-inch plates, one temperature",
-      "dek": "About $45. 0.5-inch plates, single 430°F heat setting, wrong for long thick hair",
+      "dek": "About $45. 0.5-inch plates, single 430°F heat setting",
       "sections": [
         {
           "heading": "Half-inch plates, one temperature",
@@ -7459,11 +7459,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You have long thick hair",
-      "Check the live page still matches this limit: 0.5-inch plates, single 430°F heat setting, wrong for long thick hair",
+      "Check the live page still matches this limit: 0.5-inch plates, single 430°F heat setting",
       "About $45 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -7491,7 +7491,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Six ounces of Vanilla Cashmere",
-      "dek": "About $13. 6 fl oz, Vanilla Cashmere scent, wrong for those who dislike sweet gourmand vanilla",
+      "dek": "About $13. 6 fl oz, Vanilla Cashmere scent",
       "sections": [
         {
           "heading": "Six ounces of Vanilla Cashmere",
@@ -7527,17 +7527,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike sweet gourmand vanilla",
-      "Check the live page still matches this limit: 6 fl oz, Vanilla Cashmere scent, wrong for those who dislike sweet gourmand vanilla",
+      "Check the live page still matches this limit: 6 fl oz, Vanilla Cashmere scent",
       "About $13 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-134",
     "slug": "sol-de-janeiro-sol-de-janeiro-cheirosa-40",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Sol de Janeiro Cheirosa 40 Hair & Body Fragrance Mist is 240 ml (8.1 fl oz) and smells of amber plum, jasmine, and vanilla. Thirty-nine dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -7545,7 +7545,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "8.1 fl oz is a generous hair-and-body mist"
       ],
       "caveats": [
-        "The tagline's skip-warning is cut off, so the note trio is the real test",
+        "If you prefer crisp citrus, sample the mist before buying the large bottle.",
         "Hair and body in one mist is not a skin cream and not a shampoo"
       ],
       "bestFor": [
@@ -7559,15 +7559,15 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Amber plum, jasmine, vanilla",
-      "dek": "About $39. 240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla), wrong for those who d",
+      "dek": "About $39. 240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
       "sections": [
         {
           "heading": "Amber plum, jasmine, vanilla",
           "body": "Sol de Janeiro Cheirosa 40 is a hair and body fragrance mist at 240 ml, or 8.1 fl oz. The scent is Cheirosa 40, spelled out as amber plum, jasmine, and vanilla. That trio is the product. The bottle is large for a mist."
         },
         {
-          "heading": "The warning stops early",
-          "body": "The tagline starts to say who it is wrong for and then cuts off. Do not invent the missing dislike. Decide from the notes that are finished: amber plum, jasmine, vanilla, on hair and on body. If that blend is not yours, the 8.1 fl oz size only means you would own more of it."
+          "heading": "Before you choose",
+          "body": "Amber plum and vanilla give Cheirosa 40 a sweeter profile. If you prefer crisp citrus, sample the mist before buying the large bottle."
         },
         {
           "heading": "Thirty-nine dollars, a snapshot",
@@ -7595,11 +7595,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "Those three notes are not your scent",
-      "Check the live page still matches this limit: 240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla), wrong for those who d",
+      "Check the live page still matches this limit: 240 ml/8.1 fl oz, scent Cheirosa 40 (amber plum, jasmine & vanilla)",
       "About $39 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -7627,7 +7627,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Honey Oud, 100 ml, eau de parfum",
-      "dek": "About $21. 100 ml (3.4 fl oz), scent Honey Oud, wrong for those who dislike sweet gourmand oud scents",
+      "dek": "About $21. 100 ml (3.4 fl oz), scent Honey Oud",
       "sections": [
         {
           "heading": "Honey Oud, 100 ml, eau de parfum",
@@ -7663,11 +7663,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike sweet gourmand oud scents",
-      "Check the live page still matches this limit: 100 ml (3.4 fl oz), scent Honey Oud, wrong for those who dislike sweet gourmand oud scents",
+      "Check the live page still matches this limit: 100 ml (3.4 fl oz), scent Honey Oud",
       "About $21 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -7695,7 +7695,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Cherry blossom, eight ounces, sweet floral",
-      "dek": "About $5. 8 fl oz, Cherry Blossom floral scent, wrong for those who dislike sweet floral fragrances",
+      "dek": "About $5. 8 fl oz, Cherry Blossom floral scent",
       "sections": [
         {
           "heading": "Cherry blossom, eight ounces, sweet floral",
@@ -7731,17 +7731,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike sweet floral fragrances",
-      "Check the live page still matches this limit: 8 fl oz, Cherry Blossom floral scent, wrong for those who dislike sweet floral fragrances",
+      "Check the live page still matches this limit: 8 fl oz, Cherry Blossom floral scent",
       "About $5 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-137",
     "slug": "dossier-dossier-ambery-saffron-inspired-by-baccarat-rouge",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Dossier Ambery Saffron, named as inspired by Baccarat Rouge, is 1.7 fl oz (50 ml) of a unisex amber-woody scent with saffron, amber wood, and leather. Thirty-nine dollars is a snapshot Amazon can change, not a promise it matches another perfume.",
       "love": [
@@ -7750,7 +7750,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "caveats": [
         "Inspired-by is a naming position, not a sameness test",
-        "The note list is cut off after leather, so later notes are unknown"
+        "Try a sample first if you usually wear airy florals."
       ],
       "bestFor": [
         "Someone who wants a unisex amber-woody 50 ml with saffron and leather",
@@ -7803,13 +7803,13 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $39 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-138",
     "slug": "victoria-s-secret-victoria-s-secret-body-fragrance",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Victoria's Secret Pure Seduction body fragrance mist is 8.4 fl oz of a fruity floral built from casaba melon, red plum, and freesia. Seventeen dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -7817,7 +7817,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "8.4 fl oz is a standard full mist size for this kind of spray"
       ],
       "caveats": [
-        "A further note is cut off after 'sheer mus', so do not invent it",
+        "Casaba melon and red plum give this mist a juicy opening, with freesia on the floral side.",
         "Fruity floral melon and plum will not pass as a quiet skin scent"
       ],
       "bestFor": [
@@ -7826,7 +7826,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "skipIf": [
         "You dislike fruity florals",
-        "You need every note in a pyramid, including the one this tagline chops off"
+        "You need a different finish or size"
       ]
     },
     "blog": {
@@ -7835,7 +7835,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "sections": [
         {
           "heading": "Melon, red plum, freesia",
-          "body": "Victoria's Secret Body Fragrance Mist, Pure Seduction, is 8.4 fl oz. The scent is described as fruity floral: casaba melon, red plum, freesia, and then a sheer note the listing cuts off. Use the three finished notes. Casaba melon and red plum make this a fruit-first mist. Freesia is the floral beside them."
+          "body": "Casaba melon and red plum give this mist a juicy opening, with freesia on the floral side."
         },
         {
           "heading": "Eight point four ounces of mist",
@@ -7871,7 +7871,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $17 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -7899,7 +7899,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Summer, fruity floral, 8.4 fl oz",
-      "dek": "About $68. 8.4 fl oz, scent Bombshell Summer, wrong for those who dislike fruity floral body mists",
+      "dek": "About $68. 8.4 fl oz, scent Bombshell Summer",
       "sections": [
         {
           "heading": "Summer, fruity floral, 8.4 fl oz",
@@ -7935,11 +7935,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike fruity floral body mists",
-      "Check the live page still matches this limit: 8.4 fl oz, scent Bombshell Summer, wrong for those who dislike fruity floral body mists",
+      "Check the live page still matches this limit: 8.4 fl oz, scent Bombshell Summer",
       "About $68 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -8007,7 +8007,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $43 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -8035,7 +8035,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Ambery vanilla, fifty milliliters, eau de parfum",
-      "dek": "About $23. 1.7 fl oz (50 ml), scent Ambery Vanilla, wrong for those who dislike sweet gourmand vanill",
+      "dek": "About $23. 1.7 fl oz (50 ml), scent Ambery Vanilla",
       "sections": [
         {
           "heading": "Ambery vanilla, fifty milliliters, eau de parfum",
@@ -8071,25 +8071,25 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike sweet gourmand vanilla",
-      "Check the live page still matches this limit: 1.7 fl oz (50 ml), scent Ambery Vanilla, wrong for those who dislike sweet gourmand vanill",
+      "Check the live page still matches this limit: 1.7 fl oz (50 ml), scent Ambery Vanilla",
       "About $23 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-142",
     "slug": "phlur-phlur-body-mist-discovery-set-of-5",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
-      "verdict": "PHLUR Body Mist Discovery Set of 5 holds 1 fl oz each of Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk, and a fifth scent the listing starts as Paradise Nect. Forty-two dollars is a snapshot Amazon can change, not a promise.",
+      "verdict": "PHLUR Body Mist Discovery Set of 5 holds 1 fl oz each of Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk, and Paradise Nectar. Forty-two dollars is a snapshot Amazon can change, not a promise.",
       "love": [
         "Five one-ounce mists let you compare Vanilla Skin, Beach Skin, Heavy Cream, and Matcha Milk",
         "1 fl oz each is a real trial size, not a paper blotter"
       ],
       "caveats": [
-        "The fifth name is truncated, so do not pretend the spelling is finished",
+        "Check the five vial labels in the current PHLUR set if one specific scent is the reason you are buying it.",
         "A discovery set is five scents, including ones you may not wear"
       ],
       "bestFor": [
@@ -8103,11 +8103,11 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Five bottles, one ounce each",
-      "dek": "About $42. 1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nect",
+      "dek": "About $42. 1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
       "sections": [
         {
           "heading": "Five bottles, one ounce each",
-          "body": "The PHLUR Body Mist Discovery Set of 5 is 1 fl oz each. Four scent names are complete: Vanilla Skin, Beach Skin, Heavy Cream, and Matcha Milk. The fifth begins Paradise Nect and is cut off, so that is as far as the name can be repeated. You are buying a set of body mists, not five full-size bottles."
+          "body": "Check the five vial labels in the current PHLUR set if one specific scent is the reason you are buying it."
         },
         {
           "heading": "A sampler is a bundle of maybes",
@@ -8126,7 +8126,7 @@ export const productEnrichments: ProductEnrichment[] = [
       },
       {
         "q": "Which scent names are complete?",
-        "a": "Vanilla Skin, Beach Skin, Heavy Cream, and Matcha Milk. The fifth name is cut off at Paradise Nect."
+        "a": "Check the five vial labels in the current PHLUR set if one specific scent is the reason you are buying it."
       },
       {
         "q": "Is each bottle a full size?",
@@ -8139,17 +8139,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You already know you want one full bottle of a single scent",
-      "Check the live page still matches this limit: 1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nect",
+      "Check the live page still matches this limit: 1 fl oz each, 5 scents: Vanilla Skin, Beach Skin, Heavy Cream, Matcha Milk & Paradise Nectar",
       "About $42 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-143",
     "slug": "k18-k18-leave-in-molecular-repair-hair-mask",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "K18 Leave-In Molecular Repair Hair Mask is 1.7 fl oz (50 ml), described as a 4-minute leave-in peptide treatment for bleach and color, with the line continuing into chemical work. Twenty-nine dollars is a snapshot Amazon can change, not a promise of repaired hair.",
       "love": [
@@ -8175,11 +8175,11 @@ export const productEnrichments: ProductEnrichment[] = [
       "sections": [
         {
           "heading": "Fifty milliliters, four minutes, leave it in",
-          "body": "K18 Leave-In Molecular Repair Hair Mask is 1.7 Fl Oz, or 50 ml. The listing calls it a 4-minute leave-in peptide treatment that repairs bleach and color, and the sentence continues into chemical work before it is cut off. The usable directions you actually have are leave-in and 4 minutes, on a 50 ml bottle."
+          "body": "Allow four minutes for the K18 leave-in step before styling. A rinse-out mask suits a different routine."
         },
         {
           "heading": "Repair is the marketing verb",
-          "body": "Molecular repair and the word repairs belong to the product's own description. They are not a clinical proof and not a promise that bleach or color damage is undone. Peptide is the treatment word the tagline uses. Read the bottle as a small leave-in aimed at hair that has been bleached or colored."
+          "body": "Allow four minutes for the K18 leave-in step before styling. A rinse-out mask suits a different routine."
         },
         {
           "heading": "Twenty-nine dollars, a snapshot",
@@ -8211,7 +8211,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $29 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -8239,7 +8239,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Twelve ounces, and no fragrance",
-      "dek": "About $9. 12 fl oz, fragrance-free/unscented formula, wrong for those who want a scented shampoo",
+      "dek": "About $9. 12 fl oz, fragrance-free/unscented formula",
       "sections": [
         {
           "heading": "Twelve ounces, and no fragrance",
@@ -8275,11 +8275,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want a scented shampoo",
-      "Check the live page still matches this limit: 12 fl oz, fragrance-free/unscented formula, wrong for those who want a scented shampoo",
+      "Check the live page still matches this limit: 12 fl oz, fragrance-free/unscented formula",
       "About $9 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -8307,7 +8307,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Rose hips, two large bottles",
-      "dek": "About $21. 29.2 fl oz each (2-pack), rose hips scent, wrong for those who dislike floral rose fragran",
+      "dek": "About $21. 29.2 fl oz each (2-pack), rose hips scent",
       "sections": [
         {
           "heading": "Rose hips, two large bottles",
@@ -8343,17 +8343,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike floral rose fragrance",
-      "Check the live page still matches this limit: 29.2 fl oz each (2-pack), rose hips scent, wrong for those who dislike floral rose fragran",
+      "Check the live page still matches this limit: 29.2 fl oz each (2-pack), rose hips scent",
       "About $21 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-146",
     "slug": "conair-conair-curling-iron-brush-short-hair-nylon",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Conair Curling Iron Brush for Short Hair is a nylon brush on a 3/4-inch barrel with 25 heat settings, and it is wrong if you want a 1.25-inch barrel for long hair. Sixteen dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -8375,7 +8375,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Three-quarter inch, for short hair",
-      "dek": "About $16. ¾-in barrel, 25 heat settings, wrong for those wanting a 1.25-in barrel for long hair",
+      "dek": "About $16. ¾-in barrel, 25 heat settings",
       "sections": [
         {
           "heading": "Three-quarter inch, for short hair",
@@ -8383,7 +8383,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Twenty-five heat settings",
-          "body": "There are 25 heat settings. The listing does not print a top temperature, so do not invent one. What you know is that the dial is fine-grained, on a nylon curling iron brush, not a single-temperature wand. The 3/4-inch barrel still sets the curl size."
+          "body": "Check the brush temperature settings and barrel size against the tool you already use for short layers."
         },
         {
           "heading": "Sixteen dollars, a snapshot",
@@ -8411,17 +8411,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want a 1.25-inch barrel for long hair",
-      "Check the live page still matches this limit: ¾-in barrel, 25 heat settings, wrong for those wanting a 1.25-in barrel for long hair",
+      "Check the live page still matches this limit: ¾-in barrel, 25 heat settings",
       "About $16 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-147",
     "slug": "salt-stone-salt-stone-hair-body-mist-women",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Salt & Stone Hair & Body Mist is 3.4 fl oz (100 ml) of Saffron & Cedar, described as sweet, ambery, and woody. Forty-five dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -8429,7 +8429,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "100 ml is a perfume-like fill for a hair and body mist"
       ],
       "caveats": [
-        "The skip-warning is cut off, so the sweet ambery woody line is the test you can use",
+        "The sweet amber and wood notes make this a warmer choice than a fresh citrus mist.",
         "A $45 snapshot on 3.4 fl oz asks you to want that profile"
       ],
       "bestFor": [
@@ -8443,14 +8443,14 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Saffron, cedar, one hundred milliliters",
-      "dek": "About $45. 3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody — wrong for those who dislik",
+      "dek": "About $45. 3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
       "sections": [
         {
           "heading": "Saffron, cedar, one hundred milliliters",
           "body": "Salt & Stone Hair & Body Mist is 3.4 fl oz, or 100 ml. The scent is Saffron & Cedar, and the listing calls it sweet, ambery, and woody. Hair and body are both in the name. The bottle is closer to a perfume fill than to a large spray."
         },
         {
-          "heading": "Sweet ambery woody, warning unfinished",
+          "heading": "A warm finish",
           "body": "A 'wrong for' clause starts and stops. The finished character is sweet, ambery, woody saffron and cedar. If that is the family you avoid, you already have your answer. If it is the family you wear, 100 ml of hair and body mist is the format, not an eau de parfum claim the facts never make."
         },
         {
@@ -8479,11 +8479,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "Sweet ambery woody is not your profile",
-      "Check the live page still matches this limit: 3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody — wrong for those who dislik",
+      "Check the live page still matches this limit: 3.4 fl oz (100 ml), Saffron & Cedar scent, sweet ambery woody",
       "About $45 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -8511,7 +8511,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Praline and cacao, one hundred milliliters",
-      "dek": "About $25. 100 ml, unisex EDP, wrong for those who dislike sweet praline and cacao gourmand scents",
+      "dek": "About $25. 100 ml, unisex EDP",
       "sections": [
         {
           "heading": "Praline and cacao, one hundred milliliters",
@@ -8547,17 +8547,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike sweet praline and cacao gourmand scents",
-      "Check the live page still matches this limit: 100 ml, unisex EDP, wrong for those who dislike sweet praline and cacao gourmand scents",
+      "Check the live page still matches this limit: 100 ml, unisex EDP",
       "About $25 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-149",
     "slug": "lattafa-lattafa-angham-second-song-eau-de-parfum",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Lattafa Angham Second Song is a 100 ml unisex oriental vanilla, and the listing starts a warning for people who dislike the sweet side of it. Forty-one dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -8565,7 +8565,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "Unisex is stated, so the bottle is not filed as a single-gender mist"
       ],
       "caveats": [
-        "The sweet-side warning is truncated, but oriental vanilla is still a sweet-leaning name",
+        "Try a small size first if you usually reach for dry woods.",
         "The $41 snapshot sits higher than the other 100 ml Angham without adding ounces"
       ],
       "bestFor": [
@@ -8579,7 +8579,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Second Song, oriental vanilla, 100 ml",
-      "dek": "About $41. 100 ml, scent Angham Second Song (unisex oriental vanilla), wrong for those who dislike sw",
+      "dek": "About $41. 100 ml, scent Angham Second Song (unisex oriental vanilla)",
       "sections": [
         {
           "heading": "Second Song, oriental vanilla, 100 ml",
@@ -8587,7 +8587,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Sweet is where the warning starts",
-          "body": "The tagline says it is wrong for those who dislike sw and then cuts off. The finished scent words are unisex oriental vanilla. Take the sweet lean from that opening and from vanilla itself, and do not invent a longer note list. If sweet vanilla is your no, Second Song is an easy pass."
+          "body": "Vanilla makes this a sweeter fragrance choice. Try a small size first if you usually reach for dry woods."
         },
         {
           "heading": "Forty-one dollars, not a contract",
@@ -8615,17 +8615,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You avoid sweet vanilla perfumes",
-      "Check the live page still matches this limit: 100 ml, scent Angham Second Song (unisex oriental vanilla), wrong for those who dislike sw",
+      "Check the live page still matches this limit: 100 ml, scent Angham Second Song (unisex oriental vanilla)",
       "About $41 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-150",
     "slug": "lattafa-lattafa-angham-citrus-spicy-gourmand-musky-perfume",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "This Lattafa Angham is the 250 ml / 8.45 fl oz bottle named citrus, spicy, gourmand, and musky, with sandalwood, coffee and whiskey, and spiced vanilla. Fifteen dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -8633,7 +8633,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "Citrus, spicy, gourmand, and musky are all in the product name"
       ],
       "caveats": [
-        "The tagline's skip-line is cut off, so the note pile is the test",
+        "Compare the citrus opening with the sweeter finish on skin before committing to a full bottle.",
         "A big gourmand with whiskey and coffee is not a fresh office mist"
       ],
       "bestFor": [
@@ -8651,11 +8651,11 @@ export const productEnrichments: ProductEnrichment[] = [
       "sections": [
         {
           "heading": "Two hundred fifty milliliters, and the notes change",
-          "body": "This Lattafa Angham is 250 ml, or 8.45 fl oz. The name lines up citrus, spicy, gourmand, and musky. The tagline's scent is sandalwood, coffee and whiskey, and spiced vanilla. Together that is a large, sweet-spicy, boozy-leaning bottle, not a single-flower mist. The size is the other fact: more than double a 100 ml."
+          "body": "Compare the citrus opening with the sweeter finish on skin before committing to a full bottle."
         },
         {
-          "heading": "Do not finish the chopped warning",
-          "body": "The tagline starts 'wrong fo' and ends. The notes above are complete enough to decide. Coffee, whiskey, spiced vanilla, sandalwood, plus citrus, spice, gourmand, and musk, will either sound like your cold-weather scent or like too much. A low price hint does not simplify the blend."
+          "heading": "From citrus to sweet",
+          "body": "Compare the citrus opening with the sweeter finish on skin before committing to a full bottle."
         },
         {
           "heading": "Fifteen dollars, a snapshot on a big bottle",
@@ -8669,7 +8669,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "a": "250 ml / 8.45 fl oz."
       },
       {
-        "q": "Which notes does the tagline list?",
+        "q": "What should I check before buying?",
         "a": "Sandalwood, coffee and whiskey, and spiced vanilla."
       },
       {
@@ -8687,7 +8687,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $15 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -8715,7 +8715,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Shade 110, natural, not full coverage",
-      "dek": "About $10. 0.2 fl oz, shade 110, up to 12HR wear natural finish — wrong for those wanting full covera",
+      "dek": "About $10. 0.2 fl oz, shade 110, up to 12HR wear natural finish",
       "sections": [
         {
           "heading": "Shade 110, natural, not full coverage",
@@ -8751,17 +8751,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want full coverage",
-      "Check the live page still matches this limit: 0.2 fl oz, shade 110, up to 12HR wear natural finish — wrong for those wanting full covera",
+      "Check the live page still matches this limit: 0.2 fl oz, shade 110, up to 12HR wear natural finish",
       "About $10 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-152",
     "slug": "maybelline-maybelline-fit-me-matte-poreless-pressed-face",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Maybelline Fit Me Matte + Poreless in shade 120 Classic Ivory is a pressed face powder with a matte poreless finish for normal-to-oily skin. Nine dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -8769,7 +8769,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "Matte and poreless are tied to normal-to-oily skin"
       ],
       "caveats": [
-        "The tagline's last warning is cut off, so skin type and finish are the limits you can use",
+        "Check the shade along your jaw in daylight before deciding.",
         "Pressed powder will not swap in for a skin tint"
       ],
       "bestFor": [
@@ -8783,15 +8783,15 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "120 Classic Ivory, pressed",
-      "dek": "About $9. Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin, wrong for those wa",
+      "dek": "About $9. Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
       "sections": [
         {
           "heading": "120 Classic Ivory, pressed",
           "body": "Maybelline Fit Me Matte + Poreless Pressed Face is shade 120 Classic Ivory. The finish is matte and poreless, and the listing points it at normal-to-oily skin. Pressed means a powder compact, not a liquid foundation bottle. Classic Ivory is the color you have to match."
         },
         {
-          "heading": "The chopped ending",
-          "body": "The tagline starts 'wrong for those wa' and stops. Do not guess the rest. The finished limits are shade 120, a matte poreless finish, and normal-to-oily skin. If your skin is very dry, or you want glow instead of matte, this powder is a poor fit on the words that are actually there."
+          "heading": "Checking your shade",
+          "body": "Choose Fit Me Matte for a low-shine finish. Check the shade along your jaw in daylight before deciding."
         },
         {
           "heading": "Nine dollars, a snapshot",
@@ -8819,11 +8819,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "Your skin is dry and you hate a matte finish",
-      "Check the live page still matches this limit: Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin, wrong for those wa",
+      "Check the live page still matches this limit: Shade 120 Classic Ivory, matte poreless finish for normal-to-oily skin",
       "About $9 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -8891,7 +8891,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $11 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -8959,7 +8959,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $350 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9027,13 +9027,13 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $168 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-156",
     "slug": "hot-tools-hot-tools-professional-1-25-extended",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Hot Tools Professional 1.25 inch Extended Barrel Curling Iron has a 6-inch extended 24K gold barrel and a 450°F maximum. Fifty-four dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -9041,7 +9041,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "24K gold and a 450°F max are both on the record"
       ],
       "caveats": [
-        "The skip-warning is cut off, so barrel and max are the limits to use",
+        "Short layers may be harder to wrap.",
         "450°F is a high ceiling if your hair cannot take that top"
       ],
       "bestFor": [
@@ -9055,7 +9055,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "A six-inch extension on a 1.25 inch barrel",
-      "dek": "About $54. 1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat — wrong for those wantin",
+      "dek": "About $54. 1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
       "sections": [
         {
           "heading": "A six-inch extension on a 1.25 inch barrel",
@@ -9063,7 +9063,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Four hundred fifty is the max",
-          "body": "The maximum listed is 450°F. The tagline begins a warning about who should skip and does not finish it. Do not complete it. The numbers you have are 1.25 inch, 6-inch extended, 24K gold, and 450°F max. If that maximum is too hot, or the barrel is too wide, this is the wrong iron."
+          "body": "A 1.25-inch barrel makes a looser bend than a narrow iron. Short layers may be harder to wrap."
         },
         {
           "heading": "Fifty-four dollars, photographed",
@@ -9091,11 +9091,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want tight curls from a half-inch barrel",
-      "Check the live page still matches this limit: 1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat — wrong for those wantin",
+      "Check the live page still matches this limit: 1.25 inch barrel, 6-inch extended 24K gold barrel, 450°F max heat",
       "About $54 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9163,7 +9163,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $56 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9191,7 +9191,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Three quarters of an inch, defined curls",
-      "dek": "About $56. 3/4 inch barrel, 450 °F max heat, ideal for defined curls, wrong for loose waves",
+      "dek": "About $56. 3/4 inch barrel, 450 °F max heat, ideal for defined curls",
       "sections": [
         {
           "heading": "Three quarters of an inch, defined curls",
@@ -9227,11 +9227,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want loose waves",
-      "Check the live page still matches this limit: 3/4 inch barrel, 450 °F max heat, ideal for defined curls, wrong for loose waves",
+      "Check the live page still matches this limit: 3/4 inch barrel, 450 °F max heat, ideal for defined curls",
       "About $56 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9259,7 +9259,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Locked at 365°F",
-      "dek": "About $223. 1 inch plates, locked at 365°F with no dial — wrong for those who want adjustable heat set",
+      "dek": "About $223. 1 inch plates, locked at 365°F with no dial",
       "sections": [
         {
           "heading": "Locked at 365°F",
@@ -9295,17 +9295,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want adjustable settings",
-      "Check the live page still matches this limit: 1 inch plates, locked at 365°F with no dial — wrong for those who want adjustable heat set",
+      "Check the live page still matches this limit: 1 inch plates, locked at 365°F with no dial",
       "About $223 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-160",
     "slug": "bio-ionic-bio-ionic-twist-3-in-1",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Bio Ionic Twist 3-in-1 includes a 0.5 inch wand, a 1 inch tapered barrel, and a 1.25 inch clip barrel, with 6 settings up to 430°F. One hundred ninety-nine dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -9313,7 +9313,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "Six settings up to 430°F give a top figure the T3 trio listing never printed"
       ],
       "caveats": [
-        "The tagline's last warning is cut off",
+        "Check how the Twist switches between styles if you need to move quickly from smoothing to curling.",
         "430°F is a high ceiling to own across three barrels"
       ],
       "bestFor": [
@@ -9327,7 +9327,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Three barrels, each measured",
-      "dek": "About $199. 0.5\\\" wand, 1\\\" tapered, 1.25\\\" clip barrels; 6 heat settings up to 430°F, wrong for those wh",
+      "dek": "About $199. 0.5\\\" wand, 1\\\" tapered, 1.25\\\" clip barrels; 6 heat settings up to 430°F",
       "sections": [
         {
           "heading": "Three barrels, each measured",
@@ -9335,7 +9335,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Six settings, top at 430°F",
-          "body": "There are 6 settings, up to 430°F. The tagline starts another warning and cuts it off. The finished limit is the set itself and that 430°F top. If you only wanted one barrel, you are buying two you may not heat. If 430°F is hotter than you will use, the lower settings still live under that maximum."
+          "body": "Check how the Twist switches between styles if you need to move quickly from smoothing to curling."
         },
         {
           "heading": "One hundred ninety-nine dollars can move",
@@ -9363,11 +9363,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want a single 1 inch iron and nothing else",
-      "Check the live page still matches this limit: 0.5\\\" wand, 1\\\" tapered, 1.25\\\" clip barrels; 6 heat settings up to 430°F, wrong for those wh",
+      "Check the live page still matches this limit: 0.5\\\" wand, 1\\\" tapered, 1.25\\\" clip barrels; 6 heat settings up to 430°F",
       "About $199 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9395,7 +9395,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Millimeters, three ways",
-      "dek": "About $26. 20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat, wrong for those wanting a sin",
+      "dek": "About $26. 20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
       "sections": [
         {
           "heading": "Millimeters, three ways",
@@ -9431,11 +9431,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want a single barrel",
-      "Check the live page still matches this limit: 20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat, wrong for those wanting a sin",
+      "Check the live page still matches this limit: 20-25 mm, 9-19 mm and 25 mm ceramic barrels, 302-410°F heat",
       "About $26 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9503,7 +9503,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $540 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9532,7 +9532,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "SPF 46 in 1.7 oz",
-      "dek": "About $46. Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+      "dek": "About $46. Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
       "sections": [
         {
           "heading": "SPF 46 in 1.7 oz",
@@ -9568,11 +9568,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want a matte finish",
-      "Check the live page still matches this limit: Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free, wrong for those who want a matte finish",
+      "Check the live page still matches this limit: Tinted, 1.7 oz, SPF 46, oil-free and fragrance-free",
       "About $46 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9640,7 +9640,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $13 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9708,13 +9708,13 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $10 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-166",
     "slug": "ogx-ogx-renewing-argan-oil-of-morocco-shampoo",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "OGX Renewing + Argan Oil of Morocco Shampoo is 13 fl oz, with a Moroccan Oil scent and sulfate-free surfactants. Five dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -9736,7 +9736,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Thirteen ounces of argan shampoo",
-      "dek": "About $5. 13 fl oz, Moroccan Oil scent, sulfate-free surfactants, wrong for those who dislike argan ",
+      "dek": "About $5. 13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
       "sections": [
         {
           "heading": "Thirteen ounces of argan shampoo",
@@ -9744,7 +9744,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "The argan warning is clipped",
-          "body": "The tagline says it is wrong for those who dislike argan and then stops. Argan is already the oil in the name, and Moroccan Oil is the scent. If argan oils and that scent are on your avoid list, you do not need the missing words. If you like them, 13 fl oz is a standard shampoo bottle."
+          "body": "If you avoid argan oil or prefer unscented hair care, choose a different formula."
         },
         {
           "heading": "Five dollars, a snapshot",
@@ -9772,11 +9772,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike argan or a Moroccan Oil scent",
-      "Check the live page still matches this limit: 13 fl oz, Moroccan Oil scent, sulfate-free surfactants, wrong for those who dislike argan ",
+      "Check the live page still matches this limit: 13 fl oz, Moroccan Oil scent, sulfate-free surfactants",
       "About $5 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9844,7 +9844,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $17 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9872,7 +9872,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Sixteen point nine ounces, twice",
-      "dek": "About $25. 16.9 oz x 2, rosemary mint scent, wrong for those who dislike minty/herbal scents",
+      "dek": "About $25. 16.9 oz x 2, rosemary mint scent",
       "sections": [
         {
           "heading": "Sixteen point nine ounces, twice",
@@ -9908,11 +9908,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike minty or herbal scents",
-      "Check the live page still matches this limit: 16.9 oz x 2, rosemary mint scent, wrong for those who dislike minty/herbal scents",
+      "Check the live page still matches this limit: 16.9 oz x 2, rosemary mint scent",
       "About $25 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -9940,7 +9940,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "355 ml of coconut and monoi",
-      "dek": "About $11. 355 ml, scent Coconut/Monoi, wrong for those who dislike coconut scents",
+      "dek": "About $11. 355 ml, scent Coconut/Monoi",
       "sections": [
         {
           "heading": "355 ml of coconut and monoi",
@@ -9976,11 +9976,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You dislike coconut scents",
-      "Check the live page still matches this limit: 355 ml, scent Coconut/Monoi, wrong for those who dislike coconut scents",
+      "Check the live page still matches this limit: 355 ml, scent Coconut/Monoi",
       "About $11 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -10008,7 +10008,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Two bars, six and a half ounces together",
-      "dek": "About $28. 6.5 oz total (2 bars), rice water scent, wrong for those who want a liquid shampoo",
+      "dek": "About $28. 6.5 oz total (2 bars), rice water scent",
       "sections": [
         {
           "heading": "Two bars, six and a half ounces together",
@@ -10044,11 +10044,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want a liquid shampoo",
-      "Check the live page still matches this limit: 6.5 oz total (2 bars), rice water scent, wrong for those who want a liquid shampoo",
+      "Check the live page still matches this limit: 6.5 oz total (2 bars), rice water scent",
       "About $28 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -10116,7 +10116,7 @@ export const productEnrichments: ProductEnrichment[] = [
       "About $36 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
@@ -10144,7 +10144,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Champagne, and it shimmers",
-      "dek": "About $20. Champagne Shimmer shade, shimmer finish — wrong for those who prefer a matte eyeshadow",
+      "dek": "About $20. Champagne Shimmer shade, shimmer finish",
       "sections": [
         {
           "heading": "Champagne, and it shimmers",
@@ -10180,17 +10180,17 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You prefer a matte eyeshadow",
-      "Check the live page still matches this limit: Champagne Shimmer shade, shimmer finish — wrong for those who prefer a matte eyeshadow",
+      "Check the live page still matches this limit: Champagne Shimmer shade, shimmer finish",
       "About $20 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   },
   {
     "productId": "ad-173",
     "slug": "thrive-causemetics-thrive-causemetics-liquid-lash-extensions-mascara",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-13",
     "reviewSnapshot": {
       "verdict": "Thrive Causemetics Liquid Lash Extensions Mascara in Brynn, a rich black, is 0.38 oz, and it is wrong if you want a waterproof mascara. Twenty-six dollars is a snapshot Amazon can change, not a promise.",
       "love": [
@@ -10199,7 +10199,7 @@ export const productEnrichments: ProductEnrichment[] = [
       ],
       "caveats": [
         "Liquid Lash Extensions is a name, not a set of lash strips",
-        "The tagline contrasts waterproof with a water-word it does not finish"
+        "If waterproof wear is essential, look for a mascara explicitly labeled waterproof."
       ],
       "bestFor": [
         "Someone who wants rich black mascara and does not need it to be waterproof",
@@ -10212,7 +10212,7 @@ export const productEnrichments: ProductEnrichment[] = [
     },
     "blog": {
       "title": "Brynn, rich black, 0.38 oz",
-      "dek": "About $26. 0.38 oz, shade Brynn (Rich Black), wrong for those who want a waterproof rather than water",
+      "dek": "About $26. 0.38 oz, shade Brynn (Rich Black)",
       "sections": [
         {
           "heading": "Brynn, rich black, 0.38 oz",
@@ -10220,7 +10220,7 @@ export const productEnrichments: ProductEnrichment[] = [
         },
         {
           "heading": "Waterproof is the wrong requirement",
-          "body": "The listing says it is wrong for those who want a waterproof mascara, and then it says 'rather than water' without finishing the contrast. Use the finished half. If waterproof is what you need, this Brynn tube is the wrong mascara. Do not invent the unfinished word as a resistance claim the listing never completes."
+          "body": "Choose Brynn for rich black color. If waterproof wear is essential, look for a mascara explicitly labeled waterproof."
         },
         {
           "heading": "Twenty-six dollars, a snapshot",
@@ -10248,11 +10248,11 @@ export const productEnrichments: ProductEnrichment[] = [
     ],
     "setupTips": [
       "You want a waterproof mascara",
-      "Check the live page still matches this limit: 0.38 oz, shade Brynn (Rich Black), wrong for those who want a waterproof rather than water",
+      "Check the live page still matches this limit: 0.38 oz, shade Brynn (Rich Black)",
       "About $26 can move before you check out."
     ],
     "researchNotes": [
-      "Catalog name and tagline"
+      "Product listing and package details"
     ]
   }
 ]

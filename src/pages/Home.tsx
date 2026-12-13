@@ -87,6 +87,14 @@ export function Home() {
     <>
       <Seo {...homeSeo()} />
       <LookbookHero />
+      <nav aria-label="Shopping help" className="mx-auto max-w-7xl flex flex-wrap justify-center gap-x-6 gap-y-3 px-4 py-5 text-sm font-semibold text-bamboo">
+        <Link to="/compare">Compare products</Link>
+        <Link to="/answers">Beauty questions</Link>
+        <Link to="/gifts#finders">Gift &amp; fragrance finders</Link>
+        <Link to="/gifts/gifts-under-50">Gifts under $50</Link>
+        <Link to="/guides/lip-treatment-not-sticky">Lip balm guide</Link>
+        <Link to="/guides/travel-skincare-311">Travel checklist</Link>
+      </nav>
 
       {/* Flippable house fashion magazine — persona campaign portfolio */}
       <MagazineFlip />

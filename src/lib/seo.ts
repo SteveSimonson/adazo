@@ -171,6 +171,7 @@ export function productJsonLd(opts: {
   now?: number
   asin?: string
   brand?: string
+  editorial?: { verdict: string; love: string[]; caveats: string[] }
   rating?: number
   reviewCount?: number
   category?: string
@@ -197,6 +198,21 @@ export function productJsonLd(opts: {
   if (opts.asin) {
     data.sku = opts.asin
     data.gtin = undefined
+  }
+
+  // Reflect the published editorial assessment, never import marketplace stars.
+  if (opts.editorial) {
+    const notes = (items: string[]) => ({
+      '@type': 'ItemList',
+      itemListElement: items.map((name, i) => ({ '@type': 'ListItem', position: i + 1, name })),
+    })
+    data.review = {
+      '@type': 'Review',
+      author: { '@type': 'Organization', name: SITE_NAME },
+      reviewBody: opts.editorial.verdict,
+      positiveNotes: notes(opts.editorial.love),
+      negativeNotes: notes(opts.editorial.caveats),
+    }
   }
 
   const availabilityUrl = schemaOfferAvailability(opts.availability)

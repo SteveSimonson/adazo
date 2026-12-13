@@ -19,8 +19,8 @@ import { LOOKBOOK_SLIDES } from '../data/lookbook'
 import { VIBE_LIST } from '../data/vibes'
 import { getCategoryHero } from '../data/categoryHeroes'
 import { BRAND } from '../data/brand'
-import { giftGuides } from '../data/giftGuides'
-import { buyerGuides } from '../data/buyerGuides'
+import { giftGuides, guidesForProduct } from '../data/giftGuides'
+import { buyerGuides, buyerGuidesForProduct } from '../data/buyerGuides'
 import type {
  BuyerGuide,
  Category,
@@ -102,9 +102,15 @@ function shelfLinks(): CrawlerSection {
 }
 
 function productCrawler(p: Product, enrichment?: ProductEnrichment): CrawlerBody {
+ const links = [
+  ...buyerGuidesForProduct(p.slug).map(g => ({ href: '/guides/' + g.slug, label: g.title })),
+  ...guidesForProduct(p.slug).map(g => ({ href: '/gifts/' + g.slug, label: g.title })),
+ ]
  if (enrichment) {
   return {
    h1: p.name,
+   sections: links.length ? [{ h2: 'Buying guides', links }] : [],
+
    paragraphs: takeCrawlerParagraphs([
     enrichment.reviewSnapshot.verdict,
     ...enrichment.blog.sections.slice(0, 3).map((s) => s.body),
@@ -315,11 +321,19 @@ function homeCrawler(): CrawlerBody {
     })),
    },
    {
+    h2: 'Shopping help',
+    links: [
+     { href: '/compare', label: 'Compare products' },
+     { href: '/answers', label: 'Beauty questions' },
+     { href: '/gifts#finders', label: 'Gift and fragrance finders' },
+    ],
+   },
+   {
     h2: 'Buyer guides from the shelf',
     paragraphs: [
      'Ingredient checklists and texture comparisons across retinol, cleansers, hair oils, SPF under makeup, and peptide lip care.',
     ],
-    links: buyerGuides.slice(0, 6).map((g) => ({
+    links: buyerGuides.map((g) => ({
      href: `/guides/${g.slug}`,
      label: g.title,
     })),
@@ -459,9 +473,9 @@ export function productSeo(
    checkedAt: p.checkedAt,
    asin: p.asin,
    brand: p.brand,
-   rating: p.rating,
-   reviewCount: p.reviewCount,
+
    category: categoryLabel(p.category),
+   editorial: enrichment?.reviewSnapshot,
   }),
   breadcrumbJsonLd([
    { name: 'Home', path: '/' },

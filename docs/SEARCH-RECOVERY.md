@@ -1,0 +1,29 @@
+# Adazo search and shopping checks
+
+Use Google Search Console Web (text) over 28 complete days. Keep Google generative features separate from overall results. Compare branded and nonbranded queries separately.
+
+## Release checks
+
+1. Verify that the production Worker exposes EVENTS for adazo_events. The development binding uses adazo_events_dev. Confirm page_view, view_item, quiz_start, quiz_complete and amazon_click arrive from a consenting browser. Neither search terms nor user identifiers belong in the dataset. Compare counts, not individual sessions or purchases.
+2. Confirm the published sitemap, inspect the updated URLs below using Search Console live tests, and request indexing for successful pages. Recheck after 7 and 28 days. Investigate excluded pages individually before requesting further crawls.
+   - /gifts/christmas-beauty-gifts
+   - /gifts/gifts-under-50
+   - /guides/lip-treatment-not-sticky
+   - /guides/travel-skincare-311
+   - /compare
+   - /answers
+3. Test the published Laneige page in Google Rich Results Test. Verify the visible verdict, positives, caveats and organization match the review markup. Check eligibility separately from indexing. Validate the product issue in Search Console after Google confirms the correction. Never substitute a price hint for an offer.
+4. Check required workflow secrets before relying on scheduled pricing or deployment. Confirm the refresh and deployment steps actually execute.
+5. Compare 28-day click totals to Amazon Associates reports by tracking ID. Outbound events are directional and can include repeats. They cannot prove a sale. Review the new pages before expanding content.
+
+## Cloudflare Analytics Engine SQL
+
+```sql
+SELECT blob1 AS event_name, blob2 AS page_path, blob3 AS product_slug,
+       SUM(_sample_interval * double1) AS events
+FROM adazo_events
+WHERE timestamp >= NOW() - INTERVAL '28' DAY
+GROUP BY blob1, blob2, blob3
+ORDER BY events DESC
+LIMIT 500
+```
