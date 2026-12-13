@@ -456,8 +456,8 @@ export function productSeo(
  )
  const ogImage = images[0] || '/brand/social.png'
 
- const descBase = enrichment
-  ? `${p.tagline} ${enrichment.reviewSnapshot.verdict}`
+ const descBase = enrichment && p.description
+  ? p.description
   : `${p.tagline} ${p.description} ${categoryLabel(p.category).toLowerCase()} on Adazo — buy on Amazon.`
 
  const jsonLd: Record<string, unknown>[] = [
