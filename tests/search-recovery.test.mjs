@@ -6,13 +6,15 @@ import { comparisons } from '../src/data/comparisons.ts'
 
 const {routes} = JSON.parse(readFileSync('worker/generated/routeMeta.json','utf8'))
 test('all comparison choices resolve and editorial answers are unique', () => {
-  assert.equal(comparisons.length,25)
-  assert.equal(new Set(comparisons.flatMap(p => p.faq.map(item => item.q))).size,50)
+  assert.equal(comparisons.length,100)
+  assert.equal(new Set(comparisons.flatMap(p => p.faq.map(item => item.q))).size,200)
+  assert.equal(new Set(comparisons.map(p => [...p.slugs].sort().join('|'))).size,100)
+  assert.ok(comparisons.every(p => p.faq.length === 2 && p.faq.every(f => f.a && f.q)))
   for (const {slugs} of comparisons) {
     assert.equal(new Set(slugs).size,2)
     for (const slug of slugs) assert.ok(routes['/product/'+slug],slug)
   }
-  for (const path of ['/answers','/compare']) assert.equal(routes[path].crawler.sections.length,25)
+  for (const path of ['/answers','/compare']) assert.equal(routes[path].crawler.sections.length,100)
 })
 test('product editorial evidence and links survive in HTML metadata', () => {
   const products = Object.entries(routes).filter(([path]) => path.startsWith('/product/'))
@@ -36,11 +38,34 @@ test('count only approved events and known paths without personal fields', async
       Origin:'https://adazo.com','Content-Type':'application/json','Content-Length':String(body.length),...headers}})
     return (await measure(request,routes,{writeDataPoint:p=>points.push(p)})).status
   }
-  assert.equal(await run({email:'ignored'}),204)
+  assert.equal(await run({email:'ignored',source:'secret@example.org',placement:'private'}),204)
   assert.equal(await run({path:'/shop?q=private'}),400)
   assert.equal(await run({event:'quiz_answer'}),400)
   assert.equal(await run({product:'unknown'}),400)
   assert.equal(await run({}, {Origin:'https://example.org'}),403)
   assert.equal(await run({}, {'Sec-GPC':'1'}),204)
-  assert.deepEqual(points,[{indexes:['amazon_click'],blobs:['amazon_click','/shop','laneige-lip-sleeping-mask'],doubles:[1]}])
+  assert.deepEqual(points,[{indexes:['amazon_click'],blobs:['amazon_click','/shop','laneige-lip-sleeping-mask','unknown',''],doubles:[1]}])
+})
+
+import { trafficSource, placement } from '../src/lib/traffic.ts'
+test('referrers and button locations reduce to bounded categories', () => {
+  assert.equal(trafficSource('https://chatgpt.com/c/private?query=redacted', 'https://adazo.com'),'chatgpt')
+  assert.equal(trafficSource('https://chatgpt.com.other.example/', 'https://adazo.com'),'other')
+  assert.equal(trafficSource('', 'https://adazo.com'),'unknown')
+  assert.equal(placement('buyer_guide_abc'), 'buyer_guide')
+  assert.equal(placement('product_card:private'), 'product_card')
+  assert.equal(placement('https://unknown.invalid'), '')
+})
+
+test('all published buying guides have sitemap, product links and distinct summaries', () => {
+  const guides = Object.keys(routes).filter(path => path.startsWith('/guides/'))
+  const xml = readFileSync('public/sitemap.xml','utf8')
+  assert.equal(guides.length,50)
+  assert.equal(new Set(guides.map(path => routes[path].description)).size,50)
+  for (const path of guides) {
+    assert.ok(xml.includes('https://adazo.com'+path+'</loc>'),path)
+    const picks = routes[path].crawler.sections[0].links
+    assert.ok(picks.length >= 2, path)
+    for (const pick of picks) assert.ok(routes[pick.href],pick.href)
+  }
 })

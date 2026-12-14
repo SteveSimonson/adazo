@@ -1,3 +1,4 @@
+import { trafficSource, placement } from './traffic'
 import { products } from '../data/catalog'
 
 const slugs = new Map(products.map(p => [p.id, p.slug]))
@@ -13,10 +14,10 @@ export function trackEvent(event: string, params?: Record<string, unknown>) {
   void fetch('/api/measure', {
     method: 'POST',
     credentials: 'omit',
-    referrerPolicy: 'no-referrer',
+    referrerPolicy: 'origin',
     keepalive: true,
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ event, path: window.location.pathname, product }),
+    body: JSON.stringify({ event, path: window.location.pathname, product, source: trafficSource(document.referrer, window.location.origin), placement: placement(params?.click_location) }),
   }).catch(() => { /* Measurement must never interrupt shopping. */ })
 }
 

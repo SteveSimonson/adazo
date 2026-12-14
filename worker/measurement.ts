@@ -1,3 +1,4 @@
+import { sources, placements } from '../src/lib/traffic.ts'
 export interface Events {
   writeDataPoint(point: { indexes: string[]; blobs: string[]; doubles: number[] }): void
 }
@@ -18,6 +19,9 @@ export async function measure(request: Request, routes: object, dataset?: Events
       typeof path !== 'string' || !path.startsWith('/') || !Object.hasOwn(routes, path) ||
       typeof product !== 'string' || (product && !Object.hasOwn(routes, '/product/' + product))) return reply(400)
   if (!dataset) return reply(503)
-  dataset.writeDataPoint({ indexes: [event], blobs: [event, path, product], doubles: [1] })
+  const source = typeof data?.source === 'string' && sources.includes(data.source) ? data.source : 'unknown'
+  const placement = event === 'amazon_click' && typeof data?.placement === 'string' &&
+    placements.includes(data.placement) ? data.placement : ''
+  dataset.writeDataPoint({ indexes: [event], blobs: [event, path, product, source, placement], doubles: [1] })
   return reply(204)
 }

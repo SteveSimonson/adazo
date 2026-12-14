@@ -28,6 +28,7 @@ import { useOffer } from '../lib/useOffer'
 import { AmazonOffer } from '../components/AmazonOffer'
 import { Seo } from '../components/Seo'
 import { getProductEnrichment } from '../data/productEnrichments'
+import { comparisons } from '../data/comparisons'
 import { buyerGuidesForProduct } from '../data/buyerGuides'
 import { guidesForProduct } from '../data/giftGuides'
 import { affiliateUrl } from '../lib/amazon'
@@ -107,6 +108,8 @@ export function ProductPage() {
   const enrichment = getProductEnrichment(p.slug)
   const onBuyerGuides = buyerGuidesForProduct(p.slug)
   const onGiftGuides = guidesForProduct(p.slug)
+  const pairs = comparisons.map((pair, index) => ({...pair, index}))
+    .filter(pair => pair.slugs.includes(product.slug)).slice(0, 3)
   const shopUrl = affiliateUrl({
     asin: p.asin,
     searchKeywords: p.searchKeywords,
@@ -315,6 +318,10 @@ export function ProductPage() {
               ))}
             </ul>
 
+            {pairs.length > 0 && <nav aria-label="Product comparisons" className="flex flex-col items-start gap-2 text-sm">
+              {pairs.map(pair => <Link key={pair.index} className="font-semibold text-bamboo underline underline-offset-4"
+                to={'/compare#pair-' + pair.index}>{pair.title}</Link>)}
+            </nav>}
             {onBuyerGuides.length > 0 && (
               <div className="rounded-xl border border-line bg-card/80 px-4 py-3">
                 <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-muted mb-2">

@@ -27,3 +27,19 @@ GROUP BY blob1, blob2, blob3
 ORDER BY events DESC
 LIMIT 500
 ```
+
+## Source reporting
+
+The Adazo site uses its own US Associates tracking ID in the existing store. Keep the application, Worker, offer defaults and catalog importers aligned with src/lib/associateTag.ts. Compare Amazon direct and indirect orders separately. Exclude days before the dedicated tag went live when measuring conversion.
+
+The source is a coarse category of the initial browser referrer for the current document, retained during client-side navigation. No stored attribution cookie is used. Missing referrers remain unknown. A referral is evidence of a visit. It cannot measure how often a service cited Adazo. Do not add the Google AI report to Web totals.
+
+```sql
+SELECT blob1 AS event_name, blob2 AS page_path, blob3 AS product_slug,
+       blob4 AS referring_source, blob5 AS button_placement,
+       SUM(_sample_interval) AS events
+FROM adazo_events
+WHERE timestamp > NOW() - INTERVAL '7' DAY
+GROUP BY blob1, blob2, blob3, blob4, blob5
+ORDER BY events DESC
+```
