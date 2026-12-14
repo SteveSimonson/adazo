@@ -12,7 +12,6 @@ import { affiliateUrl } from '../lib/amazon'
 import { trackAmazonClick, trackSelectItem } from '../lib/analytics'
 import { isQuietPlaceholder } from '../lib/productImages'
 import { AffiliateNote } from './AffiliateNote'
-import { StarRating } from './StarRating'
 
 export function ProductCard({
   product,
@@ -148,18 +147,15 @@ export function ProductCard({
               {product.tagline}
             </p>
           ) : null}
-          <div className="mt-1">
-            <StarRating rating={product.rating} count={product.reviewCount} />
-          </div>
           <div className="mt-auto pt-3 flex items-end justify-between gap-2 border-t border-line/70">
-            <span className="text-sm font-semibold text-bamboo">Check price on Amazon</span>
+            <span className="text-sm font-semibold text-bamboo">{shopUrl ? 'Check price on Amazon' : 'View listing warning'}</span>
             <span className="text-[11px] font-semibold text-bamboo opacity-0 group-hover:opacity-100 transition">
               View
             </span>
           </div>
         </div>
       </Link>
-      <div className="px-4 pb-4">
+      {shopUrl && <div className="px-4 pb-4">
         <a
           href={shopUrl}
           target="_blank"
@@ -180,7 +176,7 @@ export function ProductCard({
           Buy on Amazon <ExternalLink className="size-3.5" />
         </a>
         <AffiliateNote />
-      </div>
+      </div>}
     </article>
   )
 }

@@ -1,4 +1,4 @@
-import { ASSOCIATE_TAG } from '../src/lib/associateTag.ts'
+import { ASSOCIATE_TAG, listingOnHold } from '../src/lib/associateTag.ts'
 /**
  * SPA shell transforms: per-route head + crawler-visible body.
  * Kept separate from the Worker fetch handler so unit tests can import it.
@@ -152,7 +152,7 @@ export function productBuyHref(meta: RouteMeta | null): string | null {
   for (const block of meta?.jsonLd ?? []) {
     if (block['@type'] !== 'Product') continue
     const sku = block.sku
-    if (typeof sku === 'string' && /^[A-Z0-9]{10}$/.test(sku)) {
+    if (typeof sku === 'string' && !listingOnHold(sku) && /^[A-Z0-9]{10}$/.test(sku)) {
       return `https://www.amazon.com/dp/${sku}?tag=${ASSOCIATE_TAG}`
     }
   }

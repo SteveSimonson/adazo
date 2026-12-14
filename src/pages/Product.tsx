@@ -5,10 +5,7 @@ import {
   Check,
   Clock3,
   ExternalLink,
-  Package,
   Play,
-  Shield,
-  Truck,
 } from 'lucide-react'
 import {
   categoryLabel,
@@ -23,7 +20,6 @@ import {
 import { ProductGrid } from '../components/ProductGrid'
 import { ProductEnrichmentSections } from '../components/ProductEnrichment'
 import { AffiliateNote } from '../components/AffiliateNote'
-import { StarRating } from '../components/StarRating'
 import { useOffer } from '../lib/useOffer'
 import { AmazonOffer } from '../components/AmazonOffer'
 import { Seo } from '../components/Seo'
@@ -134,6 +130,13 @@ export function ProductPage() {
   return (
     <div className="pb-28">
       <Seo {...productSeo({ ...p, price: offer?.price, availability: offer?.availability, checkedAt: offer?.checkedAt }, enrichment)} />
+      {shopUrl && <aside aria-label="Mobile shopping" className="md:hidden fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper px-4 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]">
+        <a className="btn-amazon !w-full !py-3 text-sm" href={shopUrl} target="_blank" rel="noopener noreferrer sponsored"
+          onClick={() => onAmazonClick('mobile_sticky')}>
+          <span className="truncate">{product.name}</span><span className="shrink-0">on Amazon ↗</span>
+        </a>
+        <AffiliateNote className="text-center" />
+      </aside>}
       {/* Breadcrumb */}
       <div className="border-b border-line bg-card">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 py-3 flex items-center gap-2 text-xs text-muted">
@@ -293,16 +296,17 @@ export function ProductPage() {
                   By <span className="font-semibold text-ink-soft">{product.brand}</span>
                 </p>
               )}
-              <div className="mt-3">
-                <StarRating
-                  rating={product.rating}
-                  count={product.reviewCount}
-                  size="md"
-                />
-              </div>
             </div>
 
-            <AmazonOffer offer={offer} href={shopUrl} onClick={() => onAmazonClick('product_offer')} />
+            {shopUrl ? <div>
+              <AmazonOffer offer={offer} href={shopUrl} onClick={() => onAmazonClick('product_offer')} />
+              <AffiliateNote />
+            </div> : <p role="status" className="rounded-xl bg-paper-2 p-4">Purchase link paused. We could not confirm that the listing matches this product. <Link to="/shop?cat=sun-spf" className="underline">Compare other sunscreens</Link></p>}
+            {enrichment && <div className="rounded-xl border border-line p-4 text-sm space-y-2">
+              <p><strong>Best for </strong>{enrichment.reviewSnapshot.bestFor[0]}</p>
+              <p><strong>Skip if </strong>{enrichment.reviewSnapshot.skipIf[0]}</p>
+              <Link className="inline-block underline text-bamboo" to="/about">How Adazo evaluates products</Link>
+            </div>}
 
             <p className="text-ink-soft leading-relaxed">{product.tagline}</p>
             <p className="text-sm text-ink-soft/90 leading-relaxed">
@@ -320,7 +324,7 @@ export function ProductPage() {
 
             {pairs.length > 0 && <nav aria-label="Product comparisons" className="flex flex-col items-start gap-2 text-sm">
               {pairs.map(pair => <Link key={pair.index} className="font-semibold text-bamboo underline underline-offset-4"
-                to={'/compare#pair-' + pair.index}>{pair.title}</Link>)}
+                to={'/compare/' + pair.slug}>{pair.title}</Link>)}
             </nav>}
             {onBuyerGuides.length > 0 && (
               <div className="rounded-xl border border-line bg-card/80 px-4 py-3">
@@ -360,7 +364,7 @@ export function ProductPage() {
               </div>
             )}
 
-            <div className="flex flex-col gap-3 pt-1">
+            {shopUrl && <div className="flex flex-col gap-3 pt-1">
               <a
                 href={shopUrl}
                 target="_blank"
@@ -371,28 +375,7 @@ export function ProductPage() {
                 Buy on Amazon <ExternalLink className="size-4" />
               </a>
               <AffiliateNote />
-            </div>
-
-            <div className="grid grid-cols-3 gap-3 pt-2">
-              {[
-                { icon: Truck, t: 'Amazon shipping' },
-                { icon: Package, t: 'Prime eligible*' },
-                { icon: Shield, t: 'Secure checkout' },
-              ].map((x) => (
-                <div
-                  key={x.t}
-                  className="rounded-xl border border-line bg-card p-3 text-center"
-                >
-                  <x.icon className="size-4 text-bamboo mx-auto mb-1.5" />
-                  <p className="text-[10px] font-semibold text-ink-soft leading-snug">
-                    {x.t}
-                  </p>
-                </div>
-              ))}
-            </div>
-            <p className="text-[10px] text-muted">
-              *Prime eligibility depends on the seller listing on Amazon.
-            </p>
+            </div>}
           </div>
         </div>
 
@@ -441,6 +424,7 @@ export function ProductPage() {
                   ? enrichment.reviewSnapshot.verdict
                   : 'Every Adazo product is selected for material quality, daily usability, and a finish that belongs in a considered home. We show you the details here—then you buy where fulfillment is fast and familiar: Amazon.'}
               </p>
+              {shopUrl && <>
               <a
                 href={shopUrl}
                 target="_blank"
@@ -451,6 +435,7 @@ export function ProductPage() {
                 Continue to Amazon <ExternalLink className="size-4" />
               </a>
               <AffiliateNote />
+              </>}
             </div>
           </div>
         </section>
@@ -459,7 +444,7 @@ export function ProductPage() {
           <ProductEnrichmentSections enrichment={enrichment} />
         ) : null}
 
-        {enrichment ? (
+        {enrichment && shopUrl ? (
           <div className="mt-12 rounded-2xl border border-bamboo/25 bg-bamboo/5 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
               <p className="font-display text-lg font-semibold text-ink">

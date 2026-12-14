@@ -91,7 +91,7 @@ function GuideShelf({
                   </Link>
                 </h3>
                 <p className="mt-1 text-sm text-muted">
-                  See Amazon for current price and availability
+                  {shopUrl ? 'See Amazon for current price and availability' : 'Purchase link paused while we verify this listing.'}
                 </p>
                 <p className="mt-4 text-sm text-ink-soft leading-relaxed flex-1">
                   {entry.pickWhy}
@@ -103,7 +103,7 @@ function GuideShelf({
                   >
                     Why we list it
                   </Link>
-                  <div className="flex flex-col items-start">
+                  {shopUrl && <div className="flex flex-col items-start">
                   <a
                     href={shopUrl}
                     target="_blank"
@@ -123,7 +123,7 @@ function GuideShelf({
                     Buy on Amazon <ExternalLink className="size-3.5" />
                   </a>
                   <AffiliateNote />
-                  </div>
+                  </div>}
                 </div>
               </div>
             </div>

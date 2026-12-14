@@ -324,7 +324,6 @@ export function youMayAlsoLike(product: Product, limit = 4): Product[] {
       if (p.priceHint >= lo && p.priceHint <= hi) score += 2
       if (p.limitedTime) score += 2
       if (p.badge) score += 1
-      if ((p.rating ?? 0) >= 4.3) score += 1
       if (p.category !== product.category) score += 1
       return { p, score }
     })

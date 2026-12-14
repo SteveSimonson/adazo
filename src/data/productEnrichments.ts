@@ -423,8 +423,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You wanted a few drops of leave-in oil",
         "You wanted No.7",
         "You will not read which name is on the bottle"
-      ],
-      "ratingNote": "~4.5 from a very large Amazon rating count (approx.)"
+      ]
     },
     "blog": {
       "title": "Rinse it. Read the name.",
@@ -498,8 +497,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You wanted Advanced Clean",
         "You wanted a non-aerosol mist",
         "You need a travel size and this title says 9.9 oz"
-      ],
-      "ratingNote": "~4.4 from about twenty-five thousand Amazon ratings (approx.)"
+      ]
     },
     "blog": {
       "title": "The original can",
@@ -572,8 +570,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You need waterproof for a pool day",
         "You wanted Very Black",
         "You wanted the tubing mascara"
-      ],
-      "ratingNote": "~4.5 from a very large Amazon rating count (approx.)"
+      ]
     },
     "blog": {
       "title": "Washable Cosmic Black",
@@ -646,8 +643,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You wanted Happy, Joy, or another shade",
         "You wanted the luminous powder",
         "You need zero color"
-      ],
-      "ratingNote": "~4.6 from about fifteen thousand Amazon ratings (approx.)"
+      ]
     },
     "blog": {
       "title": "Grace, and only Grace",
@@ -798,8 +794,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You wanted Bum Bum 62",
         "You wanted 71",
         "You need a quiet office scent"
-      ],
-      "ratingNote": "~4.6 from a large Amazon rating count (approx.)"
+      ]
     },
     "blog": {
       "title": "Cheirosa 59, by name",
@@ -871,8 +866,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You wanted the invisible gel primer",
         "You wanted Glow Screen, which is tinted",
         "You need the SPF number on a gel bottle"
-      ],
-      "ratingNote": "~4.6 from a large Amazon rating count (approx.)"
+      ]
     },
     "blog": {
       "title": "The stick, not the gel",
@@ -943,8 +937,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You need the Japanese Kao essence and the bottle in the photo is not that",
         "The brand field is not Bioré",
         "You wanted a US moisturizer with a fragrance you already know"
-      ],
-      "ratingNote": "Ratings on a mixed listing are a weak guide. Confirm the product in the photos."
+      ]
     },
     "blog": {
       "title": "Do not buy the legend. Buy the bottle.",
@@ -1017,8 +1010,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You want a ten-minute blowout and nothing else",
         "You already own original Airwrap barrels and expect them to click on",
         "You wanted the Curly+Coily kit"
-      ],
-      "ratingNote": "~4.5 from about ten thousand Amazon ratings (approx.)"
+      ]
     },
     "blog": {
       "title": "Which Airwrap this listing is",
@@ -1091,8 +1083,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You want the 2.4-inch Plus 2.0",
         "You need barrels for curls",
         "You are packing for a different voltage"
-      ],
-      "ratingNote": "~4.4 from a very large Amazon rating count (approx.)"
+      ]
     },
     "blog": {
       "title": "The wide brush, not the Plus 2.0",
@@ -1165,8 +1156,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You wanted Vanilla or Sweet Candy",
         "You wanted a sheer pink for the daytime",
         "You wanted one jar and the title says duo"
-      ],
-      "ratingNote": "~4.7 from a very large Amazon rating count (approx.)"
+      ]
     },
     "blog": {
       "title": "Berry, clear, and two jars",
@@ -1709,8 +1699,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You wanted the original nude-pink Pillow Talk",
         "You are guessing her lipstick",
         "You wanted a liner or a cheek wand with the same name"
-      ],
-      "ratingNote": "~4.6 from about twenty thousand Amazon ratings (approx.)"
+      ]
     },
     "blog": {
       "title": "Medium, not the original",
@@ -2099,8 +2088,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You wanted the original salty-vanilla Olympéa",
         "You wanted a body mist",
         "You are buying a scent you have never smelled"
-      ],
-      "ratingNote": "The original Olympéa has a huge rating history. This flanker is newer. Read recent reviews on the live listing."
+      ]
     },
     "blog": {
       "title": "Absolu Intense, not the first Olympéa",
@@ -5004,8 +4992,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You need a printed percent such as 0.2%",
         "You only wanted eye cream",
         "Your skin is already irritated"
-      ],
-      "ratingNote": "~4.6 from tens of thousands of Amazon ratings (approx.)"
+      ]
     },
     "blog": {
       "title": "Face retinol, not the eye cream",
@@ -5078,8 +5065,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You want the honey scent",
         "You wanted a rinse-out mask",
         "You plan to coat the roots"
-      ],
-      "ratingNote": "~4.7 from tens of thousands of Amazon ratings (approx.)"
+      ]
     },
     "blog": {
       "title": "No.7 or Gisou",
@@ -5151,8 +5137,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You need zero color",
         "You wanted an overnight jar with no tint",
         "Mint or tingle is what you are avoiding and this flavor is not that, but a heavy layer still will not help"
-      ],
-      "ratingNote": "~4.7 from thousands of Amazon ratings (approx.)"
+      ]
     },
     "blog": {
       "title": "Day balm versus the night jar",
@@ -5224,8 +5209,7 @@ export const productEnrichments: ProductEnrichment[] = [
         "You want a light shea scent",
         "You wanted a stocking-stuffer bottle",
         "You need a clinician for a rash"
-      ],
-      "ratingNote": "~4.7 from a very large Amazon rating count (approx.)"
+      ]
     },
     "blog": {
       "title": "The tub versus the scented lotion",

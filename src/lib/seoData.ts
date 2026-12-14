@@ -19,6 +19,7 @@ import { LOOKBOOK_SLIDES } from '../data/lookbook'
 import { VIBE_LIST } from '../data/vibes'
 import { getCategoryHero } from '../data/categoryHeroes'
 import { BRAND } from '../data/brand'
+import { comparisons } from '../data/comparisons'
 import { giftGuides, guidesForProduct } from '../data/giftGuides'
 import { buyerGuides, buyerGuidesForProduct } from '../data/buyerGuides'
 import type {
@@ -102,6 +103,7 @@ function shelfLinks(): CrawlerSection {
 }
 
 function productCrawler(p: Product, enrichment?: ProductEnrichment): CrawlerBody {
+ const related = comparisons.filter(c => c.slugs.includes(p.slug)).slice(0,3).map(c => ({ href: "/compare/" + c.slug, label: c.title }))
  const links = [
   ...buyerGuidesForProduct(p.slug).map(g => ({ href: '/guides/' + g.slug, label: g.title })),
   ...guidesForProduct(p.slug).map(g => ({ href: '/gifts/' + g.slug, label: g.title })),
@@ -109,7 +111,7 @@ function productCrawler(p: Product, enrichment?: ProductEnrichment): CrawlerBody
  if (enrichment) {
   return {
    h1: p.name,
-   sections: links.length ? [{ h2: 'Buying guides', links }] : [],
+   sections: [...(links.length ? [{ h2: 'Buying guides', links }] : []), ...(related.length ? [{ h2: 'Product comparisons', links: related }] : [])],
 
    paragraphs: takeCrawlerParagraphs([
     enrichment.reviewSnapshot.verdict,

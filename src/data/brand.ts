@@ -20,7 +20,7 @@ export const BRAND = {
   footerBlurb:
     'A founding legend, 1726. Beauty as inheritance. Discover the house here.',
   affiliateDisclosure:
-    'As an affiliate, Adazo may earn a referral commission on qualifying purchases.',
+    'As an Amazon Associate I earn from qualifying purchases.',
 } as const
 
 /** Elegant series names — never show technical “Edit / Campaign / Gen” labels. */

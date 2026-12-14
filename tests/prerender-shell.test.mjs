@@ -144,3 +144,33 @@ test('catalog search snippets are complete, distinct and consistent with product
   }
   assert.ok(titles.size > 0)
 })
+
+test('all comparison permalinks are reachable and link both products', () => {
+  const paths = locs.map(pathOf).filter(p => p.startsWith('/compare/'))
+  assert.equal(new Set(paths).size, 100)
+  const hubs = ['/answers', '/compare'].map(served)
+  for (const path of paths) {
+    const html = served(path)
+    assert.ok(hubs.every(h => h.includes('href="' + path + '"')), path)
+    assert.ok(html.includes('href="https://adazo.com' + path + '"'), path)
+    const products = routeMeta.routes[path].crawler.sections.slice(0,2).map(s => s.links[0].href)
+    assert.equal(new Set(products).size, 2)
+    assert.ok(products.every(p => p.startsWith('/product/') && routeMeta.routes[p] && html.includes('href="' + p + '"')))
+  }
+})
+
+test('catalog omits unsupported ratings and holds the mismatched listing', async () => {
+  const {affiliateUrl} = await import('../src/lib/amazon.ts')
+  assert.equal(affiliateUrl({asin:'B0H6G7LZ15',name:'Bioré'}), '')
+  let held = 0
+  for (const path of Object.keys(routeMeta.routes).filter(p => p.startsWith('/product/'))) {
+    const html = served(path)
+    assert.doesNotMatch(html, /aggregateRating|amazon\.com\/dp\/B0H6G7LZ15/)
+    assert.match(html, /As an Amazon Associate I earn from qualifying purchases/)
+    if (!html.includes('id="aeo-buy"')) {
+      assert.match(html, /B0H6G7LZ15/)
+      held++
+    }
+  }
+  assert.equal(held, 1)
+})
