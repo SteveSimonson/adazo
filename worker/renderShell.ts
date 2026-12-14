@@ -1,3 +1,4 @@
+import { ASSOCIATE_TAG } from '../src/lib/associateTag.ts'
 /**
  * SPA shell transforms: per-route head + crawler-visible body.
  * Kept separate from the Worker fetch handler so unit tests can import it.
@@ -75,9 +76,6 @@ function jsonLdScript(data: unknown): string {
   const json = JSON.stringify(data).replace(/</g, '\\u003c')
   return `<script type="application/ld+json">${json}</script>`
 }
-
-/** Associates tag baked into the first HTML. Matches the Offer URL in seo.ts. */
-const ASSOCIATE_TAG = 'iu0e3-20'
 
 /** DESIGN.md Riviera tokens for no-JS readers; the article is clipped when html.js. */
 const CRAWLER_HEAD = `<style>#aeo-main{font-family:"DM Sans",ui-sans-serif,system-ui,sans-serif;color:#1a1418;background:#faf7f8;max-width:42rem;margin:0 auto;padding:24px 16px 40px;line-height:1.6}#aeo-main h1,#aeo-main h2,#aeo-main h3{font-family:"Cormorant Garamond",ui-serif,Georgia,serif;font-weight:600;color:#1a1418}#aeo-main p,#aeo-main dd{color:#4a3f45}#aeo-buy{max-width:42rem;margin:0 auto;padding:8px 16px 28px;font-family:"DM Sans",ui-sans-serif,system-ui,sans-serif}#aeo-buy a{display:inline-block;background:#1a1418;color:#faf7f8;text-decoration:none;padding:12px 18px;border-radius:999px}html.js #aeo-main{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style><script>document.documentElement.classList.add('js')</script>`

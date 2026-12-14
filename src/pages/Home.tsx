@@ -92,6 +92,7 @@ export function Home() {
         <Link to="/answers">Beauty questions</Link>
         <Link to="/gifts#finders">Gift &amp; fragrance finders</Link>
         <Link to="/gifts/gifts-under-50">Gifts under $50</Link>
+        <Link to="/guides/maybelline-sky-high-mascara">Sky High mascara guide</Link>
         <Link to="/guides/lip-treatment-not-sticky">Lip balm guide</Link>
         <Link to="/guides/travel-skincare-311">Travel checklist</Link>
       </nav>

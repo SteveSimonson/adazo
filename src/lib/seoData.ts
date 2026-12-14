@@ -189,15 +189,15 @@ function guideCrawler(g: BuyerGuide): CrawlerBody {
 }
 
 function guidesHubCrawler(): CrawlerBody {
- const title = 'Buyer guides — skin, SPF, hair, tools'
+ const title = 'Beauty and style buying guides'
  const description = clipMeta(
-  `${buyerGuides.length} high-intent Adazo guides: retinol starts, SPF under makeup, sensitive cleansers, travel stacks, hair oil, winter body, lips, prestige creams, heat tools. Catalog-backed.`,
+  `Browse ${buyerGuides.length} buying guides for skin care, makeup, hair tools, fragrance, handbags and jewelry. Compare sizes, finishes and everyday fit.`,
  )
  const intro =
-  'High-intent beauty guides — retinol starts, SPF under makeup, sensitive cleansers, travel stacks, hair oil, winter body, lips, scalp habits, prestige creams, heat tools. Catalog-backed. Bought on Amazon.'
+  'Search for a product or select a category to narrow the guide list.'
  const roster = buyerGuides.map((g) => `${g.title}. ${g.dek}`).join(' ')
  const footnote =
-  'Gift listicles live under /gifts. These pages are job searches — not avatars. Editorial only; not medical advice.'
+  'For presents by occasion or recipient, browse our gift guides.'
  const faq = buyerGuides[0]
   ? buyerGuides[0].faq.filter(
     (f) =>
@@ -325,6 +325,7 @@ function homeCrawler(): CrawlerBody {
     links: [
      { href: '/compare', label: 'Compare products' },
      { href: '/answers', label: 'Beauty questions' },
+     { href: '/guides/maybelline-sky-high-mascara', label: 'Sky High mascara guide' },
      { href: '/gifts#finders', label: 'Gift and fragrance finders' },
     ],
    },
@@ -577,9 +578,9 @@ export function whySeo(): PageSeo {
 
 
 export function buyerGuidesHubSeo(): PageSeo {
- const title = 'Buyer guides — skin, SPF, hair, tools'
+ const title = 'Beauty and style buying guides'
  const description = clipMeta(
-  `${buyerGuides.length} high-intent Adazo guides: retinol starts, SPF under makeup, sensitive cleansers, travel stacks, hair oil, winter body, lips, prestige creams, heat tools. Catalog-backed.`,
+  `Browse ${buyerGuides.length} buying guides for skin care, makeup, hair tools, fragrance, handbags and jewelry. Compare sizes, finishes and everyday fit.`,
  )
  return {
   title,
@@ -635,8 +636,8 @@ export function buyerGuideSeo(g: BuyerGuide): PageSeo {
 
  return {
   title: g.title.length < 30 ? `${g.title} — Guide` : g.title,
-  description: clipMeta(
-   `${g.dek} ${g.productEntries.length} curated picks compared on Adazo with verified textures, routines, and direct links. Updated ${g.updatedAt.slice(0, 4)}.`,
+  description: g.dek.length >= 110 ? clipMeta(g.dek) : clipMeta(
+   `${g.dek} Compare ${g.productEntries.length} picks, see who each suits and check practical differences before ordering on Amazon.`,
   ),
   path,
   type: 'article',

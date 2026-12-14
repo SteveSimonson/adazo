@@ -1,3 +1,4 @@
+import { ASSOCIATE_TAG } from '../src/lib/associateTag.ts'
 import { fresh, OFFER_LIFETIME, type Offer } from '../src/lib/liveOffer.ts'
 
 type Store = {
@@ -73,7 +74,7 @@ export async function refresh(env: OfferEnv, catalog: string[], send = fetch,
         method:'POST', redirect:'error', signal:AbortSignal.timeout(15000),
         headers:{Authorization:'Bearer ' + access_token,'Content-Type':'application/json','x-marketplace':marketplace},
         body: JSON.stringify({itemIds,itemIdType:'ASIN',marketplace,
-          partnerTag:env.AMAZON_CREATORS_PARTNER_TAG || 'iu0e3-20',
+          partnerTag:env.AMAZON_CREATORS_PARTNER_TAG || ASSOCIATE_TAG,
           resources:['offersV2.listings.availability','offersV2.listings.isBuyBoxWinner','offersV2.listings.price','offersV2.listings.type']}),
       })
       if (!response.ok) {

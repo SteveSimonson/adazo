@@ -2,6 +2,9 @@
  * Buyer-intent job guides — money keywords, catalog-backed.
  * Warm Riviera editorial. Concern-first. Not clinical. Not gift listicles (/gifts).
  */
+import { beautyGuides } from './beautyGuides'
+import { hairGuides } from './hairGuides'
+import { styleGuides } from './styleGuides'
 import type { BuyerGuide } from './types'
 
 const U = '2026-09-22'
@@ -760,6 +763,7 @@ export const buyerGuides: BuyerGuide[] = [
       },
     ],
   },
+  ...beautyGuides, ...hairGuides, ...styleGuides,
 ]
 
 export function getBuyerGuide(slug: string): BuyerGuide | undefined {

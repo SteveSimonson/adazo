@@ -132,7 +132,7 @@ test('renderShell injects crawler article before #root for a product', () => {
 
   const article = html.slice(articleAt, rootAt)
   assert.equal(
-    article.includes('iu0e3-20'),
+    article.includes('adazoweb-20'),
     false,
     'Associate tag must not appear in visible crawler HTML',
   )
@@ -142,14 +142,14 @@ test('renderShell injects crawler article before #root for a product', () => {
     .find((data) => data['@type'] === 'Product')
   assert.ok(productLd)
   assert.equal(productLd.offers, undefined)
-  const buyHref = `https://www.amazon.com/dp/${p.asin}?tag=iu0e3-20`
+  const buyHref = `https://www.amazon.com/dp/${p.asin}?tag=adazoweb-20`
   assert.ok(
     html.includes(
       `<div id="root"><p id="aeo-buy"><a href="${buyHref}" rel="noopener noreferrer nofollow sponsored">See it on Amazon</a></p>`,
     ),
   )
   assert.equal(
-    outside.split('iu0e3-20').length - 1,
+    outside.split('adazoweb-20').length - 1,
     1,
     'Stale offers keep a single tagged buy link in the first HTML',
   )
@@ -158,7 +158,7 @@ test('renderShell injects crawler article before #root for a product', () => {
   const offeredProduct = offered.jsonLd.find((data) => data['@type'] === 'Product')
   offeredProduct.offers = {
     '@type': 'Offer',
-    url: `https://www.amazon.com/dp/${p.asin}?tag=iu0e3-20`,
+    url: `https://www.amazon.com/dp/${p.asin}?tag=adazoweb-20`,
     priceCurrency: 'USD',
     price: '16.99',
     availability: 'https://schema.org/InStock',
@@ -168,18 +168,18 @@ test('renderShell injects crawler article before #root for a product', () => {
   const offeredArticleAt = offeredHtml.indexOf('<article id="aeo-main">')
   const offeredRootAt = offeredHtml.indexOf('<div id="root"')
   assert.equal(
-    offeredHtml.slice(offeredArticleAt, offeredRootAt).includes('iu0e3-20'),
+    offeredHtml.slice(offeredArticleAt, offeredRootAt).includes('adazoweb-20'),
     false,
     'Associate tag must not appear in visible crawler HTML',
   )
   const offeredOutside = `${offeredHtml.slice(0, offeredArticleAt)}${offeredHtml.slice(offeredRootAt)}`
   assert.match(
     offeredOutside,
-    new RegExp(`https://www\\.amazon\\.com/dp/${p.asin}\\?tag=iu0e3-20`),
+    new RegExp(`https://www\\.amazon\\.com/dp/${p.asin}\\?tag=adazoweb-20`),
   )
   assert.match(offeredOutside, /id="aeo-buy"/)
   assert.equal(
-    offeredOutside.split('iu0e3-20').length - 1,
+    offeredOutside.split('adazoweb-20').length - 1,
     2,
     'Associate tag belongs on the schema.org Offer URL and the static buy link',
   )
@@ -207,7 +207,7 @@ test('buyer guide and hub populate crawler from existing copy', () => {
   assert.ok(guideMeta.crawler?.faq.some((item) => item.q === g.faq[0].q))
 
   const hub = finalizeRouteMeta(buyerGuidesHubSeo())
-  assert.equal(hub.crawler?.h1, 'Buyer guides — skin, SPF, hair, tools')
+  assert.equal(hub.crawler?.h1, 'Beauty and style buying guides')
   assert.ok(hub.crawler?.faq.length >= 1)
   assert.ok(
     hub.crawler?.faq.some((item) => item.q === 'Why does checkout go to Amazon?'),

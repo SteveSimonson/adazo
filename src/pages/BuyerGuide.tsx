@@ -167,7 +167,9 @@ export function BuyerGuidePage() {
   const entries = resolveGuideEntries(guide.productEntries)
   const pairs = resolveGuideEntries(guide.pairWith)
 
-  const related = buyerGuides.filter((g) => g.slug !== guide.slug).slice(0, 3)
+  const related = buyerGuides.filter((g) => g.slug !== guide.slug)
+    .sort((a, b) => Number(b.category === guide.category) - Number(a.category === guide.category))
+    .slice(0, 3)
   const catLabel = CATEGORY_LABELS[guide.category] || guide.category
   const updated = new Date(guide.updatedAt + 'T12:00:00').toLocaleDateString(
     'en-US',

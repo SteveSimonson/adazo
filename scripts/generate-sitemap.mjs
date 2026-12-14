@@ -74,9 +74,10 @@ function extractGiftGuideSlugs(filePath) {
   }
 }
 const giftSlugs = extractGiftGuideSlugs(join(ROOT, 'src/data/giftGuides.ts'))
-const buyerGuideSlugs = extractGiftGuideSlugs(
-  join(ROOT, 'src/data/buyerGuides.ts'),
-)
+const routeMeta = await buildRouteMetaJson()
+const buyerGuideSlugs = Object.keys(routeMeta.routes)
+  .filter(path => path.startsWith('/guides/'))
+  .map(path => path.slice('/guides/'.length))
 
 /** @type {{ loc: string, changefreq: string, priority: string }[]} */
 const urls = [
@@ -193,7 +194,6 @@ async function buildRouteMetaJson() {
   return mod.buildRouteMeta()
 }
 
-const routeMeta = await buildRouteMetaJson()
 const metaOut = join(ROOT, 'worker/generated/routeMeta.json')
 mkdirSync(dirname(metaOut), { recursive: true })
 writeFileSync(metaOut, JSON.stringify(routeMeta))

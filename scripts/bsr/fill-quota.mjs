@@ -303,7 +303,7 @@ writeFileSync(
       weekOf,
       fetchedAt,
       expiresAt,
-      associateTag: 'iu0e3-20',
+      associateTag: 'adazoweb-20',
       productCount: products.length,
       products,
       marketing,

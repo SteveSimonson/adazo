@@ -1,10 +1,11 @@
+import { ASSOCIATE_TAG } from './associateTag.ts'
 /** Site-wide SEO constants and helpers (canonical host: apex). */
 
 export const SITE_URL = 'https://adazo.com'
 export const SITE_NAME = 'Adazo'
-export const DEFAULT_TITLE = 'Adazo — Luxury Beauty, Fragrance & Fashion Finish'
+export const DEFAULT_TITLE = 'Adazo | Beauty Reviews, Product Comparisons & Gift Guides'
 export const DEFAULT_DESCRIPTION =
-  'A founding legend, 1726. Luxury beauty, fragrance, and fashion finish for treating yourself — or the woman you love. Discover Adazo.'
+  'Compare makeup, skincare, perfume and hair tools with Adazo. Explore buying guides, see product tradeoffs and pick gifts by routine or occasion.'
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/brand/social.png`
 export const TWITTER_HANDLE = '' // set if brand X account exists
 
@@ -224,7 +225,7 @@ export function productJsonLd(opts: {
     data.offers = {
       '@type': 'Offer',
       url: asin
-        ? `https://www.amazon.com/dp/${asin}?tag=iu0e3-20`
+        ? `https://www.amazon.com/dp/${asin}?tag=${ASSOCIATE_TAG}`
         : absoluteUrl(opts.path),
       priceCurrency: 'USD',
       price: opts.price.toFixed(2),

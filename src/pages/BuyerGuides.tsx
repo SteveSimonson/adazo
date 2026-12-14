@@ -1,11 +1,18 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Compass } from 'lucide-react'
-import { CATEGORY_LABELS } from '../data/catalog'
+import { CATEGORY_LABELS, getProduct } from '../data/catalog'
 import { buyerGuides } from '../data/buyerGuides'
 import { Seo } from '../components/Seo'
 import { buyerGuidesHubSeo } from '../lib/seoData'
 
 export function BuyerGuidesHubPage() {
+  const [query, setQuery] = useState('')
+  const [category, setCategory] = useState('')
+  const categories = [...new Set(buyerGuides.map(g => g.category))]
+  const matches = buyerGuides.filter(g => (!category || g.category === category) &&
+    [g.title, g.dek, g.primaryQuery, ...g.productEntries.map(p => getProduct(p.productSlug)?.name)]
+      .join(' ').toLowerCase().includes(query.trim().toLowerCase()))
   return (
     <div className="pb-24">
       <Seo {...buyerGuidesHubSeo()} />
@@ -24,24 +31,20 @@ export function BuyerGuidesHubPage() {
             <Compass className="size-3.5" /> Buyer guides
           </p>
           <h1 className="font-display text-4xl sm:text-6xl font-semibold max-w-2xl text-balance leading-[1.05]">
-            Concerns first, then the shelf
+            Beauty and style buying guides
           </h1>
-          <p className="mt-4 text-lg text-ink-soft max-w-xl font-light leading-relaxed">
-            Beauty guides — retinol starts, SPF under makeup,
-            sensitive cleansers, travel stacks, hair oil, winter body, lips,
-            scalp habits, prestige creams, heat tools. Check the latest price on
-            Amazon.
+          <p className="mt-4 text-lg text-ink-soft max-w-xl">
+            Compare mascara finishes, hair tools, fragrance and accessories. Start with a product you know or a question you want answered.
           </p>
-          <div className="mt-8 flex flex-wrap gap-2">
-            {buyerGuides.map((g) => (
-              <Link
-                key={g.slug}
-                to={`/guides/${g.slug}`}
-                className="rounded-full border border-line bg-card/80 backdrop-blur px-3.5 py-1.5 text-xs font-semibold text-ink-soft hover:border-bamboo/40 hover:text-bamboo transition"
-              >
-                {g.primaryQuery}
-              </Link>
-            ))}
+          <div className="mt-7 flex flex-wrap gap-3">
+            <input type="search" value={query} onChange={e => setQuery(e.target.value)}
+              aria-label="Search buying guides" placeholder="Try Sky High, Luco or fine hair"
+              className="min-w-0 flex-1 bg-card border border-line rounded-xl px-4 py-3" />
+            <select aria-label="Filter guides by category" value={category} onChange={e => setCategory(e.target.value)}
+              className="bg-card border border-line rounded-xl px-4 py-3">
+              <option value="">All categories</option>
+              {categories.map(c => <option value={c} key={c}>{CATEGORY_LABELS[c]}</option>)}
+            </select>
           </div>
         </div>
       </section>
@@ -50,11 +53,12 @@ export function BuyerGuidesHubPage() {
         <div className="mb-8">
           <p className="label-micro mb-1">Browse by routine</p>
           <h2 className="font-display text-2xl sm:text-3xl font-semibold">
-            {buyerGuides.length} field guides
+            {matches.length} {matches.length === 1 ? 'guide' : 'guides'}
           </h2>
         </div>
+        {!matches.length && <button className="font-semibold underline" onClick={() => { setCategory(''); setQuery('') }}>Clear filters and see all guides</button>}
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {buyerGuides.map((g, i) => (
+          {matches.map((g, i) => (
             <Link
               key={g.slug}
               to={`/guides/${g.slug}`}
@@ -68,7 +72,15 @@ export function BuyerGuidesHubPage() {
                     className="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-105"
                     loading="lazy"
                   />
-                ) : null}
+                ) : (
+                  <div className="flex h-full gap-2 p-4 bg-white justify-center">
+                    {g.productEntries.slice(0, 2).map(entry => {
+                      const image = getProduct(entry.productSlug)?.images?.[0]
+                      return image ? <img key={entry.productSlug} src={image} alt="" loading="lazy"
+                        className="w-2/5 h-full object-contain" /> : null
+                    })}
+                  </div>
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-paper/80 via-transparent to-transparent" />
                 <span className="absolute top-3 left-3 text-[10px] font-bold uppercase tracking-[0.16em] text-bamboo bg-paper/80 px-2 py-1 rounded">
                   {String(i + 1).padStart(2, '0')}
@@ -96,12 +108,11 @@ export function BuyerGuidesHubPage() {
           ))}
         </div>
         <p className="mt-12 text-sm text-muted max-w-2xl">
-          Gift listicles live under{' '}
+          Looking for a present? Browse our{' '}
           <Link to="/gifts" className="text-bamboo font-semibold hover:underline">
-            /gifts
+            gift guides
           </Link>
-          . These pages are job searches — not avatars. Editorial only; not
-          medical advice.
+          .
         </p>
       </div>
     </div>

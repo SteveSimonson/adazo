@@ -6,8 +6,8 @@ import type { PageSeo } from './seo'
 export function shoppingSeo(answers: boolean): PageSeo {
   const title = answers ? 'Beauty questions answered' : 'Compare beauty products'
   const description = answers
-    ? 'Search practical answers about lip finishes, hair tools, makeup and fragrance. Follow each answer to compare the two products.'
-    : 'Compare two products from the same shelf. See where each fits, what to skip and which details to check before ordering.'
+    ? 'Search 200 answers about makeup, perfume, hair tools and accessories. Compare shades, sizes and finishes before choosing a product.'
+    : 'Explore 100 comparisons of makeup, fragrance, hair tools, watches and bags. See which details matter before you choose between two products.'
   return {
     title, description, path: answers ? '/answers' : '/compare',
     crawler: {
