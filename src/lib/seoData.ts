@@ -394,7 +394,7 @@ export function shopSeo(opts: {
   ? `${CATEGORY_LABELS[cat]} Collection — Luxury Edit`
   : limited
    ? 'Weekly Limited Edit — Luxury Beauty & Style'
-   : 'The Collection — Luxury Beauty, Fragrance & Fashion'
+   : 'Shop Luxury Beauty, Skincare & Fragrance Gifts'
 
  const description =
   cat && categoryHero
