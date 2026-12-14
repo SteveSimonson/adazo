@@ -819,7 +819,6 @@ export function buildQuizPicks(
       s += 2
     const catCount = usedCats.get(p.category) || 0
     s -= catCount * 6
-    if (p.rating) s += Math.min(p.rating, 5) * 0.3
     return s
   }
 

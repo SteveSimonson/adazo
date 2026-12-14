@@ -1,4 +1,4 @@
-import { ASSOCIATE_TAG } from './associateTag.ts'
+import { ASSOCIATE_TAG, listingOnHold } from './associateTag.ts'
 /** Site-wide SEO constants and helpers (canonical host: apex). */
 
 export const SITE_URL = 'https://adazo.com'
@@ -219,7 +219,7 @@ export function productJsonLd(opts: {
   const availabilityUrl = schemaOfferAvailability(opts.availability)
   const fresh = isFreshOfferCheck(opts.checkedAt, opts.now)
   // Unknown, unmapped, or stale checks omit offers entirely. Never guess InStock.
-  if (opts.price != null && opts.price > 0 && availabilityUrl && fresh) {
+  if (!listingOnHold(opts.asin) && opts.price != null && opts.price > 0 && availabilityUrl && fresh) {
     const asin =
       opts.asin && /^[A-Z0-9]{10}$/i.test(opts.asin) ? opts.asin : ''
     data.offers = {
@@ -230,21 +230,6 @@ export function productJsonLd(opts: {
       priceCurrency: 'USD',
       price: opts.price.toFixed(2),
       availability: availabilityUrl,
-    }
-  }
-
-  if (
-    opts.rating != null &&
-    opts.reviewCount != null &&
-    opts.reviewCount > 0 &&
-    opts.reviewCount % 1000 !== 0
-  ) {
-    data.aggregateRating = {
-      '@type': 'AggregateRating',
-      ratingValue: opts.rating,
-      reviewCount: opts.reviewCount,
-      bestRating: 5,
-      worstRating: 1,
     }
   }
 

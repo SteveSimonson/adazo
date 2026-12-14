@@ -85,6 +85,7 @@ const urls = [
   { loc: '/shop', changefreq: 'daily', priority: '0.95' },
   { loc: '/gifts', changefreq: 'weekly', priority: '0.9' },
   { loc: '/guides', changefreq: 'weekly', priority: '0.9' },
+  ...Object.keys(routeMeta.routes).filter(path => path.startsWith('/compare/')).map(loc => ({ loc, changefreq: 'monthly', priority: '0.8' })),
   { loc: '/compare', changefreq: 'weekly', priority: '0.9' },
   { loc: '/answers', changefreq: 'weekly', priority: '0.9' },
   { loc: '/quiz', changefreq: 'weekly', priority: '0.85' },

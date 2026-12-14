@@ -187,7 +187,7 @@ export function Layout() {
         <Outlet />
       </main>
 
-      <footer className="border-t border-line bg-cream mt-auto">
+      <footer className="border-t border-line bg-cream mt-auto pb-24 md:pb-0">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
             <p className="font-display text-2xl font-semibold text-moss">Adazo</p>

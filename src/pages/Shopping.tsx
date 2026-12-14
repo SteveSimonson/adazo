@@ -73,10 +73,10 @@ export function ShoppingPage({ answers = false }: { answers?: boolean }) {
     <p className="mt-3 text-sm text-muted" aria-live="polite">{matches.length} of {comparisons.length} comparisons</p>
     {!matches.length && <p role="status">No match. Try a shorter name or clear your search.</p>}
     <div className="grid gap-4 mt-6 sm:grid-cols-2">
-      {matches.map(({title,slugs,faq,i}) => <article className={card + ' scroll-mt-32'} id={'choice-' + i} key={title}>
+      {matches.map(({title,slugs,faq,i,slug}) => <article className={card + ' scroll-mt-32'} id={'choice-' + i} key={title}>
         <h2 className="font-display text-2xl">{title}</h2>
         {(answers ? faq : faq.slice(0,1)).map(({q,a}) => <div key={q} className="my-4"><h3 className="font-semibold">{q}</h3><p>{a}</p></div>)}
-        <Link className={link + ' block my-3'} to={'/compare#pair-' + i}>Compare this pair</Link>
+        <Link className={link + ' block my-3'} to={'/compare/' + slug}>Compare this pair</Link>
         {!answers &&
           slugs.map(slug => <Link className={link + ' block mt-2'} key={slug} to={'/product/' + slug}>{getProduct(slug)!.name}</Link>)}
       </article>)}

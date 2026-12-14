@@ -39,8 +39,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/813wb7pa79L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71kRZaBDv-L._AC_SL1000_.jpg',
     ],
-    rating: 4.7,
-    reviewCount: 90000,
+
+
     hue: 200,
     materialFamily: 'skincare',
     source: 'curated',
@@ -82,8 +82,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/91kSK0n-FnL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/716zIMHh+hL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 50000,
+
+
     hue: 210,
     materialFamily: 'skincare',
     source: 'curated',
@@ -122,8 +122,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/81-Y9hO-fiL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71v+phL5DoL._AC_SL1000_.jpg',
     ],
-    rating: 4.5,
-    reviewCount: 80000,
+
+
     hue: 195,
     materialFamily: 'skincare',
     source: 'curated',
@@ -165,8 +165,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71Q0SoLNrzL._SL1500_.jpg',
       'https://m.media-amazon.com/images/I/71GGYOOrm1L._SL1500_.jpg',
     ],
-    rating: 4.5,
-    reviewCount: 100000,
+
+
     hue: 45,
     materialFamily: 'skincare',
     source: 'curated',
@@ -205,8 +205,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71RBLun-lOL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71i1o-pO2VL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 20000,
+
+
     hue: 320,
     materialFamily: 'skincare',
     source: 'curated',
@@ -246,8 +246,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71csjsqSm0L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71Xh2y7NuaL._AC_SL1000_.jpg',
     ],
-    rating: 4.5,
-    reviewCount: 70000,
+
+
     hue: 280,
     materialFamily: 'haircare',
     source: 'curated',
@@ -286,8 +286,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71smaRkb4TL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81KitQoUtGL._AC_SL1000_.jpg',
     ],
-    rating: 4.4,
-    reviewCount: 25000,
+
+
     hue: 0,
     materialFamily: 'haircare',
     source: 'curated',
@@ -327,8 +327,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/91cij58+yJL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81wrB2+4QlL._AC_SL1000_.jpg',
     ],
-    rating: 4.5,
-    reviewCount: 90000,
+
+
     hue: 350,
     materialFamily: 'makeup',
     source: 'curated',
@@ -367,8 +367,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61VGfshzZ1L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/41ESlTfvJvL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 15000,
+
+
     hue: 340,
     materialFamily: 'makeup',
     source: 'curated',
@@ -407,8 +407,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71ktIwsTU1L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/611NkDRs-PL._AC_SL1000_.jpg',
     ],
-    rating: 4.7,
-    reviewCount: 60000,
+
+
     hue: 30,
     materialFamily: 'skincare',
     source: 'curated',
@@ -448,8 +448,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/813LhgNORZL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81-0+D65OzL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 40000,
+
+
     hue: 15,
     materialFamily: 'other',
     source: 'curated',
@@ -484,8 +484,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71yFb5IdAvL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81isMDTEV0L._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 30000,
+
+
     hue: 50,
     materialFamily: 'skincare',
     source: 'curated',
@@ -496,7 +496,7 @@ export const products: Product[] = [
     name: "Bioré UV Aqua Rich SPF 50",
     tagline: 'Read the brand on the bottle before you buy the legend.',
     description:
-      "Check the brand and bottle before ordering Aqua Rich. The linked listing has also shown an SPF 50 moisturizer under a different name.",
+      "Check the brand and bottle before ordering Aqua Rich. We paused this purchase link because the listing showed a different brand.",
     category: 'sun-spf',
     collection: 'SPF',
     brand: 'Biore',
@@ -518,8 +518,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/51yssoA1NEL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61OcTtDZyiL._AC_SL1000_.jpg',
     ],
-    rating: 4.5,
-    reviewCount: 20000,
+
+
     hue: 190,
     materialFamily: 'skincare',
     source: 'curated',
@@ -554,8 +554,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61Sba9b+I7L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/612kzX-CJ7L._AC_SL1000_.jpg',
     ],
-    rating: 4.5,
-    reviewCount: 10000,
+
+
     hue: 220,
     materialFamily: 'device',
     source: 'curated',
@@ -590,8 +590,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/81tpvVqQ4UL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/713w3-vBTgL._AC_SL1000_.jpg',
     ],
-    rating: 4.4,
-    reviewCount: 100000,
+
+
     hue: 10,
     materialFamily: 'device',
     source: 'curated',
@@ -626,8 +626,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/51UvAtF10pL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/517CInowiyL._AC_SL1000_.jpg',
     ],
-    rating: 4.7,
-    reviewCount: 80000,
+
+
     hue: 330,
     materialFamily: 'skincare',
     source: 'curated',
@@ -663,8 +663,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/711lJus8l-L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/616plnvWMvL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 90000,
+
+
     hue: 40,
     materialFamily: 'supplement',
     source: 'curated',
@@ -700,8 +700,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71BxbIlp6TL._SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71gU0X36xqL._SL1000_.jpg',
     ],
-    rating: 4.3,
-    reviewCount: 15000,
+
+
     hue: 260,
     materialFamily: 'skincare',
     source: 'curated',
@@ -735,8 +735,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61qYG3s+1kL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71JeYsrrzKL._AC_SL1000_.jpg',
     ],
-    rating: 4.5,
-    reviewCount: 10000,
+
+
     hue: 45,
     materialFamily: 'haircare',
     source: 'curated',
@@ -772,8 +772,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71Z+pUE2l2L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71ZtJ+-YMgL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 12000,
+
+
     hue: 160,
     materialFamily: 'luxury',
     source: 'curated',
@@ -808,8 +808,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71w7rf6GHOL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71w6UYir6mL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 8000,
+
+
     hue: 50,
     materialFamily: 'luxury',
     source: 'curated',
@@ -844,8 +844,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/819qaN1COTL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61zl1Q2yk6L._AC_SL1000_.jpg',
     ],
-    rating: 4.5,
-    reviewCount: 15000,
+
+
     hue: 320,
     materialFamily: 'luxury',
     source: 'curated',
@@ -880,8 +880,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/712y7Dtu9XL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81hzmMCFBkL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 20000,
+
+
     hue: 340,
     materialFamily: 'luxury',
     source: 'curated',
@@ -916,8 +916,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61OPY-ycB1L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61QJRXq29GL._AC_SL1000_.jpg',
     ],
-    rating: 4.5,
-    reviewCount: 5000,
+
+
     hue: 200,
     materialFamily: 'luxury',
     source: 'curated',
@@ -952,8 +952,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61DXbJw27rL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61ikQK0DdIL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 10000,
+
+
     hue: 280,
     materialFamily: 'fragrance',
     source: 'curated',
@@ -988,8 +988,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/81yowewHG6L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81RmHu8-TWL._AC_SL1000_.jpg',
     ],
-    rating: 4.7,
-    reviewCount: 15000,
+
+
     hue: 320,
     materialFamily: 'fragrance',
     source: 'curated',
@@ -1023,8 +1023,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71vwTu8tFeL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/51qGlYvQqqL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 8000,
+
+
     hue: 300,
     materialFamily: 'fragrance',
     source: 'curated',
@@ -1057,8 +1057,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61-BR01BolL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61wPGXJ+7CL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 12000,
+
+
     hue: 45,
     materialFamily: 'fragrance',
     source: 'curated',
@@ -1095,8 +1095,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/710Bu5Yik-L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71riAk3JuaL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
-    reviewCount: 54000,
+
+
     hue: 200,
     materialFamily: 'skincare',
     source: 'curated',
@@ -1133,8 +1133,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71sh7YOocwL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81CJi8zGdpL._AC_SL1000_.jpg',
     ],
-    rating: 4.7,
-    reviewCount: 57000,
+
+
     hue: 30,
     materialFamily: 'haircare',
     source: 'curated',
@@ -1170,8 +1170,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/715KBzNyUFL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61a9vm0uy8L._AC_SL1000_.jpg',
     ],
-    rating: 4.7,
-    reviewCount: 6700,
+
+
     hue: 340,
     materialFamily: 'makeup',
     source: 'curated',
@@ -1208,8 +1208,8 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/91cwHnwUVEL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71-J8bHp1nL._AC_SL1000_.jpg',
     ],
-    rating: 4.7,
-    reviewCount: 148000,
+
+
     hue: 210,
     materialFamily: 'skincare',
     source: 'curated',
@@ -1246,7 +1246,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/81P4P5-L6WL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81pzRDEDQxL._AC_SL1000_.jpg',
     ],
-    rating: 4,
+
     hue: 45,
     materialFamily: 'jewelry',
     source: 'curated',
@@ -1283,7 +1283,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61+R7pcpYmL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/41nwzQXSrbL._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 47,
     materialFamily: 'jewelry',
     source: 'curated',
@@ -1320,7 +1320,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61bOhFjJ5WL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61oHDLh2DXL._AC_SL1000_.jpg',
     ],
-    rating: 1,
+
     hue: 49,
     materialFamily: 'jewelry',
     source: 'curated',
@@ -1357,7 +1357,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61OhGLa4dXL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61fcP9xZxzL._AC_SL1000_.jpg',
     ],
-    rating: 4.1,
+
     hue: 51,
     materialFamily: 'jewelry',
     source: 'curated',
@@ -1394,7 +1394,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/911FRmuUblL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/711Ta4tYddL._AC_SL1000_.jpg',
     ],
-    rating: 4.6,
+
     hue: 53,
     materialFamily: 'jewelry',
     source: 'curated',
@@ -1431,7 +1431,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/513Q16A7qML._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61x+okSocpL._AC_SL1000_.jpg',
     ],
-    rating: 4.9,
+
     hue: 55,
     materialFamily: 'jewelry',
     source: 'curated',
@@ -1468,7 +1468,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/81hB5sVaTvL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71eRDwUwVRL._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 57,
     materialFamily: 'jewelry',
     source: 'curated',
@@ -1503,7 +1503,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61fQqTmNS4L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61LmG7U7e7L._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 59,
     materialFamily: 'jewelry',
     source: 'curated',
@@ -1540,7 +1540,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71gfZaDBApL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71MQ2DtO3zL._AC_SL1000_.jpg',
     ],
-    rating: 3.2,
+
     hue: 25,
     materialFamily: 'handbag',
     source: 'curated',
@@ -1577,7 +1577,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/715TqhOzmSL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81PuNs-YALL._AC_SL1000_.jpg',
     ],
-    rating: 3,
+
     hue: 28,
     materialFamily: 'handbag',
     source: 'curated',
@@ -1614,7 +1614,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71oVdNxJvPL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71jCip0+WcL._AC_SL1000_.jpg',
     ],
-    rating: 3.4,
+
     hue: 31,
     materialFamily: 'handbag',
     source: 'curated',
@@ -1651,7 +1651,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/41QvRqj+llS._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/31KgnHFAkdS._AC_SL1000_.jpg',
     ],
-    rating: 4.2,
+
     hue: 34,
     materialFamily: 'handbag',
     source: 'curated',
@@ -1688,7 +1688,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71ZrChPYMSL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/816Y6FvX1jL._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 37,
     materialFamily: 'handbag',
     source: 'curated',
@@ -1725,7 +1725,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/81CoorZ6w2L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61xmk2uGAKL._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 40,
     materialFamily: 'handbag',
     source: 'curated',
@@ -1762,7 +1762,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71me4t3a4tL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81WsHdSLagL._AC_SL1000_.jpg',
     ],
-    rating: 3.7,
+
     hue: 43,
     materialFamily: 'handbag',
     source: 'curated',
@@ -1799,7 +1799,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61SlGU99EjL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71ujH88yPHL._AC_SL1000_.jpg',
     ],
-    rating: 2,
+
     hue: 26,
     materialFamily: 'handbag',
     source: 'curated',
@@ -1836,7 +1836,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61U2xepOF1L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71ePlHFHMeL._AC_SL1000_.jpg',
     ],
-    rating: 4.8,
+
     hue: 29,
     materialFamily: 'handbag',
     source: 'curated',
@@ -1873,7 +1873,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71MWbDVY0VL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81McPZ9hClL._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 32,
     materialFamily: 'handbag',
     source: 'curated',
@@ -1908,7 +1908,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61OvQmOrRcL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61ofuGnrVLL._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 210,
     materialFamily: 'watch',
     source: 'curated',
@@ -1944,7 +1944,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/81vXeQpIHlL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/9153n84848L._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 213,
     materialFamily: 'watch',
     source: 'curated',
@@ -1980,7 +1980,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71Vd+Tbqm5L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71tr-PG+AkL._AC_SL1000_.jpg',
     ],
-    rating: 4.2,
+
     hue: 216,
     materialFamily: 'watch',
     source: 'curated',
@@ -2016,7 +2016,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71Sf1UilFML._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71YfKF6ZaoL._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 219,
     materialFamily: 'watch',
     source: 'curated',
@@ -2052,7 +2052,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71tQHG0ccgL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61SDBrg5XAL._AC_SL1000_.jpg',
     ],
-    rating: 4.2,
+
     hue: 222,
     materialFamily: 'watch',
     source: 'curated',
@@ -2087,7 +2087,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71m9ZWBAgdL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81zpLyipKcL._AC_SL1000_.jpg',
     ],
-    rating: 4.2,
+
     hue: 225,
     materialFamily: 'watch',
     source: 'curated',
@@ -2124,7 +2124,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61gNNgZ+SxL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/816S-G4brVL._AC_SL1000_.jpg',
     ],
-    rating: 4.2,
+
     hue: 48,
     materialFamily: 'gold',
     source: 'curated',
@@ -2161,7 +2161,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71XyQICodbL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71Pc7la3p1L._AC_SL1000_.jpg',
     ],
-    rating: 3.1,
+
     hue: 49,
     materialFamily: 'gold',
     source: 'curated',
@@ -2198,7 +2198,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61SeAZmYM8L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71fmTH58BrL._AC_SL1000_.jpg',
     ],
-    rating: 4.8,
+
     hue: 50,
     materialFamily: 'gold',
     source: 'curated',
@@ -2235,7 +2235,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71DY43zOY8L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71n4nKDzzuL._AC_SL1000_.jpg',
     ],
-    rating: 4.1,
+
     hue: 51,
     materialFamily: 'gold',
     source: 'curated',
@@ -2272,7 +2272,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71exJPEV58L._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71EZR0boXdL._AC_SL1000_.jpg',
     ],
-    rating: 3.9,
+
     hue: 52,
     materialFamily: 'gold',
     source: 'curated',
@@ -2309,7 +2309,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/81EZ3u2JnRL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71m-OiLMp7L._AC_SL1000_.jpg',
     ],
-    rating: 4.2,
+
     hue: 53,
     materialFamily: 'gold',
     source: 'curated',
@@ -2346,7 +2346,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/91qsXZ9fsYL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/81NNmTeNr8L._AC_SL1000_.jpg',
     ],
-    rating: 4,
+
     hue: 54,
     materialFamily: 'gold',
     source: 'curated',
@@ -2383,7 +2383,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/71k18TYAzxL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/61Irwe5aRJL._AC_SL1000_.jpg',
     ],
-    rating: 4.2,
+
     hue: 55,
     materialFamily: 'gold',
     source: 'curated',
@@ -2420,7 +2420,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61FTQycfZBL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71dOaJk+E6L._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 56,
     materialFamily: 'gold',
     source: 'curated',
@@ -2456,7 +2456,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/61FTQycfZBL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71dOaJk+E6L._AC_SL1000_.jpg',
     ],
-    rating: 4.3,
+
     hue: 57,
     materialFamily: 'gold',
     source: 'curated',
@@ -2493,7 +2493,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/41krV7XMFCL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/318lh+n8BlL._AC_SL1000_.jpg',
     ],
-    rating: 5,
+
     hue: 58,
     materialFamily: 'gold',
     source: 'curated',
@@ -2530,7 +2530,7 @@ export const products: Product[] = [
       'https://m.media-amazon.com/images/I/51FDd8fjLpL._AC_SL1000_.jpg',
       'https://m.media-amazon.com/images/I/71KXutDYxUL._AC_SL1000_.jpg',
     ],
-    rating: 4.4,
+
     hue: 59,
     materialFamily: 'gold',
     source: 'curated',

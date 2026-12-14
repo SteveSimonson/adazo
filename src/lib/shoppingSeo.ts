@@ -12,11 +12,11 @@ export function shoppingSeo(answers: boolean): PageSeo {
     title, description, path: answers ? '/answers' : '/compare',
     crawler: {
       h1: title, paragraphs: [description], disclosure: BRAND.affiliateDisclosure, faq: [],
-      sections: comparisons.map(({title, slugs, faq}, i) => ({
+      sections: comparisons.map(({title, slugs, faq, slug}) => ({
         h2: title,
         paragraphs: (answers ? faq : faq.slice(0,1)).map(({q,a}) => q + ' ' + a),
-        links: answers ? [{ href: '/compare#pair-' + i, label: title }] :
-          slugs.map(slug => ({href: '/product/' + slug, label: getProduct(slug)!.name})),
+        links: [{ href: '/compare/' + slug, label: title }, ...(answers ? [] :
+          slugs.map(slug => ({href: '/product/' + slug, label: getProduct(slug)!.name})))],
       })),
     },
   }

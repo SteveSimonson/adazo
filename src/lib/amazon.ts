@@ -1,4 +1,4 @@
-import { ASSOCIATE_TAG } from './associateTag.ts'
+import { ASSOCIATE_TAG, listingOnHold } from './associateTag.ts'
 /**
  * Amazon Associates helpers for Adazo.
  * The same site tracking ID is used in the app and raw HTML.
@@ -9,6 +9,7 @@ export const AMAZON_ASSOCIATE_TAG =
 
 /** Product detail page with Associates tag. */
 export function amazonProductUrl(asin: string, extras?: Record<string, string>) {
+  if (listingOnHold(asin)) return ''
   const url = new URL(`https://www.amazon.com/dp/${asin}`)
   url.searchParams.set('tag', AMAZON_ASSOCIATE_TAG)
   if (extras) {

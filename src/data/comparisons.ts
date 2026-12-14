@@ -14,7 +14,8 @@ export const comparisons = [
         "q": "Which works better in a handbag?",
         "a": "The squeeze tube avoids dipping a finger into a jar. Choose the Laneige mini if you already carry a lip brush."
       }
-    ]
+    ],
+    "slug": "summer-fridays-vs-laneige"
   },
   {
     "slugs": [
@@ -31,7 +32,8 @@ export const comparisons = [
         "q": "What should I check before paying for attachments?",
         "a": "List the styles you wore last week and match each to a barrel or brush in the exact kit. If one brush covers the list, keep the difference."
       }
-    ]
+    ],
+    "slug": "dyson-airwrap-vs-revlon-one-step"
   },
   {
     "slugs": [
@@ -48,7 +50,8 @@ export const comparisons = [
         "q": "Which fits a rushed morning?",
         "a": "Count the pause as well as the application. K18 calls for four minutes before styling, while No. 3 means returning to the water to rinse."
       }
-    ]
+    ],
+    "slug": "olaplex-no-3-vs-k18"
   },
   {
     "slugs": [
@@ -65,7 +68,8 @@ export const comparisons = [
         "q": "Do I need both cleansers in my bag?",
         "a": "Pack by what you plan to wear. For a makeup-free weekend, skip a separate remover if your usual wash handles your sunscreen."
       }
-    ]
+    ],
+    "slug": "cerave-hydrating-vs-e-l-f-cleansing-balm"
   },
   {
     "slugs": [
@@ -82,7 +86,8 @@ export const comparisons = [
         "q": "How can I compare the finishes under makeup?",
         "a": "Keep your foundation and sunscreen the same. Try each moisturizer on a different morning and check for rolling around the jaw."
       }
-    ]
+    ],
+    "slug": "hydro-boost-water-gel-vs-cerave-cream"
   },
   {
     "slugs": [
@@ -99,7 +104,8 @@ export const comparisons = [
         "q": "When is the richer cream worth buying?",
         "a": "Try a small size first. If you regularly blot away shine before foundation, the feature you are paying for may be the first one you undo."
       }
-    ]
+    ],
+    "slug": "tatcha-dewy-vs-drunk-elephant-protini"
   },
   {
     "slugs": [
@@ -116,7 +122,8 @@ export const comparisons = [
         "q": "How do I avoid heavy ends?",
         "a": "Spread a small drop across your palms and touch the ends first. Wait until hair is dry before deciding whether to add another."
       }
-    ]
+    ],
+    "slug": "gisou-vs-olaplex-no-7"
   },
   {
     "slugs": [
@@ -133,7 +140,8 @@ export const comparisons = [
         "q": "Which mist makes the safer surprise gift?",
         "a": "Look for a familiar note in a bottle she already owns. If she wears only crisp citrus, skip both sweet mists."
       }
-    ]
+    ],
+    "slug": "cheirosa-59-vs-cheirosa-40"
   },
   {
     "slugs": [
@@ -150,7 +158,8 @@ export const comparisons = [
         "q": "How do I check the version before ordering?",
         "a": "Match the concentration printed below the fragrance name. An Eau Tendre eau de parfum is a different purchase from the eau de toilette here."
       }
-    ]
+    ],
+    "slug": "ysl-libre-vs-chanel-chance-eau-tendre"
   },
   {
     "slugs": [
@@ -167,7 +176,8 @@ export const comparisons = [
         "q": "How do I compare two strong fragrances?",
         "a": "Wear one on each of two separate days. Check the scent again at lunch, away from the initial spray."
       }
-    ]
+    ],
+    "slug": "flowerbomb-vs-libre"
   },
   {
     "slugs": [
@@ -184,7 +194,8 @@ export const comparisons = [
         "q": "Is either pick a safe choice for swimming?",
         "a": "Look for explicit waterproof labeling on the exact tube. A lengthening claim alone tells you nothing about water resistance."
       }
-    ]
+    ],
+    "slug": "maybelline-sky-high-vs-thrive-brynn"
   },
   {
     "slugs": [
@@ -201,7 +212,8 @@ export const comparisons = [
         "q": "What changes between regional versions?",
         "a": "Check the country label, stated SPF and directions on the actual package. Similar names can appear on different formulas."
       }
-    ]
+    ],
+    "slug": "supergoop-unseen-vs-blue-lizard-sensitive"
   },
   {
     "slugs": [
@@ -218,7 +230,8 @@ export const comparisons = [
         "q": "Does the box include a diffuser?",
         "a": "Check the seller’s list of attachments for the exact kit. A photo of a complete range can show accessories sold separately."
       }
-    ]
+    ],
+    "slug": "airwrap-vs-supersonic-origin"
   },
   {
     "slugs": [
@@ -235,7 +248,8 @@ export const comparisons = [
         "q": "How do I choose for a full head of long hair?",
         "a": "Compare how many sections you can comfortably style. A narrow plate may turn a quick fringe touch-up into a long session for thick hair."
       }
-    ]
+    ],
+    "slug": "chi-original-vs-babylisspro-mini"
   },
   {
     "slugs": [
@@ -252,7 +266,8 @@ export const comparisons = [
         "q": "How can I estimate the difference?",
         "a": "One full wrap takes roughly 3.9 inches of hair on a 1.25-inch barrel and 2.4 inches on a 0.75-inch barrel, before leaving space for the ends."
       }
-    ]
+    ],
+    "slug": "hot-tools-1-25-inch-vs-0-75-inch"
   },
   {
     "slugs": [
@@ -269,7 +284,8 @@ export const comparisons = [
         "q": "Which takes less space in a drawer?",
         "a": "A single rotating iron keeps its pieces together. Allow a separate space for each detached barrel if you choose the trio."
       }
-    ]
+    ],
+    "slug": "t3-switch-kit-vs-curlwrap"
   },
   {
     "slugs": [
@@ -286,7 +302,8 @@ export const comparisons = [
         "q": "Which do I need after a styling-heavy weekend?",
         "a": "Choose a regular wash when powder and styling products have built up. Another layer of dry shampoo adds more material at the roots."
       }
-    ]
+    ],
+    "slug": "living-proof-dry-shampoo-vs-cerave-shampoo"
   },
   {
     "slugs": [
@@ -303,7 +320,8 @@ export const comparisons = [
         "q": "What extra item does a shampoo bar need?",
         "a": "Bring a draining case and allow the bars to dry before packing. Keep shampoo and conditioner separate so you can identify them in the shower."
       }
-    ]
+    ],
+    "slug": "kitsch-bars-vs-native-bottles"
   },
   {
     "slugs": [
@@ -320,7 +338,8 @@ export const comparisons = [
         "q": "How do I compare the value of minis?",
         "a": "Total the volume of the scents she would actually wear. A larger selection adds little if most of the vials go untouched."
       }
-    ]
+    ],
+    "slug": "phlur-discovery-set-vs-cheirosa-59"
   },
   {
     "slugs": [
@@ -337,7 +356,8 @@ export const comparisons = [
         "q": "How can I avoid an overly sweet combination?",
         "a": "Try the lotion alone first and sample the mist on a separate day. Layer only if both still appeal after the first hour."
       }
-    ]
+    ],
+    "slug": "eos-vanilla-vs-cheirosa-40"
   },
   {
     "slugs": [
@@ -354,7 +374,8 @@ export const comparisons = [
         "q": "When should I skip both color gifts?",
         "a": "If you have only a filtered photo to go on, choose a shade-free accessory or a clear balm instead."
       }
-    ]
+    ],
+    "slug": "rare-beauty-blush-vs-pillow-talk-lipstick"
   },
   {
     "slugs": [
@@ -371,7 +392,8 @@ export const comparisons = [
         "q": "Which should I apply first if I use both?",
         "a": "Blend concealer where you want coverage. Then press a little powder only where you want less shine."
       }
-    ]
+    ],
+    "slug": "maybelline-age-rewind-vs-fit-me-powder"
   },
   {
     "slugs": [
@@ -388,7 +410,8 @@ export const comparisons = [
         "q": "What should I compare besides the jar price?",
         "a": "Divide each current price by its labeled volume using the same units. Compare the exact face formulas, including whether the bottle contains SPF."
       }
-    ]
+    ],
+    "slug": "toleriane-double-repair-vs-hydro-boost"
   },
   {
     "slugs": [
@@ -405,7 +428,8 @@ export const comparisons = [
         "q": "Which makes sense for second-day volume?",
         "a": "Choose the thermal brush if your hair is already dry and you mainly want to turn the ends or reshape a fringe."
       }
-    ]
+    ],
+    "slug": "wavytalk-thermal-brush-vs-revlon-one-step"
   },
   {
     "slugs": [
@@ -422,7 +446,8 @@ export const comparisons = [
         "q": "Do I need to buy both numbers together?",
         "a": "Choose by the missing step. For a finishing product alone, start with the oil and keep your existing wash routine."
       }
-    ]
+    ],
+    "slug": "olaplex-no-7-vs-no-3"
   },
   {
     "slugs": [
@@ -439,7 +464,8 @@ export const comparisons = [
         "q": "How do I compare a new tube with the mascara I own?",
         "a": "Apply the same number of coats and take a photo looking straight ahead. Compare the space above the lashes separately from the density at the base."
       }
-    ]
+    ],
+    "slug": "sky-high-vs-voluminous-original"
   },
   {
     "slugs": [
@@ -456,7 +482,8 @@ export const comparisons = [
         "q": "Does the Lash Princess name mean I need false lashes?",
         "a": "No. False Lash Effect is the mascara name. Choose it for a more dramatic look with a wand alone."
       }
-    ]
+    ],
+    "slug": "sky-high-vs-lash-princess-false-lash-effect"
   },
   {
     "slugs": [
@@ -473,7 +500,8 @@ export const comparisons = [
         "q": "Can I compare the mascara sizes directly?",
         "a": "Yes. Lash Princess lists 0.4 fl oz and Voluminous Original lists 0.28 fl oz. The amount in each tube says little about how much you apply per coat."
       }
-    ]
+    ],
+    "slug": "lash-princess-vs-loreal-voluminous"
   },
   {
     "slugs": [
@@ -490,7 +518,8 @@ export const comparisons = [
         "q": "Which pencil should I buy for a retractable black gel?",
         "a": "Choose Breakup Proof in Blackest Black for a retractable gel with a satin finish. Check the package if you prefer a flat matte line."
       }
-    ]
+    ],
+    "slug": "revlon-colorstay-vs-wet-n-wild-breakup-proof"
   },
   {
     "slugs": [
@@ -507,7 +536,8 @@ export const comparisons = [
         "q": "Do I need waterproof mascara if I wear waterproof liner?",
         "a": "The two formulas can be chosen independently. The Sky High pick is washable, while the Black Brown pencil carries a waterproof claim."
       }
-    ]
+    ],
+    "slug": "sky-high-mascara-vs-colorstay-eyeliner"
   },
   {
     "slugs": [
@@ -524,7 +554,8 @@ export const comparisons = [
         "q": "Which one requires a shade match?",
         "a": "Check Classic Ivory 120 against your usual foundation. The Power Grip gel here has no coverage shade to match."
       }
-    ]
+    ],
+    "slug": "e-l-f-power-grip-vs-maybelline-fit-me-powder"
   },
   {
     "slugs": [
@@ -541,7 +572,8 @@ export const comparisons = [
         "q": "Can I skip primer on days I only wear concealer?",
         "a": "Try concealer on its own first. If the coverage looks even through lunch, a separate grip step may add little to that routine."
       }
-    ]
+    ],
+    "slug": "power-grip-vs-instant-age-rewind-concealer"
   },
   {
     "slugs": [
@@ -558,7 +590,8 @@ export const comparisons = [
         "q": "How do I keep a powder from dulling my blush?",
         "a": "Apply blush first and keep the powder around the nose and forehead. Compare the cheeks before adding any powder there."
       }
-    ]
+    ],
+    "slug": "rare-beauty-grace-vs-fit-me-pressed-powder"
   },
   {
     "slugs": [
@@ -575,7 +608,8 @@ export const comparisons = [
         "q": "Which is easier to pack for evening makeup over a daytime look?",
         "a": "Choose Julep if your lash line is already defined. Pack the liner if your daytime shadow is bright enough and you want a stronger outline."
       }
-    ]
+    ],
+    "slug": "julep-champagne-shimmer-vs-breakup-proof-gel"
   },
   {
     "slugs": [
@@ -592,7 +626,8 @@ export const comparisons = [
         "q": "How can I tell whether I prefer a cream finish to matte?",
         "a": "Swatch both in daylight and turn your hand toward a window. Compare the reflection at an angle before deciding on the color."
       }
-    ]
+    ],
+    "slug": "pillow-talk-medium-vs-maybelline-pink-wink"
   },
   {
     "slugs": [
@@ -609,7 +644,8 @@ export const comparisons = [
         "q": "Which is easier to apply between errands?",
         "a": "A thin layer from the Summer Fridays tube is forgiving on the move. Use a mirror for a crisp edge with the Charlotte Tilbury bullet."
       }
-    ]
+    ],
+    "slug": "pillow-talk-medium-vs-pink-sugar"
   },
   {
     "slugs": [
@@ -626,7 +662,8 @@ export const comparisons = [
         "q": "Which set includes a moisturizing topcoat for Good Mauve?",
         "a": "Choose the Outlast All-Day set. Check the pictured contents for both pieces before ordering a replacement."
       }
-    ]
+    ],
+    "slug": "colorstay-overtime-vs-outlast-good-mauve"
   },
   {
     "slugs": [
@@ -643,7 +680,8 @@ export const comparisons = [
         "q": "How do I choose if I want to refresh the finish without more color?",
         "a": "The separate Outlast topcoat lets you refresh the feel of the lip color without applying another layer of mauve."
       }
-    ]
+    ],
+    "slug": "outlast-all-day-vs-maybelline-serum-lipstick"
   },
   {
     "slugs": [
@@ -660,7 +698,8 @@ export const comparisons = [
         "q": "Which is the better choice for trying several evening shades?",
         "a": "The trio gives you three separate tubes. Compare the dried swatches beside the neckline of the outfit you plan to wear."
       }
-    ]
+    ],
+    "slug": "evpct-matte-trio-vs-the-lip-bar-bawse-lady"
   },
   {
     "slugs": [
@@ -677,7 +716,8 @@ export const comparisons = [
         "q": "Which pink should I pair with a bold eye look?",
         "a": "Start with a light coat of Pink Sugar if you want your eye makeup to stand out. Try Pink Wink if a sheer lip disappears in photos."
       }
-    ]
+    ],
+    "slug": "pink-wink-lipstick-vs-summer-fridays-pink-sugar"
   },
   {
     "slugs": [
@@ -694,7 +734,8 @@ export const comparisons = [
         "q": "How do I check I am buying the right Regenerist version?",
         "a": "Look for Micro-Sculpting Cream and fragrance-free together on the selected package. The range name alone leaves the scent undecided."
       }
-    ]
+    ],
+    "slug": "vanicream-daily-vs-olay-micro-sculpting-cream"
   },
   {
     "slugs": [
@@ -711,7 +752,8 @@ export const comparisons = [
         "q": "Can I tell these creams apart by the 1.7 oz size?",
         "a": "Both use a familiar small jar size. Read the brand, formula and fragrance wording instead of relying on the amount."
       }
-    ]
+    ],
+    "slug": "olay-regenerist-vs-loreal-revitalift-triple-power"
   },
   {
     "slugs": [
@@ -728,7 +770,8 @@ export const comparisons = [
         "q": "Is the 55 g capsule cream larger than the 50 mL jelly cream?",
         "a": "Grams measure weight and milliliters measure volume. Without the density, those numbers cannot tell you which jar holds more by volume."
       }
-    ]
+    ],
+    "slug": "medicube-pdrn-capsule-vs-hyaluronic-jelly-cream"
   },
   {
     "slugs": [
@@ -745,7 +788,8 @@ export const comparisons = [
         "q": "Which texture should I try if I like a gel but want some creaminess?",
         "a": "Start with the oat gel-cream. Choose medicube if the springy feel of a jelly is the part of the routine you enjoy."
       }
-    ]
+    ],
+    "slug": "purito-oat-gel-cream-vs-medicube-jelly-cream"
   },
   {
     "slugs": [
@@ -762,7 +806,8 @@ export const comparisons = [
         "q": "Does the Double Repair version here include SPF?",
         "a": "This pick is the regular face moisturizer. Look for the separate UV version if you want a labeled SPF."
       }
-    ]
+    ],
+    "slug": "toleriane-double-repair-vs-vanicream-daily"
   },
   {
     "slugs": [
@@ -779,7 +824,8 @@ export const comparisons = [
         "q": "Which option fits a morning routine with only one skincare bottle?",
         "a": "Choose the cream if you need moisturizer. The serum suits someone who already owns a face cream and wants a separate formula."
       }
-    ]
+    ],
+    "slug": "toleriane-double-repair-vs-the-ordinary-niacinamide"
   },
   {
     "slugs": [
@@ -796,7 +842,8 @@ export const comparisons = [
         "q": "How do I decide whether to keep both creams?",
         "a": "Compare the textures where you want to use them. If the larger tub feels comfortable on your face too, a second cream may be redundant."
       }
-    ]
+    ],
+    "slug": "cerave-cream-vs-aestura-atobarrier365"
   },
   {
     "slugs": [
@@ -813,7 +860,8 @@ export const comparisons = [
         "q": "Which body texture should I try before getting dressed?",
         "a": "Try the lighter slip of eos and give it a moment to settle. Choose the thicker CeraVe cream when you like a more substantial layer."
       }
-    ]
+    ],
+    "slug": "cerave-moisturizing-cream-vs-eos-shea-better"
   },
   {
     "slugs": [
@@ -830,7 +878,8 @@ export const comparisons = [
         "q": "What if I want to keep my current unscented body cream?",
         "a": "Keep the cream and sample the mist separately. Cheirosa 59 pairs plum and vanilla orchid with sandalwood."
       }
-    ]
+    ],
+    "slug": "eos-shea-better-lotion-vs-cheirosa-59-mist"
   },
   {
     "slugs": [
@@ -847,7 +896,8 @@ export const comparisons = [
         "q": "Which container is smaller for carrying in a purse?",
         "a": "Terra Lotus is a 2 oz balm. The 19 oz CeraVe tub suits a bathroom shelf where you have space to open it."
       }
-    ]
+    ],
+    "slug": "cerave-cream-vs-terra-lotus-tallow-balm"
   },
   {
     "slugs": [
@@ -864,7 +914,8 @@ export const comparisons = [
         "q": "Which set specifically mentions color-treated hair?",
         "a": "Pantene includes color-treated hair in its description. Check how much conditioner comes in that particular bundle if you finish the conditioner first."
       }
-    ]
+    ],
+    "slug": "pantene-daily-moisture-renewal-vs-elvive-hyaluron-plump"
   },
   {
     "slugs": [
@@ -881,7 +932,8 @@ export const comparisons = [
         "q": "Which lets me keep fragrance out of my shampoo?",
         "a": "CeraVe Gentle Hydrating is fragrance-free. Check your separate conditioner and styling spray too if you want a neutral routine."
       }
-    ]
+    ],
+    "slug": "ouai-fine-hair-vs-cerave-gentle-hydrating-shampoo"
   },
   {
     "slugs": [
@@ -898,7 +950,8 @@ export const comparisons = [
         "q": "Can I tell which wash will feel lighter from the ingredient name?",
         "a": "No. Compare the feel of your ends once dry with the same styling products. A shared ingredient tells you little about the texture of the whole formula."
       }
-    ]
+    ],
+    "slug": "tresemme-rich-moisture-vs-elvive-hyaluron-plump"
   },
   {
     "slugs": [
@@ -915,7 +968,8 @@ export const comparisons = [
         "q": "Does the 17 oz EverPure set match the size of the Luseta duo?",
         "a": "The EverPure figure covers the pair. Luseta lists 16.9 oz per bottle, so check the amount in each container before comparing."
       }
-    ]
+    ],
+    "slug": "loreal-everpure-moisture-vs-luseta-rosemary-mint"
   },
   {
     "slugs": [
@@ -932,7 +986,8 @@ export const comparisons = [
         "q": "Which wash should I sample if I usually avoid vanilla?",
         "a": "Start with HASK for its coconut and monoi scent. Native is the better fit when you already enjoy a sweet vanilla note in the shower."
       }
-    ]
+    ],
+    "slug": "native-coconut-vanilla-vs-hask-monoi-coconut-oil"
   },
   {
     "slugs": [
@@ -949,7 +1004,8 @@ export const comparisons = [
         "q": "Which should I buy for a family sharing a dry hair routine?",
         "a": "Pantene gives you 52.8 fl oz in total. Before choosing the larger set, check whether everyone uses the conditioner or only the shampoo."
       }
-    ]
+    ],
+    "slug": "tresemme-rich-moisture-vs-pantene-daily-moisture"
   },
   {
     "slugs": [
@@ -966,7 +1022,8 @@ export const comparisons = [
         "q": "Which works if I want to keep my current conditioner?",
         "a": "Both are single shampoos. Try CeraVe if your conditioner already has a scent you like, or OGX if the fragrance is part of the appeal."
       }
-    ]
+    ],
+    "slug": "ogx-argan-oil-of-morocco-vs-cerave-hydrating-shampoo"
   },
   {
     "slugs": [
@@ -983,7 +1040,8 @@ export const comparisons = [
         "q": "Would either set suit someone who changes perfume every day?",
         "a": "Both carry a fragrance through shampoo and conditioner. For a floral routine start with Rose Hips, or consider an unscented wash if you switch between very different perfumes."
       }
-    ]
+    ],
+    "slug": "herbal-essences-rose-hips-vs-native-coconut-vanilla"
   },
   {
     "slugs": [
@@ -1000,7 +1058,8 @@ export const comparisons = [
         "q": "How do I compare a 6.5 oz bar set with 17 fl oz of liquid?",
         "a": "The bars are sold by weight and the liquids by volume. For a small bag, compare the footprint of two soap cases with the bottles you plan to pack."
       }
-    ]
+    ],
+    "slug": "kitsch-rice-water-bars-vs-everpure-moisture-duo"
   },
   {
     "slugs": [
@@ -1017,7 +1076,8 @@ export const comparisons = [
         "q": "Which includes a conditioner for dry, color-treated hair?",
         "a": "The Pantene bundle includes both wash steps for dry or color-treated hair. The advertised 52.8 fl oz covers both bottles together."
       }
-    ]
+    ],
+    "slug": "nexxus-keraphix-vs-pantene-daily-moisture-renewal"
   },
   {
     "slugs": [
@@ -1034,7 +1094,8 @@ export const comparisons = [
         "q": "Do both leave-ins call for a four-minute wait?",
         "a": "The four-minute pause belongs to K18. Follow the spray bottle’s own directions when you use Grow Long for combing."
       }
-    ]
+    ],
+    "slug": "k18-leave-in-mask-vs-marc-anthony-grow-long-spray"
   },
   {
     "slugs": [
@@ -1051,7 +1112,8 @@ export const comparisons = [
         "q": "Which adds less time to a wash for damaged hair?",
         "a": "Keraphix can take the place of your current shampoo. Olaplex adds a separate step, so check the directions on the No. 3 or No. 3PLUS bottle."
       }
-    ]
+    ],
+    "slug": "olaplex-no-3-vs-nexxus-keraphix-shampoo"
   },
   {
     "slugs": [
@@ -1068,7 +1130,8 @@ export const comparisons = [
         "q": "What if I want shine on thick ends after styling?",
         "a": "Gisou’s richer texture makes it a candidate for medium or thick lengths. Start with a small amount on the ends and check the finish before adding more."
       }
-    ]
+    ],
+    "slug": "gisou-honey-infused-vs-mielle-rosemary-mint-hair-oil"
   },
   {
     "slugs": [
@@ -1085,7 +1148,8 @@ export const comparisons = [
         "q": "Should I buy a leave-in spray and oil together?",
         "a": "Try one change at a time. If your current conditioner already makes combing easy, start with the finishing oil and leave the spray for later."
       }
-    ]
+    ],
+    "slug": "olaplex-no-7-vs-marc-anthony-grow-long-leave-in"
   },
   {
     "slugs": [
@@ -1102,7 +1166,8 @@ export const comparisons = [
         "q": "Which dryer is easier to handle with one hand?",
         "a": "The Revlon combines the dryer and brush in one handle. With the Supersonic you control the airflow and brush separately, which takes a little coordination."
       }
-    ]
+    ],
+    "slug": "dyson-supersonic-origin-vs-revlon-one-step"
   },
   {
     "slugs": [
@@ -1119,7 +1184,8 @@ export const comparisons = [
         "q": "Which brush offers more temperature settings?",
         "a": "Conair offers 25 settings and Wavytalk offers five. Check the actual temperature range if a particular setting matters to you."
       }
-    ]
+    ],
+    "slug": "wavytalk-thermal-brush-vs-conair-curling-brush"
   },
   {
     "slugs": [
@@ -1136,7 +1202,8 @@ export const comparisons = [
         "q": "What distinguishes the CHI plates if both irons are an inch wide?",
         "a": "The CHI Original specifies floating ceramic plates. Choose it if that plate design is a feature you already enjoy in a straightener."
       }
-    ]
+    ],
+    "slug": "ghd-platinum-vs-chi-original-flat-iron"
   },
   {
     "slugs": [
@@ -1153,7 +1220,8 @@ export const comparisons = [
         "q": "Which straightener suits a permanent vanity setup?",
         "a": "The ghd Platinum+ suits a mirror with a convenient outlet and a routine built around one temperature. Its one-inch plates stay at 365°F."
       }
-    ]
+    ],
+    "slug": "dyson-corrale-vs-ghd-platinum"
   },
   {
     "slugs": [
@@ -1170,7 +1238,8 @@ export const comparisons = [
         "q": "Does a smaller iron mean a lower maximum temperature?",
         "a": "No. The Mini reaches up to 430°F, while the Corrale lists a 410°F maximum. Check the available settings separately from plate width."
       }
-    ]
+    ],
+    "slug": "babylisspro-mini-vs-dyson-corrale"
   },
   {
     "slugs": [
@@ -1187,7 +1256,8 @@ export const comparisons = [
         "q": "Which kit covers tight curls and a broad bend with different grips?",
         "a": "Bio Ionic combines a half-inch wand and a 1¼-inch clip barrel in one kit. T3 is the simpler choice if you like holding the ends with a clamp every time."
       }
-    ]
+    ],
+    "slug": "t3-switch-kit-classic-trio-vs-bio-ionic-twist"
   },
   {
     "slugs": [
@@ -1204,7 +1274,8 @@ export const comparisons = [
         "q": "Which set includes a wide clip iron for loose waves?",
         "a": "Bio Ionic Twist comes with a 1¼-inch clip barrel. It also includes a narrow wand for tighter pieces, handy if you share the set."
       }
-    ]
+    ],
+    "slug": "imissiu-tourmaline-vs-bio-ionic-twist-wand-set"
   },
   {
     "slugs": [
@@ -1221,7 +1292,8 @@ export const comparisons = [
         "q": "Which iron gives long hair more room for a broad wave?",
         "a": "The Hot Tools option has a six-inch barrel with a 1¼-inch diameter. It leaves space to spread a long section along a wider cylinder."
       }
-    ]
+    ],
+    "slug": "t3-curlwrap-vs-hot-tools-114-inch-extended-iron"
   },
   {
     "slugs": [
@@ -1238,7 +1310,8 @@ export const comparisons = [
         "q": "Which iron should I choose for tight ringlets?",
         "a": "Start with the half-inch barrel for a tighter shape. If you want more space inside each curl, move up to the ¾-inch size."
       }
-    ]
+    ],
+    "slug": "hot-tools-12-inch-vs-34-inch-curling-iron"
   },
   {
     "slugs": [
@@ -1255,7 +1328,8 @@ export const comparisons = [
         "q": "Which would I use to turn the ends of a short bob under?",
         "a": "Start with the Conair if you already like rolling a brush under the ends. For separate curls along the length, look at the Hot Tools iron."
       }
-    ]
+    ],
+    "slug": "conair-curling-brush-vs-hot-tools-34-inch-iron"
   },
   {
     "slugs": [
@@ -1272,7 +1346,8 @@ export const comparisons = [
         "q": "What should I check about the Airwrap before choosing it over T3?",
         "a": "The Dyson selection here is the Straight+Wavy version in Ceramic Pink. Compare the exact attachments with the three ceramic clip barrels included in this T3 kit."
       }
-    ]
+    ],
+    "slug": "dyson-airwrap-co-anda2x-vs-t3-switch-kit-trio"
   },
   {
     "slugs": [
@@ -1289,7 +1364,8 @@ export const comparisons = [
         "q": "What should I ask about a Luco advertised as a 2001 bag?",
         "a": "Ask what supports the year and whether the flat leather straps have been replaced. Request close-ups of the joins on the actual bag before weighing its condition against the Babylone."
       }
-    ]
+    ],
+    "slug": "louis-vuitton-luco-vs-babylone"
   },
   {
     "slugs": [
@@ -1306,7 +1382,8 @@ export const comparisons = [
         "q": "Which one will stand up beside my desk?",
         "a": "The Prada nylon can relax when empty. Ask for a photo of each tote standing without packing material so you can compare the base and sides."
       }
-    ]
+    ],
+    "slug": "gucci-gg-supreme-vs-prada-1bg189-tote"
   },
   {
     "slugs": [
@@ -1323,7 +1400,8 @@ export const comparisons = [
         "q": "How should I compare a zip opening with a flap?",
         "a": "Measure between the zipper stops on the Pochette. For the Bambimou, ask how much of the opening you can reach when the flap is raised and the bag is on your shoulder."
       }
-    ]
+    ],
+    "slug": "louis-vuitton-pochette-vs-jacquemus-bambimou"
   },
   {
     "slugs": [
@@ -1340,7 +1418,8 @@ export const comparisons = [
         "q": "Where should I look for signs of wear on each bag?",
         "a": "Check where nylon meets the Saffiano trim on the black bag. On the Glacé, ask for angled photos of the flap, corners and areas around the studs."
       }
-    ]
+    ],
+    "slug": "prada-nylon-vs-studded-glace-crossbody"
   },
   {
     "slugs": [
@@ -1357,7 +1436,8 @@ export const comparisons = [
         "q": "What measurement matters when wearing a bag over a winter coat?",
         "a": "Measure around the coat where the Gucci will sit. For the Prada, run a tape diagonally from your shoulder to the spot where you want to reach the zipper."
       }
-    ]
+    ],
+    "slug": "gucci-belt-bag-vs-prada-nylon-crossbody"
   },
   {
     "slugs": [
@@ -1374,7 +1454,8 @@ export const comparisons = [
         "q": "Can either Prada double as a shoulder bag?",
         "a": "Ask to see the exact straps included with the Bianco and both attachment points. For the tote, compare the handle drop with a bag that already fits over her coat."
       }
-    ]
+    ],
+    "slug": "prada-bianco-top-handle-vs-black-nylon-tote"
   },
   {
     "slugs": [
@@ -1391,7 +1472,8 @@ export const comparisons = [
         "q": "Which dial works with a mix of gold and silver jewelry?",
         "a": "Try the white Florence dial with its silver and rose tones for a mixed stack. The silver-white Centrix offers a quieter starting point for a cool-toned look."
       }
-    ]
+    ],
+    "slug": "rado-florence-quartz-vs-centrix-automatic"
   },
   {
     "slugs": [
@@ -1408,7 +1490,8 @@ export const comparisons = [
         "q": "Will the two 30 mm watches cover the same amount of my wrist?",
         "a": "Compare the distance between the outer ends of the lugs and where each bracelet begins to bend. The case diameter alone leaves out both measurements."
       }
-    ]
+    ],
+    "slug": "tissot-ballade-vs-rado-centrix-30-mm"
   },
   {
     "slugs": [
@@ -1425,7 +1508,8 @@ export const comparisons = [
         "q": "Which is easier to size for an anniversary surprise?",
         "a": "Compare the Antlia hole range with a watch the recipient wears. For the chronograph, check the inside circumference and whether spare links are included for a later fitting."
       }
-    ]
+    ],
+    "slug": "versace-classic-round-chrono-vs-antlia"
   },
   {
     "slugs": [
@@ -1442,7 +1526,8 @@ export const comparisons = [
         "q": "How can I judge the oval DiaStar next to the 30 mm Centrix?",
         "a": "Ask for the full length and width of the oval case. Draw both outlines on paper and hold them against your wrist to judge how much space the yellow dial will occupy."
       }
-    ]
+    ],
+    "slug": "rado-diastar-open-heart-vs-centrix"
   },
   {
     "slugs": [
@@ -1459,7 +1544,8 @@ export const comparisons = [
         "q": "Does diamond-cut mean either chain contains diamonds?",
         "a": "Here the term describes facets cut into the 18K yellow gold rope. Look for a separate stone description if you want a necklace set with diamonds."
       }
-    ]
+    ],
+    "slug": "nuragold-2-mm-vs-3-mm-rope-chain"
   },
   {
     "slugs": [
@@ -1476,7 +1562,8 @@ export const comparisons = [
         "q": "How can I preview the difference without ordering both?",
         "a": "Cut paper strips to each width and lay them across your collarbone. Photograph both with your usual shirt from a few steps away to compare how much of each strip shows."
       }
-    ]
+    ],
+    "slug": "jewelry-affairs-3-mm-vs-6-mm-herringbone"
   },
   {
     "slugs": [
@@ -1493,7 +1580,8 @@ export const comparisons = [
         "q": "Which style should I investigate first for an existing pendant?",
         "a": "Start with the box chain. Compare the widest end fitting with the pendant loop and ask whether the chain can carry its weight before trying to slide it on."
       }
-    ]
+    ],
+    "slug": "14k-herringbone-vs-round-box-chain"
   },
   {
     "slugs": [
@@ -1510,7 +1598,8 @@ export const comparisons = [
         "q": "Will the thinner chain automatically fit a small pendant loop?",
         "a": "Check the size of the adjustment hardware and the end fitting. Even a narrow chain can have a wider piece that needs to pass through the loop."
       }
-    ]
+    ],
+    "slug": "adjustable-vs-round-box-chain-in-14k-gold"
   },
   {
     "slugs": [
@@ -1527,7 +1616,8 @@ export const comparisons = [
         "q": "How should I compare chain weight when the lengths differ?",
         "a": "Ask for the weight in grams and the length of each selected chain. Divide grams by inches to compare weight per inch, then check the full weight you would actually wear."
       }
-    ]
+    ],
+    "slug": "nuragold-miami-cuban-vs-diamond-cut-rope"
   },
   {
     "slugs": [
@@ -1544,7 +1634,8 @@ export const comparisons = [
         "q": "How do I test either style beside an engagement ring?",
         "a": "Try a sample of the same width or an interlocking set alongside your own ring. Bend your finger and check where the broad edge or crossing bands touch the setting."
       }
-    ]
+    ],
+    "slug": "wide-gold-wedding-band-vs-rolling-ring"
   },
   {
     "slugs": [
@@ -1561,7 +1652,8 @@ export const comparisons = [
         "q": "Why can two bracelets with equal total carats look different?",
         "a": "A longer strand can spread the weight over more stones. Compare individual stone diameters, the number of links and the width of each setting at your wrist size."
       }
-    ]
+    ],
+    "slug": "houston-diamond-district-vs-igi-tennis-bracelet"
   },
   {
     "slugs": [
@@ -1578,7 +1670,8 @@ export const comparisons = [
         "q": "Which bracelet will add more color beside a gold watch?",
         "a": "Jewels By Lux offers several sapphire colors along the wrist. The brown diamonds in the Le Vian create a warmer, more tonal effect beside yellow gold."
       }
-    ]
+    ],
+    "slug": "le-vian-bolo-vs-multicolor-sapphire-bracelet"
   },
   {
     "slugs": [
@@ -1595,7 +1688,8 @@ export const comparisons = [
         "q": "What should I measure for a necklace worn inside a V-neck?",
         "a": "Measure the drop to the point of the V for the solitaire. For the mixed shapes, also measure the width of the opening where the outer stones would sit."
       }
-    ]
+    ],
+    "slug": "round-solitaire-vs-mixed-shape-diamond-necklace"
   },
   {
     "slugs": [
@@ -1612,7 +1706,8 @@ export const comparisons = [
         "q": "Will the mist suit someone who likes praline and cacao?",
         "a": "Both formats feature those sweet notes. Try the mist on a separate day and compare how the lavender, vanilla and amber come through as it settles."
       }
-    ]
+    ],
+    "slug": "lattafa-angham-perfume-mist-vs-eau-de-parfum"
   },
   {
     "slugs": [
@@ -1629,7 +1724,8 @@ export const comparisons = [
         "q": "How can I order the same Angham a friend wears?",
         "a": "Ask for a photo of the full name on the box. Both choices here hold 100 mL, so the words Second Song are the useful clue when comparing bottles."
       }
-    ]
+    ],
+    "slug": "lattafa-angham-vs-angham-second-song"
   },
   {
     "slugs": [
@@ -1646,7 +1742,8 @@ export const comparisons = [
         "q": "What should I compare after the opening fades?",
         "a": "Give each 50 mL fragrance a separate wear. Notice whether you still enjoy the dry cedarwood in Saffron or prefer the sweetness that drew you to Vanilla."
       }
-    ]
+    ],
+    "slug": "dossier-ambery-saffron-vs-ambery-vanilla"
   },
   {
     "slugs": [
@@ -1663,7 +1760,8 @@ export const comparisons = [
         "q": "How can I compare the cedar notes without mixing the scents?",
         "a": "Try Salt & Stone on a day when you skip scented hair products. Wear Dossier separately and check whether the dry woods or the warmth of amber stands out later."
       }
-    ]
+    ],
+    "slug": "dossier-ambery-saffron-vs-salt-stone-saffron-cedar"
   },
   {
     "slugs": [
@@ -1680,7 +1778,8 @@ export const comparisons = [
         "q": "Which version should I ask for at the perfume counter?",
         "a": "Specify the eau de toilette for this Chance Eau Tendre and the eau de parfum for Flowerbomb. Ask for labeled strips so you can compare them again away from the counter."
       }
-    ]
+    ],
+    "slug": "chanel-chance-eau-tendre-vs-flowerbomb"
   },
   {
     "slugs": [
@@ -1697,6 +1796,7 @@ export const comparisons = [
         "q": "Which option gives a fan of one scent more of it?",
         "a": "Cheirosa 40 holds 8.1 fl oz of one fragrance. Each PHLUR mist holds 1 fl oz, so a favorite from the set may run out while the other four are still full."
       }
-    ]
+    ],
+    "slug": "phlur-mist-discovery-set-vs-cheirosa-40"
   }
 ]

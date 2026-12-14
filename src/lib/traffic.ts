@@ -1,6 +1,6 @@
 // Classify locally. Never send the referring URL, search text or an arbitrary hostname.
 export const sources = ['google', 'bing', 'chatgpt', 'perplexity', 'gemini', 'claude', 'copilot', 'other', 'internal', 'unknown']
-export const placements = ['product_card','buyer_guide','gift_guide','product_offer','product_page_primary','product_page_secondary','product_page_after_enrichment']
+export const placements = ['mobile_sticky','product_card','buyer_guide','gift_guide','product_offer','product_page_primary','product_page_secondary','product_page_after_enrichment']
 
 export function trafficSource(referrer: string, origin: string) {
   if (!referrer) return 'unknown'

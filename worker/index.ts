@@ -1,3 +1,4 @@
+import { listingOnHold } from '../src/lib/associateTag'
 /**
  * Adazo Worker: static SPA + quiz API + SEO edge layer + R2 media.
  *
@@ -500,6 +501,7 @@ async function handleRequest(
     if (request.method !== 'GET') return new Response(null, {status:405})
     const slug = url.pathname.slice('/api/offer/'.length)
     const asin = routeMeta.routes['/product/' + slug]?.jsonLd?.find(b => b['@type'] === 'Product')?.sku
+    if (typeof asin === 'string' && listingOnHold(asin)) return Response.json(null, {headers:{'Cache-Control':'no-store'}})
     if (typeof asin !== 'string') return new Response(null, {status:404})
     const offer = await lookup(env, asin)
     return Response.json(offer ?? null, {headers:{'Cache-Control':'no-store'}})
@@ -579,7 +581,7 @@ export default {
       return
     }
     const ids = Object.values(routeMeta.routes).flatMap(meta =>
-      (meta.jsonLd ?? []).flatMap(b => b['@type'] === 'Product' && typeof b.sku === 'string' ? [b.sku] : []))
+      (meta.jsonLd ?? []).flatMap(b => b['@type'] === 'Product' && typeof b.sku === 'string' && !listingOnHold(b.sku) ? [b.sku] : []))
     console.log('Amazon refresh', await refresh(env, ids))
   },
   async fetch(request: Request, env: WorkerEnv): Promise<Response> {

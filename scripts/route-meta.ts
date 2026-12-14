@@ -8,6 +8,8 @@
  * Product / buyer-guide routes also carry `crawler` (h1 + judgment + FAQ)
  * for Worker body injection.
  */
+import { comparisons } from '../src/data/comparisons'
+import { comparisonSeo } from '../src/lib/comparisonSeo'
 import { CATEGORY_OPTIONS, products } from '../src/data/catalog'
 import { giftGuides } from '../src/data/giftGuides'
 import { buyerGuides } from '../src/data/buyerGuides'
@@ -49,6 +51,7 @@ export type RouteMetaFile = {
 export function buildRouteMeta(): RouteMetaFile {
   const routes: Record<string, RouteMeta> = {}
 
+  for (const pair of comparisons) routes['/compare/' + pair.slug] = finalizeRouteMeta(comparisonSeo(pair))
   routes['/compare'] = finalizeRouteMeta(shoppingSeo(false))
   routes['/answers'] = finalizeRouteMeta(shoppingSeo(true))
   routes['/'] = finalizeRouteMeta(homeSeo())
