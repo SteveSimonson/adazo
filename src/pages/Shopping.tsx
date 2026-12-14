@@ -56,7 +56,7 @@ function Compare() {
 }
 
 export function ShoppingPage({ answers = false }: { answers?: boolean }) {
-  const { hash } = useLocation()
+  const { key } = useLocation()
   const [text, setText] = useState('')
   const seo = shoppingSeo(answers)
   const matches = comparisons.map((pair,i) => ({...pair,i})).filter(pair =>
@@ -66,7 +66,7 @@ export function ShoppingPage({ answers = false }: { answers?: boolean }) {
     <h1 className="font-display text-4xl sm:text-6xl">{seo.title}</h1>
     <p className="mt-3 max-w-2xl">{seo.description}</p>
     <p className="my-4 text-sm text-muted">Adazo editorial selections based on catalog details and product instructions. Check the exact version and current price with the seller.</p>
-    {!answers && <Compare key={hash} />}
+    {!answers && <Compare key={key} />}
     <label>Search by product or question
       <input className={field} type="search" placeholder="Try mascara or hair oil" value={text} onChange={e => setText(e.target.value)} />
     </label>
