@@ -55,6 +55,7 @@ export { renderShell }
 
 /** Secrets not always present in generated Env until re-run wrangler types after secret put */
 type WorkerEnv = Env & OfferEnv & {
+  REFERRALS?: { writeDataPoint(data: { indexes: string[]; blobs: string[] }): void }
   EVENTS?: Events
   GHL_PIT?: string
   GHL_LOCATION_ID?: string
@@ -481,6 +482,19 @@ async function handleRequest(
   env: WorkerEnv,
 ): Promise<Response> {
   const url = new URL(request.url)
+  // Count only fixed categories. Do not store URLs, products, IPs or recipients.
+  if (url.pathname.startsWith('/api/referral/')) {
+    const match = /^\/api\/referral\/(friend|newsletter|social|partner|other)\/(view|copy|share|outbound)$/.exec(url.pathname)
+    if (!match || request.method !== 'POST' || url.search || request.body ||
+        request.headers.get('Origin') !== url.origin || url.origin !== 'https://adazo.com') {
+      return new Response(null, { status: 400 })
+    }
+    if (request.headers.get('Sec-GPC') !== '1' && request.headers.get('DNT') !== '1') {
+      env.REFERRALS?.writeDataPoint({ indexes: ['adazo'], blobs: ['adazo', match[1], match[2]] })
+    }
+    return new Response(null, { status: 204 })
+  }
+
   const host = url.hostname.toLowerCase()
 
   // Canonical host + protocol in one 301 hop. Scoped to production hosts so
