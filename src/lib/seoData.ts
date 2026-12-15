@@ -367,6 +367,25 @@ export function homeSeo(): PageSeo {
  }
 }
 
+export const ADAZO_SHOP_FAQS: { q: string; a: string }[] = [
+ {
+  q: 'Which lip treatments have a non-sticky finish?',
+  a: 'Look for cushiony peptide balms, sheer tinted lip oils, and squalane-based overnight masks rather than heavy polybutene glosses. Adazo curates non-sticky luxury lip treatments that deliver high shine and barrier hydration without hair-catching tack.',
+ },
+ {
+  q: 'How does Adazo select luxury beauty, skincare, and fragrance pieces?',
+  a: 'Every piece on Adazo is hand-curated for formulation performance, gift-ready presentation, and verified buyer satisfaction—skipping filler dupes so you can compare standout luxury beauty, fragrance, and fine jewelry in one calm edit.',
+ },
+ {
+  q: 'Where do I complete checkout for Adazo picks?',
+  a: 'You browse, compare, and narrow your edit on Adazo, then complete checkout directly on Amazon with your existing Prime shipping and return protections.',
+ },
+ {
+  q: 'How do I choose a luxury fragrance gift without knowing her exact scent?',
+  a: 'Start with discovery sets, sheer skin-scents (soft musk, pear, bergamot, or warm vanilla), or matching body-oil and hand-cream rituals rather than polarizing heavy ouds.',
+ },
+]
+
 export function shopSeo(opts: {
  cat?: string
  limited?: boolean
@@ -431,16 +450,36 @@ export function shopSeo(opts: {
    label: p.name,
   })),
  }
+ const isBaseShop = !cat && !limited && !q
+ const shopJsonLd: Record<string, unknown>[] = [breadcrumbJsonLd(crumbs)]
+ if (isBaseShop) {
+  const faqLd = faqPageJsonLd(ADAZO_SHOP_FAQS, path)
+  if (faqLd) shopJsonLd.push(faqLd)
+  if (matchedProducts.length > 0) {
+   shopJsonLd.push(
+    itemListJsonLd({
+     name: 'Adazo Luxury Beauty, Skincare & Fragrance Collection',
+     path,
+     items: matchedProducts.slice(0, 20).map((p, i) => ({
+      name: p.name,
+      path: `/product/${p.slug}`,
+      position: i + 1,
+     })),
+    }),
+   )
+  }
+ }
  return {
   title,
   description,
   path,
   image: categoryHero?.image || '/brand/social.png',
   preloadImage: cat && categoryHero ? categoryHero.image : undefined,
-  jsonLd: breadcrumbJsonLd(crumbs),
+  jsonLd: shopJsonLd,
   crawler: shellCrawler({
    h1: categoryHero?.title || title,
    paragraphs: shopParagraphs,
+   faq: isBaseShop ? ADAZO_SHOP_FAQS : [],
    sections: [shelfLinks(), productSection],
   }),
  }
