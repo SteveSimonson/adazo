@@ -1,3 +1,4 @@
+import { createElement } from 'react'
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import {
@@ -285,6 +286,7 @@ export function ProductPage() {
               <h1 className="font-display text-3xl sm:text-4xl font-semibold leading-tight">
                 {product.name}
               </h1>
+              {shopUrl && createElement('product-share', { key: product.slug })}
               {product.brand && (
                 <p className="text-sm text-muted mt-2">
                   By <span className="font-semibold text-ink-soft">{product.brand}</span>
