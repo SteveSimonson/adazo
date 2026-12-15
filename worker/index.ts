@@ -571,6 +571,14 @@ async function handleRequest(
   }
 
   if (request.method === 'GET' || request.method === 'HEAD') {
+    const cleanPath = url.pathname.replace(/\/+$/, '') || '/'
+    if (cleanPath === '/pages/returns-and-exchanges') {
+      return new Response(null, {
+        status: 301,
+        headers: { Location: `${SITE}/terms` },
+      })
+    }
+
     const meta = findRouteMeta(url)
     if (meta) return serveShell(request, env, meta, 200)
 

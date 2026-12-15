@@ -455,19 +455,23 @@ export function shopSeo(opts: {
  if (isBaseShop) {
   const faqLd = faqPageJsonLd(ADAZO_SHOP_FAQS, path)
   if (faqLd) shopJsonLd.push(faqLd)
-  if (matchedProducts.length > 0) {
-   shopJsonLd.push(
-    itemListJsonLd({
-     name: 'Adazo Luxury Beauty, Skincare & Fragrance Collection',
-     path,
-     items: matchedProducts.slice(0, 20).map((p, i) => ({
-      name: p.name,
-      path: `/product/${p.slug}`,
-      position: i + 1,
-     })),
-    }),
-   )
-  }
+ }
+ if (!q && matchedProducts.length > 0) {
+  shopJsonLd.push(
+   itemListJsonLd({
+    name: cat
+     ? `Adazo ${CATEGORY_LABELS[cat]} Collection`
+     : limited
+      ? 'Adazo Weekly Limited Edit'
+      : 'Adazo Luxury Beauty, Skincare & Fragrance Collection',
+    path,
+    items: matchedProducts.slice(0, 20).map((p, i) => ({
+     name: p.name,
+     path: `/product/${p.slug}`,
+     position: i + 1,
+    })),
+   }),
+  )
  }
  return {
   title,
@@ -653,7 +657,33 @@ export function buyerGuideSeo(g: BuyerGuide): PageSeo {
   .map((e) => getProduct(e.productSlug))
   .filter(Boolean) as Product[]
 
+ const guideImage = g.heroImage || products[0]?.images?.[0] || '/brand/social.png'
+ const guideDesc = g.dek.length >= 110 ? clipMeta(g.dek) : clipMeta(
+  `${g.dek} Compare ${g.productEntries.length} picks, see who each suits and check practical differences before ordering on Amazon.`,
+ )
+
  const jsonLd: Record<string, unknown>[] = [
+  {
+   '@context': 'https://schema.org',
+   '@type': 'Article',
+   headline: g.title,
+   description: guideDesc,
+   url: absoluteUrl(path),
+   mainEntityOfPage: { '@type': 'WebPage', '@id': absoluteUrl(path) },
+   image: absoluteUrl(guideImage),
+   datePublished: '2026-10-01',
+   dateModified: '2026-12-15',
+   author: {
+    '@type': 'Organization',
+    name: 'Adazo Editorial',
+    url: absoluteUrl('/about'),
+   },
+   publisher: {
+    '@type': 'Organization',
+    name: 'Adazo',
+    url: absoluteUrl('/'),
+   },
+  },
   breadcrumbJsonLd([
    { name: 'Home', path: '/' },
    { name: 'Guides', path: '/guides' },
@@ -677,12 +707,10 @@ export function buyerGuideSeo(g: BuyerGuide): PageSeo {
 
  return {
   title: g.title.length < 30 ? `${g.title} — Guide` : g.title,
-  description: g.dek.length >= 110 ? clipMeta(g.dek) : clipMeta(
-   `${g.dek} Compare ${g.productEntries.length} picks, see who each suits and check practical differences before ordering on Amazon.`,
-  ),
+  description: guideDesc,
   path,
   type: 'article',
-  image: g.heroImage || products[0]?.images?.[0] || '/brand/social.png',
+  image: guideImage,
   jsonLd,
   crawler: guideCrawler(g),
  }
