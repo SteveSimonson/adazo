@@ -17,7 +17,7 @@ import { ProductGrid } from '../components/ProductGrid'
 import { CategoryHero } from '../components/CategoryHero'
 import { CategoryVibeCheck } from '../components/CategoryVibeCheck'
 import { Seo } from '../components/Seo'
-import { shopSeo } from '../lib/seoData'
+import { ADAZO_SHOP_FAQS, shopSeo } from '../lib/seoData'
 
 export function Shop() {
   const [params, setParams] = useSearchParams()
@@ -350,6 +350,27 @@ export function Shop() {
         {/* Second touch after browsing — stronger CTA */}
         {cat ? (
           <CategoryVibeCheck category={cat as Category} placement="end" />
+        ) : null}
+
+        {!cat && !limited && !q ? (
+          <section className="mt-12 max-w-3xl space-y-4">
+            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-ink">
+              Luxury beauty &amp; gift FAQ
+            </h2>
+            <dl className="space-y-3">
+              {ADAZO_SHOP_FAQS.map((faq) => (
+                <div
+                  key={faq.q}
+                  className="rounded-2xl border border-line bg-card p-5 space-y-1.5"
+                >
+                  <dt className="font-semibold text-ink">{faq.q}</dt>
+                  <dd className="text-sm text-ink-soft leading-relaxed">
+                    {faq.a}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
         ) : null}
       </div>
     </div>
