@@ -216,7 +216,7 @@ export function MagazineFlip({
         </div>
 
         <div className="magazine-stage relative">
-          <div className="absolute -inset-x-6 -bottom-4 h-14 rounded-[100%] bg-charcoal/80 blur-2xl pointer-events-none" />
+          <div className="absolute -inset-x-4 sm:-inset-x-6 -bottom-4 h-14 rounded-[100%] bg-charcoal/80 blur-2xl pointer-events-none" />
 
           <div
             className="magazine-book magazine-book-shell magazine-spread relative mx-auto select-none rounded-sm"
