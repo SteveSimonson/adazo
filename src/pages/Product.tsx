@@ -169,7 +169,7 @@ export function ProductPage() {
           <ArrowLeft className="size-4" /> Back to shop
         </Link>
 
-        <div className="grid lg:grid-cols-12 gap-10 lg:gap-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
           {/* Gallery */}
           <div className="lg:col-span-7 space-y-3">
             <div className="relative rounded-2xl overflow-hidden aspect-square product-well border border-line shadow-[0_2px_16px_-10px_rgba(18,26,18,0.10)]">
