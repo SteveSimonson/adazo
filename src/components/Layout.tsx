@@ -1,6 +1,6 @@
 import { Link, Outlet, useLocation, useSearchParams } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { formatExpiry, isBlackFridaySeason, limitedTimeCopy } from '../data/catalog'
 import { VIBE_LIST, vibePath } from '../data/vibes'
 import { BRAND } from '../data/brand'
@@ -25,6 +25,7 @@ function navClass(active: boolean) {
 
 export function Layout() {
   const [open, setOpen] = useState(false)
+  const menuButton = useRef<HTMLButtonElement>(null)
   const { pathname } = useLocation()
   const [searchParams] = useSearchParams()
   const drop = limitedTimeCopy()
@@ -88,7 +89,14 @@ export function Layout() {
         </div>
       ) : null}
 
-      <header className="sticky top-0 z-50 bg-paper/92 backdrop-blur-xl border-b border-line shadow-[0_1px_0_rgba(26,20,24,0.04)]">
+      <header
+        onKeyDown={(event) => {
+          if (open && event.key === 'Escape' && !event.defaultPrevented && menuButton.current?.getClientRects().length) {
+            setOpen(false)
+            menuButton.current.focus()
+          }
+        }}
+        className="sticky top-0 z-50 bg-paper/92 backdrop-blur-xl border-b border-line shadow-[0_1px_0_rgba(26,20,24,0.04)]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 h-16 sm:h-[4.75rem] flex items-center justify-between gap-3 sm:gap-4">
           <Link
             to="/"
@@ -130,6 +138,7 @@ export function Layout() {
               type="button"
               className="md:hidden p-2 rounded-full border border-line"
               aria-label={open ? 'Close menu' : 'Open menu'}
+              ref={menuButton}
               aria-expanded={open}
               onClick={() => setOpen((v) => !v)}
             >
@@ -139,7 +148,7 @@ export function Layout() {
         </div>
 
         {open && (
-          <div className="md:hidden border-t border-line bg-paper px-4 py-4 space-y-1">
+          <div className="md:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-line bg-paper px-4 py-4 space-y-1">
             {primaryNav.map((item) => (
               <Link
                 key={item.to}
