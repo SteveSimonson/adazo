@@ -96,20 +96,20 @@ export function Layout() {
             menuButton.current.focus()
           }
         }}
-        className="sticky top-0 z-50 bg-paper/92 backdrop-blur-xl border-b border-line shadow-[0_1px_0_rgba(26,20,24,0.04)]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 h-16 sm:h-[4.75rem] flex items-center justify-between gap-3 sm:gap-4">
+        className="@container sticky top-0 z-50 bg-paper/92 backdrop-blur-xl border-b border-line shadow-[0_1px_0_rgba(26,20,24,0.04)]">
+        <div className="mx-auto max-w-7xl @max-[20rem]:gap-1 @max-[20rem]:px-2 px-4 @min-[40rem]:px-6 h-16 @min-[40rem]:h-[4.75rem] flex items-center justify-between gap-3 @min-[40rem]:gap-4">
           <Link
             to="/"
             className="group flex items-center shrink-0 py-1"
             aria-label="Adazo home"
           >
-            <span className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-moss group-hover:text-bamboo-deep transition">
+            <span className="font-display @max-[20rem]:text-[min(1.5rem,9cqi)] text-2xl @min-[40rem]:text-3xl font-semibold tracking-tight text-moss group-hover:text-bamboo-deep transition">
               Adazo
             </span>
           </Link>
 
           <nav
-            className="hidden md:flex items-center gap-0.5 flex-1 justify-center"
+            className="hidden @min-[54rem]:flex items-center gap-0.5 flex-1 justify-center"
             aria-label="Primary"
           >
             {primaryNav.map((item) => (
@@ -128,15 +128,15 @@ export function Layout() {
               to={weekCta.to}
               className={
                 weekCta.primary
-                  ? 'btn-primary !px-3.5 sm:!px-4 !py-2.5 text-xs overflow-hidden min-w-0 truncate'
-                  : 'inline-flex items-center justify-center rounded-full border-2 border-[#9a3412] text-[#9a3412] bg-white px-3.5 sm:px-4 py-2.5 text-xs font-bold hover:bg-[#fff7ed] transition overflow-hidden min-w-0 truncate'
+                  ? 'btn-primary !px-3.5 @min-[40rem]:!px-4 !py-2.5 text-xs @max-[20rem]:!hidden overflow-hidden min-w-0 truncate'
+                  : 'inline-flex items-center justify-center rounded-full border-2 border-[#9a3412] text-[#9a3412] bg-white px-3.5 @min-[40rem]:px-4 py-2.5 text-xs font-bold hover:bg-[#fff7ed] transition @max-[20rem]:!hidden overflow-hidden min-w-0 truncate'
               }
             >
               {weekCta.label}
             </Link>
             <button
               type="button"
-              className="md:hidden p-2 rounded-full border border-line"
+              className="@min-[54rem]:hidden p-2 rounded-full border border-line"
               aria-label={open ? 'Close menu' : 'Open menu'}
               ref={menuButton}
               aria-expanded={open}
@@ -148,7 +148,7 @@ export function Layout() {
         </div>
 
         {open && (
-          <div className="md:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-line bg-paper px-4 py-4 space-y-1">
+          <div className="@min-[54rem]:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-line bg-paper px-4 py-4 space-y-1">
             {primaryNav.map((item) => (
               <Link
                 key={item.to}
