@@ -208,3 +208,8 @@
     animation: vibe-shimmer 8s ease infinite;
   }
 }
+
+/* Let enlarged type wrap at the content edge without clipping long names. */
+main, footer {
+  overflow-wrap: anywhere;
+}

@@ -307,7 +307,7 @@ export function MagazineFlip({
               </button>
             </div>
 
-            <div className="flex-1 min-w-[10rem]">
+            <div className="flex-1 min-w-[min(10rem,100%)]">
               <div className="flex justify-between text-[10px] font-bold uppercase tracking-[0.16em] text-white/45 mb-1.5">
                 <span>Page {String(safeIndex + 1).padStart(2, '0')}</span>
                 <span>{String(n).padStart(2, '0')}</span>
