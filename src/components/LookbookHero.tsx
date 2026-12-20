@@ -92,7 +92,7 @@ export function LookbookHero({
         if (!e.currentTarget.contains(e.relatedTarget as Node)) setPaused(false)
       }}
     >
-      <div className="relative w-full overflow-hidden aspect-[4/5] md:aspect-video bg-charcoal">
+      <div className="relative w-full overflow-hidden bg-charcoal">
         {mounted.map((i) => {
           const s = slides[i]
           if (!s) return null
@@ -118,7 +118,7 @@ export function LookbookHero({
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/35 to-transparent md:via-charcoal/20" />
         <div className="absolute inset-0 bg-gradient-to-r from-charcoal/70 via-charcoal/20 to-transparent md:from-charcoal/50 md:via-charcoal/10" />
 
-        <div className="absolute inset-0 flex items-end">
+        <div className="relative flex min-h-[125vw] items-end md:min-h-[56.25vw]">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 w-full pb-5 sm:pb-6 pt-5">
             <div className="max-w-xl lg:max-w-2xl">
               <p className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur-md text-white border border-white/20 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.18em] mb-3">
@@ -133,7 +133,7 @@ export function LookbookHero({
               </p>
               <h1
                 key={`title-${slide.id}`}
-                className="font-display text-[clamp(1.375rem,14vw,2.25rem)] sm:text-5xl lg:text-[3.25rem] font-semibold text-white leading-[1.08] text-balance drop-shadow-[0_2px_28px_rgba(26,18,22,0.45)] max-w-[16ch]"
+                className="font-display text-[clamp(1.25rem,13vw,2.25rem)] sm:text-5xl lg:text-[3.25rem] font-semibold text-white leading-[1.08] text-balance drop-shadow-[0_2px_28px_rgba(26,18,22,0.45)] max-w-[16ch]"
               >
                 {slide.title}
               </h1>
@@ -160,7 +160,7 @@ export function LookbookHero({
             </div>
 
             <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-              <div className="flex items-center gap-2" role="tablist" aria-label="Lookbook looks">
+              <div className="flex max-w-full items-center gap-2" role="tablist" aria-label="Lookbook looks">
                 {slides.map((s, i) => (
                   <button
                     key={s.id}
