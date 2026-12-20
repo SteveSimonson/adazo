@@ -92,7 +92,7 @@ export function LookbookHero({
         if (!e.currentTarget.contains(e.relatedTarget as Node)) setPaused(false)
       }}
     >
-      <div className="relative w-full overflow-hidden bg-charcoal">
+      <div className="relative grid w-full grid-cols-1 overflow-hidden bg-charcoal">
         {mounted.map((i) => {
           const s = slides[i]
           if (!s) return null
@@ -118,7 +118,8 @@ export function LookbookHero({
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/35 to-transparent md:via-charcoal/20" />
         <div className="absolute inset-0 bg-gradient-to-r from-charcoal/70 via-charcoal/20 to-transparent md:from-charcoal/50 md:via-charcoal/10" />
 
-        <div className="relative flex min-h-[125vw] items-end md:min-h-[56.25vw]">
+        <div aria-hidden="true" className="col-start-1 row-start-1 w-full aspect-[4/5] md:aspect-video" />
+        <div className="relative col-start-1 row-start-1 flex min-w-0 items-end">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 w-full pb-5 sm:pb-6 pt-5">
             <div className="max-w-xl lg:max-w-2xl">
               <p className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur-md text-white border border-white/20 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.18em] mb-3">
