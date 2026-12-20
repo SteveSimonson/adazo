@@ -133,7 +133,7 @@ export function LookbookHero({
               </p>
               <h1
                 key={`title-${slide.id}`}
-                className="font-display text-4xl sm:text-5xl lg:text-[3.25rem] font-semibold text-white leading-[1.08] text-balance drop-shadow-[0_2px_28px_rgba(26,18,22,0.45)] max-w-[16ch]"
+                className="font-display text-[clamp(1.5rem,15vw,2.25rem)] sm:text-5xl lg:text-[3.25rem] font-semibold text-white leading-[1.08] text-balance drop-shadow-[0_2px_28px_rgba(26,18,22,0.45)] max-w-[16ch]"
               >
                 {slide.title}
               </h1>
