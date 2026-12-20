@@ -2,7 +2,6 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react'
 import {
-  LOOKBOOK_ROTATE_MS,
   LOOKBOOK_SLIDES,
   type LookbookSlide,
 } from '../data/lookbook'
@@ -12,21 +11,18 @@ import { PromoImage } from './PromoImage'
  * Fashion lookbook hero.
  * Mobile: stacked 4:5 band. Desktop: 16:9 cinematic plate.
  * Type overlays the band (header is opaque in-flow — no fake overlay pad).
- * Thumbs sit on the band so in-flow copy cannot stretch the photo.
+ * Slide changes are manual so enlarged copy never moves controls on a timer.
  *
- * Only the current (and previous, after the first rotate) plate is in the
+ * Only the current (and previous, after the first change) plate is in the
  * DOM so opacity-0 slides cannot steal the LCP download.
  */
 export function LookbookHero({
   slides = LOOKBOOK_SLIDES,
-  intervalMs = LOOKBOOK_ROTATE_MS,
 }: {
   slides?: LookbookSlide[]
-  intervalMs?: number
 }) {
   const [index, setIndex] = useState(0)
   const [prevIndex, setPrevIndex] = useState<number | null>(null)
-  const [paused, setPaused] = useState(false)
   const [desktopThumbs, setDesktopThumbs] = useState(false)
   const indexRef = useRef(0)
   const n = slides.length
@@ -60,14 +56,6 @@ export function LookbookHero({
   )
 
   useEffect(() => {
-    if (paused || n <= 1) return
-    const t = setInterval(() => {
-      setLook(indexRef.current + 1)
-    }, intervalMs)
-    return () => clearInterval(t)
-  }, [paused, n, intervalMs, setLook, index])
-
-  useEffect(() => {
     const mq = window.matchMedia('(min-width: 768px)')
     const apply = () => setDesktopThumbs(mq.matches)
     apply()
@@ -85,12 +73,6 @@ export function LookbookHero({
       className="relative bg-charcoal"
       aria-roledescription="carousel"
       aria-label="Adazo fashion lookbook"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onFocusCapture={() => setPaused(true)}
-      onBlurCapture={(e) => {
-        if (!e.currentTarget.contains(e.relatedTarget as Node)) setPaused(false)
-      }}
     >
       <div className="relative grid w-full grid-cols-1 overflow-hidden bg-charcoal">
         {mounted.map((i) => {
@@ -147,7 +129,7 @@ export function LookbookHero({
               <div className="mt-5 flex flex-wrap items-center gap-3">
                 <Link
                   to={slide.to}
-                  className="btn-primary !bg-white !text-moss hover:!bg-cream !shadow-[0_12px_40px_-12px_rgba(0,0,0,0.45)] !px-6 !py-3"
+                  className="btn-primary !bg-white !text-moss hover:!bg-cream !shadow-[0_12px_40px_-12px_rgba(0,0,0,0.45)] !px-[min(1.5rem,6vw)] !py-3"
                 >
                   {slide.cta} <ArrowRight className="size-4" />
                 </Link>
