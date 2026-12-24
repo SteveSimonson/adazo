@@ -203,10 +203,12 @@ export function ProductPage() {
             </div>
             {/* Only reliable listing photos — never empty ASIN-guess boxes */}
             {thumbs.length > 1 && (
-              <div className="flex gap-2 overflow-x-auto pb-1">
-                {thumbs.map((src) => (
+              <div role="group" aria-label="Product images" className="flex gap-2 overflow-x-auto pb-1">
+                {thumbs.map((src, index) => (
                   <button
                     key={src}
+                    aria-label={`View image ${index + 1} of ${thumbs.length}`}
+                    aria-pressed={main === src}
                     type="button"
                     onClick={() => {
                       setMainSrc(src)
