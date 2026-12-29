@@ -203,7 +203,7 @@ export function ProductPage() {
             </div>
             {/* Only reliable listing photos — never empty ASIN-guess boxes */}
             {thumbs.length > 1 && (
-              <div role="group" aria-label="Product images" className="flex gap-2 overflow-x-auto pb-1">
+              <div role="group" aria-label="Product images" onKeyDown={navigateGallery} className="flex gap-2 overflow-x-auto pb-1">
                 {thumbs.map((src, index) => (
                   <button
                     key={src}
@@ -521,4 +521,25 @@ export function ProductPage() {
       </div>
     </div>
   )
+}
+
+function navigateGallery(event: import('react').KeyboardEvent<HTMLDivElement>) {
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
+  if (!(event.target instanceof HTMLButtonElement)) return
+  const buttons = Array.from(event.currentTarget.querySelectorAll('button'))
+  const index = buttons.indexOf(event.target)
+  const count = buttons.length
+  if (index < 0 || count < 2) return
+  let next
+  switch (event.key) {
+    case 'ArrowRight': next = (index + 1) % count; break
+    case 'ArrowLeft': next = (index + count - 1) % count; break
+    case 'Home': next = 0; break
+    case 'End': next = count - 1; break
+    default: return
+  }
+  event.preventDefault()
+  buttons[next].focus()
+  buttons[next].scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' })
+  buttons[next].click()
 }
