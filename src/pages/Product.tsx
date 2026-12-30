@@ -334,7 +334,7 @@ export function ProductPage() {
                     <Link
                       key={g.slug}
                       to={`/guides/${g.slug}`}
-                      className="inline-flex items-center min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 rounded-full border border-bamboo/25 bg-bamboo/5 px-3 py-1 text-xs font-semibold text-bamboo hover:border-bamboo/50 transition"
+                      className="inline-flex items-center min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 rounded-full border border-bamboo/25 bg-bamboo/5 px-3 py-1 text-xs font-semibold text-bamboo-deep hover:border-bamboo/50 transition"
                     >
                       {g.title}
                     </Link>
@@ -353,7 +353,7 @@ export function ProductPage() {
                     <Link
                       key={g.slug}
                       to={`/gifts/${g.slug}`}
-                      className="inline-flex items-center min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 rounded-full border border-bamboo/25 bg-bamboo/5 px-3 py-1 text-xs font-semibold text-bamboo hover:border-bamboo/50 transition"
+                      className="inline-flex items-center min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 rounded-full border border-bamboo/25 bg-bamboo/5 px-3 py-1 text-xs font-semibold text-bamboo-deep hover:border-bamboo/50 transition"
                     >
                       {g.title}
                     </Link>
