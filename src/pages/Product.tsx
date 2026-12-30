@@ -164,7 +164,7 @@ export function ProductPage() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 py-10">
         <Link
           to="/shop"
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-soft hover:text-bamboo mb-8"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-soft hover:text-bamboo mb-2 min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2"
         >
           <ArrowLeft className="size-4" /> Back to shop
         </Link>
@@ -334,7 +334,7 @@ export function ProductPage() {
                     <Link
                       key={g.slug}
                       to={`/guides/${g.slug}`}
-                      className="rounded-full border border-bamboo/25 bg-bamboo/5 px-3 py-1 text-xs font-semibold text-bamboo hover:border-bamboo/50 transition"
+                      className="inline-flex items-center min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 rounded-full border border-bamboo/25 bg-bamboo/5 px-3 py-1 text-xs font-semibold text-bamboo hover:border-bamboo/50 transition"
                     >
                       {g.title}
                     </Link>
@@ -353,7 +353,7 @@ export function ProductPage() {
                     <Link
                       key={g.slug}
                       to={`/gifts/${g.slug}`}
-                      className="rounded-full border border-bamboo/25 bg-bamboo/5 px-3 py-1 text-xs font-semibold text-bamboo hover:border-bamboo/50 transition"
+                      className="inline-flex items-center min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 rounded-full border border-bamboo/25 bg-bamboo/5 px-3 py-1 text-xs font-semibold text-bamboo hover:border-bamboo/50 transition"
                     >
                       {g.title}
                     </Link>
