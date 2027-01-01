@@ -140,17 +140,17 @@ export function ProductPage() {
       {/* Breadcrumb */}
       <div className="border-b border-line bg-card">
         <nav aria-label="Breadcrumb" className="[&>a]:min-w-[44px] [&>a]:focus-visible:outline-2 [&>a]:focus-visible:outline-offset-2 [&>a]:inline-flex [&>a]:min-h-[44px] [&>a]:items-center mx-auto max-w-7xl px-4 sm:px-6 py-1 flex flex-wrap [&>a]:max-w-full [&>a]:flex-none items-center gap-x-2 gap-y-1 text-xs text-muted">
-          <Link to="/" className="hover:text-bamboo">
+          <Link to="/" className="hover:text-bamboo-deep">
             Home
           </Link>
           <span aria-hidden="true">/</span>
-          <Link to="/shop" className="hover:text-bamboo">
+          <Link to="/shop" className="hover:text-bamboo-deep">
             Shop
           </Link>
           <span aria-hidden="true">/</span>
           <Link
             to={`/shop?cat=${product.category}`}
-            className="hover:text-bamboo"
+            className="hover:text-bamboo-deep"
           >
             {categoryLabel(product.category)}
           </Link>
@@ -164,7 +164,7 @@ export function ProductPage() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 py-10">
         <Link
           to="/shop"
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-soft hover:text-bamboo mb-2 min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-soft hover:text-bamboo-deep mb-2 min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2"
         >
           <ArrowLeft className="size-4" /> Back to shop
         </Link>

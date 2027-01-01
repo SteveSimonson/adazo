@@ -132,7 +132,7 @@ export function ProductCard({
             </p>
           )}
           <h3
-            className={`font-display font-semibold leading-snug text-ink group-hover:text-bamboo transition ${
+            className={`font-display font-semibold leading-snug text-ink group-hover:text-bamboo-deep transition ${
               compact ? 'text-lg' : 'text-xl'
             }`}
           >
@@ -148,10 +148,7 @@ export function ProductCard({
             </p>
           ) : null}
           <div className="mt-auto pt-3 flex items-end justify-between gap-2 border-t border-line/70">
-            <span className="text-sm font-semibold text-bamboo">{shopUrl ? 'Check price on Amazon' : 'View listing warning'}</span>
-            <span className="text-[11px] font-semibold text-bamboo opacity-0 group-hover:opacity-100 transition">
-              View
-            </span>
+            <span className="text-sm font-semibold text-bamboo-deep">{shopUrl ? 'View product details' : 'View listing warning'}</span>
           </div>
         </div>
       </Link>
@@ -160,7 +157,7 @@ export function ProductCard({
           href={shopUrl}
           target="_blank"
           rel="noopener noreferrer sponsored"
-          className="btn-amazon !w-full !py-2.5 !text-xs"
+          className="min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink btn-amazon !w-full !py-2.5 !text-xs"
           onClick={(e) => {
             e.stopPropagation()
             trackAmazonClick({
